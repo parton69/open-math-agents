@@ -105,10 +105,9 @@ private lemma local_digit {p c q up down : ℕ}
     all_goals rw [hu] at h; simp only [Nat.zero_mul,Nat.add_zero] at h
     all_goals rw [hk0] at he; nlinarith only [h,he,he',small,hv]
 
-private lemma root_local {p q y z up down w k T : ℕ}
+private lemma root_with_small_correction {p q y z up down w k : ℕ}
     (hp : p.Prime) (hpl : 3<p) (hy : p∣y) (hprod : 24*(p*q)=y*z)
-    (hdelta : z+down=y+up) (hup : up+down≤2*T) (hy0 : 0<y) (hyT : y≤T^2)
-    (hcut : 4*T^3<p^2) (hyform : y=24*w+k)
+    (hdelta : z+down=y+up) (hy0 : 0<y) (hcut : 2*(up+down)*y<p^2) (hyform : y=24*w+k)
     (g : 12<k^2%24 ∨ (k^2%24=12 ∧ down=0) ∨ (k^2%24=0 ∧ up=0 ∧ 0<down)) :
     p≤2*(q%p) := by
   obtain ⟨c,hc⟩ := hy
@@ -118,15 +117,25 @@ private lemma root_local {p q y z up down w k T : ℕ}
   have hq : 24*q+down*c=p*c^2+up*c := by rw [hc] at cors; nlinarith only [htq,cors]
   have small : 2*(up+down)*c<p := by
     apply Nat.lt_of_mul_lt_mul_left (a:=p)
-    calc p*(2*(up+down)*c) ≤ 4*T*y := by rw [hc]; nlinarith only [Nat.mul_le_mul_left (2*(p*c)) hup]
-      _ ≤ 4*T*(T^2) := Nat.mul_le_mul_left _ hyT
-      _ < p*p := by nlinarith only [hcut]
+    rw [hc] at hcut
+    nlinarith only [hcut]
   apply local_digit hq small
   rw [cofactor_square hp hpl (hc.symm.trans hyform)]
   rcases g with hg | hg | ⟨ha,hb,hc'⟩
   · exact Or.inl hg
   · exact Or.inr (Or.inl hg)
   · exact Or.inr (Or.inr ⟨ha,hb,Nat.mul_pos hc' hc0⟩)
+
+private lemma root_local {p q y z up down w k T : ℕ}
+    (hp : p.Prime) (hpl : 3<p) (hy : p∣y) (hprod : 24*(p*q)=y*z)
+    (hdelta : z+down=y+up) (hup : up+down≤2*T) (hy0 : 0<y) (hyT : y≤T^2)
+    (hcut : 4*T^3<p^2) (hyform : y=24*w+k)
+    (g : 12<k^2%24 ∨ (k^2%24=12 ∧ down=0) ∨ (k^2%24=0 ∧ up=0 ∧ 0<down)) :
+    p≤2*(q%p) := by
+  apply root_with_small_correction hp hpl hy hprod hdelta hy0 _ hyform g
+  calc 2*(up+down)*y ≤ 4*T*y := by nlinarith only [Nat.mul_le_mul_right (2*y) hup]
+    _ ≤ 4*T*(T^2) := Nat.mul_le_mul_left _ hyT
+    _ < p^2 := by nlinarith only [hcut]
 
 private lemma size {v p : ℕ} (hc : 4*(t v)^3<p^2) : t v+13<p := by
   have ht : 23≤t v := by dsimp [t]; omega
@@ -197,19 +206,18 @@ private theorem root_carry {p q i : ℕ} (hp : p.Prime) (hi : i < p)
     exact hcard
   simpa using (hp.pow_dvd_iff_le_factorization (Nat.centralBinom_ne_zero N)).2 hval
 
-/-- Large primes satisfy the full valuation required by all four consecutive offsets. -/
-theorem large_prime_safe {v p : ℕ} (hp : p.Prime) (hcut : 4*(t v)^3 < p^2) :
+/-- A prime that meets the high cofactor criterion at each divisible term suffices
+for the entire four-term descending factorial. -/
+theorem safe_of_high {v p : ℕ} (hp : p.Prime) (hpl : 4<p)
+    (high : ∀ i q, i<4 → N v-i=p*q → p≤2*(q%p)) :
     ((N v).descFactorial 4).factorization p ≤ (N v).centralBinom.factorization p := by
   classical
-  have ht : 23≤t v := by dsimp [t]; omega
-  have hsize := size hcut
-  have hpl : 4<p := by omega
   have hN : 4<N v := by dsimp [N]; omega
   rw [Nat.descFactorial_eq_prod_range,Nat.factorization_prod_apply (fun i hi => by
     have := Finset.mem_range.mp hi; omega)]
   by_cases h : ∃ i < 4, p ∣ N v-i
   · obtain ⟨i,hi,⟨q,hq⟩⟩ := h
-    have hc := high_cofactor hp hcut hi hq
+    have hc := high i q hi hq
     have hdq : ¬p∣q := by
       intro hd; rw [Nat.mod_eq_zero_of_dvd hd] at hc; omega
     have hq0 : q≠0 := by intro hz; simp [hz] at hq; omega
@@ -233,6 +241,13 @@ theorem large_prime_safe {v p : ℕ} (hp : p.Prime) (hcut : 4*(t v)^3 < p^2) :
       h ⟨i,Finset.mem_range.mp hi,hd⟩))]
     exact Nat.zero_le _
 
+/-- Large primes satisfy the full valuation required by all four consecutive offsets. -/
+theorem large_prime_safe {v p : ℕ} (hp : p.Prime) (hcut : 4*(t v)^3 < p^2) :
+    ((N v).descFactorial 4).factorization p ≤ (N v).centralBinom.factorization p := by
+  have ht : 23≤t v := by dsimp [t]; omega
+  have := size hcut
+  exact safe_of_high hp (by omega) (fun _ _ hi hq => high_cofactor hp hcut hi hq)
+
 /-- An endpoint-only cutoff. The equivalent real scale is 64 times N to the 3/8. -/
 theorem large_prime_safe_at_endpoint {v p : ℕ} (hp : p.Prime)
     (h : 64^8*(N v)^3 < p^8) :
@@ -255,6 +270,32 @@ theorem large_prime_safe_at_endpoint {v p : ℕ} (hp : p.Prime)
   have h4 := Nat.pow_le_pow_left hbad 4
   have he : (p^2)^4 = p^8 := by ring
   omega
+
+/-- For the first three shifts, the differences of the paired factors are constant.
+Consequently a linear cutoff in t suffices already on the original quartic. -/
+theorem first_three {v p i q : ℕ} (hp : p.Prime) (hcut : 2*t v < p)
+    (hi : i<3) (hq : N v-i=p*q) : p≤2*(q%p) := by
+  have ht : 23≤t v := by dsimp [t]; omega
+  have hpl : 3<p := by omega
+  obtain ⟨h1,h5,hn5,hn7⟩ := linear_factors v p hp (by omega)
+  have hsq := Nat.pow_lt_pow_left hcut (by decide : (2:ℕ)≠0)
+  have b1 : 4*(24*a v+12) ≤ (2*t v)^2 := by dsimp [a,t]; ring_nf; omega
+  have b2 : 28*(24*a v+4) ≤ (2*t v)^2 := by dsimp [a,t]; ring_nf; omega
+  have get {i y z : ℕ} (he : N v-i=p*q) (hf : 24*(N v-i)=y*z) :
+      24*(p*q)=y*z ∧ (p∣y ∨ p∣z) := by
+    have hh := he ▸ hf
+    exact ⟨hh,hp.dvd_mul.mp (hh ▸ (dvd_mul_right p q).trans (dvd_mul_left _ 24))⟩
+  interval_cases i
+  · obtain ⟨hf,hy⟩ := get hq (by simpa using first v)
+    exact root_with_small_correction (y:=24*a v+12) (z:=24*a v+10) (up:=0) (down:=2) (k:=12)
+      hp hpl (hy.resolve_left h1) (by rw [hf]; ring) (by omega) (by omega)
+      (b1.trans_lt hsq) rfl (by decide)
+  · obtain ⟨_,hy⟩ := get hq (second v)
+    exact (hn5 (hy.resolve_left h5)).elim
+  · obtain ⟨hf,hy⟩ := get hq (third v)
+    exact root_with_small_correction (y:=24*a v+4) (z:=24*a v+18) (up:=14) (down:=0) (k:=4)
+      hp hpl (hy.resolve_right hn7) hf (by omega) (by omega)
+      (b2.trans_lt hsq) rfl (by decide)
 
 end OMA.QuarticFour
 #print axioms OMA.QuarticFour.large_prime_safe_at_endpoint
