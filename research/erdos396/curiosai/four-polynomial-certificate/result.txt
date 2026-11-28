@@ -1,0 +1,23 @@
+shift, degree, fixed part, carry position, residue, denominator, remainder sign
+0 2 31 3 0 1 -1
+0 2 17 4 246151925627502221307799 374599581992554070016000 1
+0 4 37 4 145 216 -1
+0 8 3 2 0 1 -1
+1 4 1 4 0 1 -1
+1 4 1 2 7 9 -1
+1 4 5 3 5 8 1
+1 4 115 3 157 216 1
+2 4 29 2 3 4 -1
+2 4 7 3 22 27 -1
+2 8 7 2 2 3 1
+3 4 1 2 8 9 -1
+3 4 81 3 317 625 1
+3 4 1 2 2477 3000 1
+3 4 1 3 5037571 7558272 -1
+fixed shift constants [1, 2, 1, 4]
+fixed primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 73]
+modulus factored {2: 29, 3: 15, 5: 5, 7: 13, 11: 1, 13: 1, 17: 3, 19: 1, 23: 2, 29: 3, 31: 4, 37: 2, 41: 1, 43: 1, 47: 1, 53: 1, 59: 1, 61: 1, 73: 3}
+modulus 3122669313937126255326661439307298960660472709069239128301135462400000
+strict threshold on z 79302652
+PASS, 15 distinct primitive irreducible polynomial forms
+All primes on z=18 (mod M) above the threshold satisfy the full window demand whenever the 15 normalized values are prime.

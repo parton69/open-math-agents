@@ -1,0 +1,22 @@
+shift, degree, fixed part, carry position, residue, denominator, remainder sign
+0 4 6 2 0 1 -1
+0 4 83 2 2269 2310 1
+1 4 11 2 17 30 1
+1 4 97 2 65 77 -1
+2 4 127 2 26 27 -1
+2 4 79 2 2187 3080 1
+3 2 343 3 0 1 -1
+3 2 1 3 2149623172474007 2794176000000000 1
+3 4 1041885 2 137 154 -1
+4 4 1 2 11 14 1
+4 4 71 2 89 165 -1
+5 4 43 2 24 35 -1
+5 4 1 2 35 66 1
+fixed shift constants [4, 1, 2, 1, 4, 1]
+fixed primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 71, 79, 83, 97, 127, 137]
+modulus factored {2: 15, 3: 12, 5: 9, 7: 8, 11: 2, 13: 7, 17: 1, 19: 1, 23: 1, 29: 1, 31: 1, 37: 1, 41: 1, 43: 3, 47: 1, 71: 2, 79: 2, 83: 2, 97: 2, 127: 2, 137: 2}
+modulus 34794143659591451492515475719263242850174896824330221473972447424000000000
+strict threshold on z 105943545651
+PASS, 13 distinct primitive irreducible polynomial forms
+base point 15951845507163264271222589280972745921689801945641021792729984640000000001
+On this progression above the threshold, simultaneous primality of all 13 normalized values implies the full six-term divisibility.
