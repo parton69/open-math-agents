@@ -64,3 +64,5 @@ $$T_3\le0.002349025266966,\quad v\le0.080427954027996,\quad
 u_G\le0.089485295498171,\quad u_D\le0.088291829174055,\quad
 \mathcal V\ge0.063874696970042.$$
 The resulting numerator is strictly positive through $H=4$. Run `python3 certify.py`; the only additional dependency is the companion's standard-library rational log encloser.
+
+The log mass of the factors at the second site bounds the contribution from exponent pairs beyond the prime-product simplex. This improves the two-term lower bound to 0.017566756639295 and extends the result to lengths five and six. For adjacent factors, on lower density at least 0.009384747983624, the only possible missing divisor above one is a single prime larger than the square root of twice the endpoint. The full normalized logarithmic deficits at two distinct fixed shifts also have limiting covariance zero. [Exterior bound](Exterior.md), [adjacent giant-prime obstruction](SingleGiant.md) and [fixed-lag covariance](LogCovariance.md).
