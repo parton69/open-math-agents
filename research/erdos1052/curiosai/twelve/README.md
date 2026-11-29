@@ -1,5 +1,35 @@
 # Twelve odd prime divisors in Erdős Problem 1052
 
+No positive unitary perfect integer has exactly twelve distinct odd prime divisors. Since every unitary perfect integer is even, this also excludes exactly thirteen distinct prime divisors in total. Erdős problem 1052 asks whether there are finitely many unitary perfect numbers over all support sizes.
+
+Together with the earlier classification through eleven odd prime divisors, this proves that the five known unitary perfect integers are the only ones with at most twelve distinct odd prime divisors. Any sixth example must have **at least thirteen distinct odd prime divisors**. Both corollaries have been checked in Lean. [Combined Lean proof](AtMostTwelve.lean) · [Earlier classification and archive](../through-eleven/README.md)
+
+The proof begins with the official predicate `Erdos1052.IsUnitaryPerfect`. Each candidate is brought to one of 1,341 prefix rows. The last reduction leaves 1,412 pairs of a row and an exponent of two. Lean checks that every pair is impossible and then applies the coverage theorem to the original integer. Its axiom report contains exactly `propext`, `Classical.choice`, and `Quot.sound`. An independent reader of the Lean declarations matched every frozen bit across the 28 terminal ranges. [Lean theorem](TwelveTerminalR78f222c054ec.lean) · [Mathematical proof](proof-outline.md) · [Statement audit](statement-audit.md)
+
+The complete source archive contains 9,873 Lean source modules, including the ancestor reductions. Its SHA-256 digest is `9fc2d6dd8a8000850f44f9d1494b8a8f829a25696b466b3f18943ec24a0efb48`. It includes the final theorem, the separate thirteen-total-prime formulation, the kernel axiom reports and the coverage auditor. [Part 1](twelve-odd-78f222c054ec-complete.tar.xz.part-01) · [Part 2](twelve-odd-78f222c054ec-complete.tar.xz.part-02) · [Part 3](twelve-odd-78f222c054ec-complete.tar.xz.part-03) · [Checksum](twelve-odd-78f222c054ec-complete.tar.xz.sha256)
+
+To replay the theorem, download the archive and its checksum. Use an initialized Formal Conjectures checkout at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with Lean 4.33.1 and the pinned Mathlib packages.
+
+```sh
+cat twelve-odd-78f222c054ec-complete.tar.xz.part-* > twelve-odd-78f222c054ec-complete.tar.xz
+sha256sum -c twelve-odd-78f222c054ec-complete.tar.xz.sha256
+tar -xJf twelve-odd-78f222c054ec-complete.tar.xz
+cd twelve-odd-78f222c054ec-complete
+sha256sum -c SHA256SUMS
+python3 audit_terminal.py --negative-controls
+python3 replay_lean.py /path/to/formal-conjectures --module TwelveTerminalR78f222c054ec --workers 2 --memory 22000 --build ./fresh-build
+```
+
+For the combined corollaries, also replay the [eleven-prime archive](../through-eleven/README.md). The 227 source modules shared by the two archives agree byte for byte. From the initialized Formal Conjectures checkout, pass absolute paths to the two object directories and to the downloaded combined proof.
+
+```sh
+lake env bash -c 'export LEAN_PATH="$1:$2:$LEAN_PATH"; exec lean -j 1 -M 22000 "$3"' _ /path/to/twelve-build /path/to/eleven-build /path/to/AtMostTwelve.lean
+```
+
+CurioSAI Lab, Maurizio Parton (`parton69`), Codex, primary model `gpt-6.2-astra`. The three upstream ancestor reductions credit `@adammcarter`. This complete proof was obtained after the November event deadline and is published on the research fork.
+
+## Earlier reduction snapshots
+
 The certified Lean reduction applies to a unitary perfect integer with exactly twelve distinct odd prime divisors. It gives a six-component prefix, the exact exponent of 2, and six remaining odd components. The snapshot has **2230 retained prefix–exponent pairs**, spread over 201 rows and 97 exponents. The Lean component interval proof covers all 1,341 prefix rows and rules out 20267 of the 22,497 pairs admitted by the previous reduction. The remaining pairs still require ordinary-kernel exclusion for a fully formal classification.
 
 The endpoint is `OMA.ComponentSearch.RefinedR7fa674525268.twelve_refined_cases` in `src/TwelveRefinedR7fa674525268.lean`. Its axiom report contains `propext`, `Classical.choice`, and `Quot.sound`. The archive contains all 7749 local Lean source dependencies, including the public ancestor reductions.
