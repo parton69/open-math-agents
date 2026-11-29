@@ -1,0 +1,9 @@
+BernoulliObstruction.lean
+'BernoulliObstruction.single_marginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BernoulliObstruction.extremizer_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BernoulliObstruction.extremizer_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BernoulliObstruction.extremizer_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BernoulliObstruction.triple_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BernoulliObstruction.sharp_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BernoulliObstruction.log_two_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=3.03 peak_kib=3484176

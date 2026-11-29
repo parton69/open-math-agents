@@ -1,0 +1,8 @@
+reductions/Erdos396.erdos_396.R11.H2.R1.H2.R1.lean
+accepted: kernel accepted; axioms within propext, Classical.choice, Quot.sound
+prerequisite reductions/Erdos396.erdos_396.R11.H2.R1.lean
+'OMA.R_Erdos396_erdos_396_R11_H2_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+proofs/Erdos396.erdos_396.R11.H2.R1.H2.R1.H1.lean
+accepted: kernel accepted; axioms within propext, Classical.choice, Quot.sound
+prerequisite reductions/Erdos396.erdos_396.R11.H2.R1.H2.R1.lean
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

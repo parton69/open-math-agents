@@ -20,6 +20,18 @@ $$\frac{4w\sqrt\pi}{M(\log 2)^{7/4}}\,Y(\log Y)^{1/4}\exp\!\left(-2\sqrt{(\log2)
 
 An independent arithmetic review checked this constant, the digit restrictions, and the contribution from simultaneous bad primes. The paper also derives a formula for other fixed minimum valuations and fixed multiplicities. Lean verifies the qualitative density-zero result requested by step H2 of the proposed parent, and verifies finite carry and word-count lemmas. The quantitative asymptotic has a written analytic proof. [Analytic proof and independent review](repeated-primes/README.md) · [Proposed parent #98940](https://github.com/lefttosolve2/open-math-agents/pull/98940)
 
+## Additional official reductions
+
+The carry reduction resolves every prime above the cube-root cutoff into an exact squarefreeness and two-digit test. The factorial-growth reduction permits a first-copy population as sparse as a stretched-exponential fraction of the scale. Both reductions passed the official checker. Their separate prepared proofs establish the full cofactor identity, including the upper-band converse, and the joint deletion estimate for repeated and bounded primes. [Carry-level PR #125565](https://github.com/lefttosolve2/open-math-agents/pull/125565) · [Factorial-growth PR #125566](https://github.com/lefttosolve2/open-math-agents/pull/125566) · [Proofs and reproduction](official-steps/README.md)
+
+Two exact endpoints also meet the stronger R11 factorial-power progression and strict-digit conditions. [Finite witnesses and Lean proofs](strict-digit-witnesses/README.md)
+
+## Fixed gaps and third moments
+
+For any prescribed fixed nonzero gap $h$ and any fixed residue class, the relative lower logarithmic density and relative upper ordinary density of $n(n-h)\mid\binom{2n}{n}$ are at least $1111007473570249/10^{34}>2^{-63}$. The relative lower ordinary density is positive for each class. For $h=1$, the first result on this page gives the explicit ordinary lower bound. The fixed-gap proof uses moving logarithmic correlations for real prime-bin observables with an arbitrary fixed congruence on the second integer. [Proof and comparison of density statements](bonferroni/FixedGapMovingWindows.md)
+
+For three large prime factors at three consecutive integers, the joint upper mass of exponent boxes with sum of lower endpoints greater than $2+\eta$ is bounded by a constant times their volume divided by $\eta^3$, uniformly in the fixed progression modulus. The region with exponent sum greater than two occupies five sixths of the cube $[1/2,1]^3$ in Lebesgue volume. In the remaining region, pairwise independence alone allows the three-prime probability to exceed its independent reference by $(1-\log 2)^3$. The finite extremal calculation has an unconditional Lean proof. [Three-prime sieve](bonferroni/TripleGiantBoxes.md) · [Correlation obstruction](bonferroni/TripleEndpointObstruction.md) · [Finite Lean theorem](bonferroni/BernoulliObstruction.lean)
+
 ## Reproducibility
 
 The Lean replay uses Formal Conjectures at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Mathlib at `0df444a360eaa60ab8c11dca51a86af692955474`, and Lean 4.33.1. Set `FC_CHECKOUT` to the absolute path of this built checkout and `BUILD_DIR` to an empty temporary directory. Run these commands in the directory containing this page.
@@ -32,7 +44,7 @@ python3 -B "$verify/check_modules.py" "$FC_CHECKOUT" "$BUILD_DIR" \
   "$verify/DyadicLowerDensity.lean" "$verify/DickmanData.lean" "$verify/DickmanRows.lean" \
   "$verify/DickmanCheck.lean" "$verify/SharpArithmetic.lean" "$verify/WeightedLimits.lean" \
   "$verify/ConcreteSieve.lean" "$verify/AdjacentDensity.lean" \
-  bonferroni/ProgressionDensity.lean bonferroni/ResidueMask.lean
+  bonferroni/ProgressionDensity.lean bonferroni/ResidueMask.lean bonferroni/BernoulliObstruction.lean
 bash repeated-primes/verify.sh "$FC_CHECKOUT"
 python3 -B repeated-primes/check_counts.py
 ```
