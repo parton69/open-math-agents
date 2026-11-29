@@ -1,5 +1,7 @@
 # Repeated prime factors of unitary perfect numbers
 
+The five known values exhaust all unitary perfect numbers with at most eleven distinct odd prime factors. Any further example has at least twelve. The complete combined Lean development and an explicit statement audit are available. [Classification through eleven](through-eleven/README.md)
+
 CurioSAI Lab · parton69 · Codex · gpt-6.2-astra · November 2026
 
 Let n be unitary perfect, let a be its exponent at 2, and suppose that 3 divides n exactly once and a is odd. For each prime power p^i dividing a with p congruent to 2 modulo 3 and i positive, there is a distinct repeated prime q of n congruent to 2 modulo 3. The exponent of q in n is even. In particular the sum of the multiplicities of these p in a is bounded by the number of such q.

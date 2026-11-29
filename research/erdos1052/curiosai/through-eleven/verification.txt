@@ -1,0 +1,6 @@
+SHA-256 aa08b196dc8e2c4e950b9197462660011c5ce5b3bc71e550214810058da009fa
+Verified all 2758 manifest members, including 2751 Lean modules. Source declaration and prohibited tactic scan: []
+'OMA.ComponentSearch.atMostEleven_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ComponentSearch.new_unitary_perfect_has_twelve_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ComponentSearch.classified_eleven_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ComponentSearch.any_further_example_has_twelve_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
