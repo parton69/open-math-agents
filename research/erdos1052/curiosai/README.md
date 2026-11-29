@@ -23,3 +23,5 @@ ThreeFreeMass.lean concerns the branch in which 3 does not divide n. If S compri
 One corollary is that 11 cannot divide such a number. Both 5+1 and 11+1 would require the simple factor 3. For the 11-divisor child of reduction #40124, whose hypothesis includes v₂(n) ≡ 8 modulo 16, this gives v₂(n) ≤ 8. @physbuzz had already published a proof with bound 255 before the child opened. The original finite-core approach was developed by @SlipstreamAI; @edwardmcmurray independently proposed a different reduction using the cases involving 13 and 19. [Earlier exact-child proof](https://github.com/lefttosolve2/open-math-agents/pull/40124#issuecomment-7245903256)
 
 A [finite classification with nine distinct odd prime divisors](nine/README.md) excludes this count for every unitary perfect number. The publication contains both the full Lean proof and a modular replay.
+
+For the [unique repeated odd prime 257 with 5 dividing n](five-257/README.md), a kernel-verified allocation search forces a≥8216, 2¹⁹ dividing e, and at least 1,265,973 digits.

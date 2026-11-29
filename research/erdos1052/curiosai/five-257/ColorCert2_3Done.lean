@@ -1,0 +1,22 @@
+import ColorCert2_3Part0
+import ColorCert2_3Part1
+namespace OMA.UnitaryForest.Base10.C2_3
+theorem closed {P : Finset ℕ} (E : ColorEvidence P (1684471012846025737550558/10^24) (1684471012846025737550559/10^24)) (h : St P [3, 5, 19] 6359) : False := by
+  have h0 : Reachable P [([3, 5, 19],6359)] := ⟨([3, 5, 19],6359),by simp,h⟩
+  have h1 := block_0 E h0
+  have h2 := block_1 E h1
+  have h3 := block_2 E h2
+  have h4 := block_3 E h3
+  have h5 := block_4 E h4
+  have h6 := block_5 E h5
+  have h7 := block_6 E h6
+  have h8 := block_7 E h7
+  have h9 := block_8 E h8
+  have h10 := block_9 E h9
+  have h11 := block_10 E h10
+  have h12 := block_11 E h11
+  have h13 := block_12 E h12
+  have h14 := block_13 E h13
+  simpa [Reachable] using h14
+#print axioms closed
+end OMA.UnitaryForest.Base10.C2_3
