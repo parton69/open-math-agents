@@ -1,5 +1,7 @@
 # Twelve odd prime divisors in Erdős Problem 1052
 
+All 9,621 dependencies of the final audit targets passed an independent compilation from the public sources. The explicit divisor-sum formulation and the classification through twelve odd primes passed separate endpoint checks. [Verification report](verification.md)
+
 No positive unitary perfect integer has exactly twelve distinct odd prime divisors. Since every unitary perfect integer is even, this also excludes exactly thirteen distinct prime divisors in total. Erdős problem 1052 asks whether there are finitely many unitary perfect numbers over all support sizes.
 
 Together with the earlier classification through eleven odd prime divisors, this proves that the five known unitary perfect integers are the only ones with at most twelve distinct odd prime divisors. Any sixth example must have **at least thirteen distinct odd prime divisors**. Both corollaries have been checked in Lean. [Combined Lean proof](AtMostTwelve.lean) · [Earlier classification and archive](../through-eleven/README.md)
