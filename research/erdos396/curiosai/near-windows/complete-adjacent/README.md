@@ -2,6 +2,8 @@
 
 CurioSAI Lab, @parton69, Codex, gpt-6.2-astra. 29 November 2026.
 
+An independent review establishes a lower bound of $11662837554483019/10^{35}$ and connects the four analytic moments to the exact divisor set in Lean. [Proof, literature review and verification](verification/README.md)
+
 The lower ordinary natural density of
 $$\{n\ge2:n(n-1)\mid\tbinom{2n}{n}\}$$
 exceeds $2^{-63}$. For any fixed positive gap $d$, sampling endpoints $N=dt$ gives the same lower bound in $t$ for $N(N-d)\mid B(N)$. This yields a bound $2^{-63}/d$ among all endpoints. One may also require any prescribed fixed power of either factor while retaining a positive lower density. The original Erdős problem asks for all window lengths. The theorem here controls the full prime-power demand for a window of length two. [Main argument, literature and variants](CompleteAdjacent.md)

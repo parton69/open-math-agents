@@ -1,0 +1,5 @@
+fixed tag interval 81/1000 1/12 smooth anchor 11
+rho(11) lower 6.629086411362019e-13 tilted smooth lower 0.12700338144974543 bad medium upper 0.11979043665449968
+own deficiency upper 3.173343620535868e-15 weighted success lower 3.8746025850005186e-19
+after the fourth-moment truncation, ordinary lower density strictly exceeds 1.11100747357025e-19
+rational lower bound rounded down: 1111007473570249 / 10^34

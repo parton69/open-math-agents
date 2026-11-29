@@ -1,0 +1,36 @@
+WeightedSieve.lean
+'CurioSAI.CompletePair.excess_pairs' depends on axioms: [propext]
+'CurioSAI.CompletePair.weighted_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.CompletePair.weighted_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=5.01 peak_kib=6834116
+AdjacentDivisibilityTransfer.lean
+'OMA.AdjacentDivisibilityTransfer.paid_powers_at_upper' depends on axioms: [propext, Quot.sound]
+'OMA.AdjacentDivisibilityTransfer.paid_pair_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.AdjacentDivisibilityTransfer.paid_powers_at_twice_lower' depends on axioms: [propext, Quot.sound]
+seconds=2.44 peak_kib=3364360
+DyadicLowerDensity.lean
+'CurioSAI.AdjacentDensity.lowerDensity_of_dyads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.AdjacentDensity.adjacent_density_of_dyads' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=2.77 peak_kib=3381672
+DickmanData.lean
+seconds=0.66 peak_kib=997816
+DickmanRows.lean
+seconds=169.40 peak_kib=6692056
+DickmanCheck.lean
+'OMA.SharpAdjacent.nodal_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=1.73 peak_kib=1780496
+SharpArithmetic.lean
+'OMA.SharpAdjacent.density_floor_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.SharpAdjacent.sharp_deduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=5.56 peak_kib=3664104
+WeightedLimits.lean
+'OMA.SharpAdjacent.eventual_ordinary_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=3.30 peak_kib=3491532
+ConcreteSieve.lean
+'CurioSAI.AdjacentDensity.tag_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.AdjacentDensity.concrete_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=5.52 peak_kib=6841960
+AdjacentDensity.lean
+'CurioSAI.AdjacentDensity.adjacent_density_of_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.AdjacentDensity.adjacent_density_gt_two_neg_63' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=5.07 peak_kib=6831860
