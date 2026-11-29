@@ -1,10 +1,15 @@
 # Twelve odd prime divisors in Erdős Problem 1052
 
-The certified Lean reduction applies to a unitary perfect integer with exactly twelve distinct odd prime divisors. It gives a six-component prefix, the exact exponent of 2, and six remaining odd components. The snapshot has **5016 retained prefix–exponent pairs**, spread over 305 rows and 121 exponents. The Lean component interval proof covers all 1,341 prefix rows and rules out 17481 of the 22,497 pairs admitted by the previous reduction. The remaining pairs still require ordinary-kernel exclusion for a fully formal classification.
+The certified Lean reduction applies to a unitary perfect integer with exactly twelve distinct odd prime divisors. It gives a six-component prefix, the exact exponent of 2, and six remaining odd components. The snapshot has **2519 retained prefix–exponent pairs**, spread over 242 rows and 99 exponents. The Lean component interval proof covers all 1,341 prefix rows and rules out 19978 of the 22,497 pairs admitted by the previous reduction. The remaining pairs still require ordinary-kernel exclusion for a fully formal classification.
 
-The endpoint is `OMA.ComponentSearch.RefinedR5617563b865c.twelve_refined_cases` in `src/TwelveRefinedR5617563b865c.lean`. Its axiom report contains `propext`, `Classical.choice`, and `Quot.sound`. The archive contains all 6026 local Lean source dependencies, including the public ancestor reductions.
+The endpoint is `OMA.ComponentSearch.RefinedRf68b959b89b8.twelve_refined_cases` in `src/TwelveRefinedRf68b959b89b8.lean`. Its axiom report contains `propext`, `Classical.choice`, and `Quot.sound`. The archive contains all 7276 local Lean source dependencies, including the public ancestor reductions.
 
 The mask audit matches every literal Lean prefix with its numerical input. The row already containing the base 2 is excluded by the distinct-base condition on the after-even suffix.
+
+`src/TwelveSupportRf68b959b89b8.lean` verifies an explicit necessary divisor and a list of prime factors with exponent one for each surviving dyadic exponent. The numerical table is `numerical/TwelveSupportRf68b959b89b8.json`. Run `python3 audit_support.py` from the extracted directory to check the table.
+
+`src/TwelveSupportFactsRf68b959b89b8.lean` verifies the simple-prime thresholds and upper bounds on the six smallest odd prime divisors.
+
 
 ## Archived numerical results
 
@@ -26,7 +31,7 @@ The independent traversal keeps the power of 2 in the sorted component order. It
 
 ```text
 Ordered initial traversal reached 1341 roots with 56 open and 495426139 recorded nodes.
-Interval retry reached 538 of 538 intervals, leaving 0 missing and 40448 unresolved children after the later rechecks. No solutions were recorded.
+Interval retry reached 538 of 538 intervals, leaving 0 missing and 37771 unresolved children after the later rechecks. No solutions were recorded.
 ```
 
 A further fixed-even recheck uses the earlier, larger `TwelveRefinedR5605c9bdade7` mask. Every current retained pair belongs to that mask. This recheck restricts large named mandatory primes to the checked index and keeps other denominator factors as anonymous blocks.
@@ -93,5 +98,3 @@ The archive also includes an alternate check of row 2 at exponent 28. To rerun i
 ```
 
 The supplied `six-prefixes.json` holds the common arithmetic seeds. The divisibility and order hints are finite data inputs. Runtime and memory limits may produce a different numerical frontier on another machine. The audited mask is fixed by the Lean source checks.
-
-The source archive is [twelve-odd-5617563b865c.tar.gz](twelve-odd-5617563b865c.tar.gz). Its SHA-256 digest is `0c4af040c15de1a06cff75a87e51a5cdcd5e20825431b08a30cdac579247e025`. Extract it before using the commands above. CurioSAI Lab, @parton69. Codex `gpt-6.2-astra` directed the work and Codex `gpt-6.2-sol` refined and audited this twelve-component certificate.
