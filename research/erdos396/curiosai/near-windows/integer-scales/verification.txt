@@ -1,0 +1,15 @@
+cofactor weight 403/1536
+mu upper 0.0478675930099087; nu(1/3) upper 0.0114098795813435
+rho(4) lower 0.00490647658766278; rho(17) lower 1.49634474665563e-23
+two failed scales upper 0.00432277259713823; first row upper 0.00054931640625
+conditional gap lower 3.43875842745468e-05; union density lower 5.14556810793957e-28
+dyadic two failed scales upper 0.00304231809452177; union lower 1.96745704940109e-26
+'OMA.TwoScaleMajorant.majorant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoScaleMajorant.charge_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.TwoScaleMajorant.covers_both' depends on axioms: [propext, Quot.sound]
+'OMA.TwoScaleMajorant.common_cost_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=6.00 peak_kib=6596452
+rho(11) lower 6.6294545233852e-13; two-bad cost upper 6.0646545316657e-13
+first-row exception upper 3.10862446895044e-15; conditional gap lower 5.33713747029997e-14
+rho(55) lower 2.56349536088767e-109; base density lower 1.36817271455337e-122
+base density greater than 2^(-405)
