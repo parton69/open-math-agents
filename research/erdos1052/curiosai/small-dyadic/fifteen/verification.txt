@@ -1,0 +1,9 @@
+'OMA.ComponentSearch.classify_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+616.44 s 11144052 KiB
+'OMA.ComponentSearch.exclude_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ComponentSearch.classify_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+14.53 s 6935828 KiB
+'classification_through_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ComponentSearch.exclude_14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.ComponentSearch.exclude_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+25.24 s 6924696 KiB
