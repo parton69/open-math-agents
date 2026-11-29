@@ -1,0 +1,8 @@
+import BoundedPages
+
+/-! Verified interval in the ten-odd-prime component search. -/
+namespace OMA.ComponentSearch
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+theorem Bound20X67L836H1028 : ChildRange ((strongStart zeroState 20).advance 67) 4 836 1028 := childRange_all (by decide +kernel)
+end OMA.ComponentSearch

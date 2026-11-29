@@ -25,3 +25,5 @@ One corollary is that 11 cannot divide such a number. Both 5+1 and 11+1 would re
 A [finite classification with nine distinct odd prime divisors](nine/README.md) excludes this count for every unitary perfect number. The publication contains both the full Lean proof and a modular replay.
 
 For the [unique repeated odd prime 257 with 5 dividing n](five-257/README.md), a kernel-verified allocation search forces a≥8216, 2¹⁹ dividing e, and at least 1,265,973 digits.
+
+The [ten-prime exclusion](ten/README.md) rules out exactly ten distinct odd prime divisors without any bound on the integer. Together with Wall and our nine-prime exclusion, any sixth unitary perfect number must have at least eleven distinct odd prime divisors.
