@@ -49,13 +49,15 @@ For the reverse relation, if $b\in A_{d/p}$, every $b+jd/p$ is cube-smooth. Ever
 \Delta(A_d\cap p\mathbb N)=\frac1p\Delta(A_{d/p}).
 \]
 
-Thus the unrestricted noncoprime-start assertion above captures precisely the absence of a least-step obstruction once one recurring step is known. Determining the joint arithmetic of the eighteen offsets remains necessary.
+For each fixed length with one known recurring step, the unrestricted noncoprime-start assertion is equivalent to positive upper density of the unit-spaced cube-smooth progressions. The least-step argument gives the forward implication. For the converse take $a=dm$ with $m\in A_1$. For large $m$, all $d(m+j)$ are cube-smooth because their new prime factors divide the fixed integer $d$. Those starts have density at least $\Delta(A_1)/d$ within the dyadic limsup, and every nonunit $d$ divides each of its starts. Determining this joint arithmetic for the eighteen offsets remains necessary.
 
 ## An exact normalization for finite descent
 
 For fixed positive integers $C,d$ impose $d q^3\le C(a+jd)$ for every prime of each progression entry, with the lower cutoff $a\ge d(C^2+10)$. For each fixed $C,d$, this changes membership in $A_d$ by a set of density zero. On $[X,2X)$ a changed start has some prime divisor in a band $[c_1 X^{1/3},c_2 X^{1/3}]$ with positive constants depending on $C,d,k$. The same Chebyshev count applies to each of the $k$ translates. The fixed lower cutoff costs finitely many integers.
 
 Division by a common prime $p\mid\gcd(a,d)$ preserves the normalized inequalities exactly. For every prime $q\mid a/p+j(d/p)$, multiply by $p$, apply the old bound, and cancel $p$. The lower cutoff divides exactly as well. Prefix counts with the same upper endpoint $X$ contain every compressed start because $a/p\le a<X$. Start the descent with $C=d$ at the first recurring step. Holding $C$ fixed throughout yields step one. Then $q^3\le Cx$ and $x\ge C^2$ imply $q^2\le x$, by splitting at $q=C$. For $k=18$ the centres $a+8$ give the registered eighteen-term square-smooth condition. This normalization makes the finite implication independent of estimates about primes in short multiplicative bands.
+
+The ordinary Lean theorem `CarryPrimeStrip.normalized_change` bounds the symmetric difference by $X/b$ in every sufficiently large prefix, for each fixed $b$. The theorem `CarryRawSmoothStep.nonprimitive_iff_registry` identifies the resulting ordinary noncoprime-start statistic with the normalized hypothesis for all finite lengths. The finite-pigeonhole step also allows the common prime to vary with the counted start. The theorem `CarryLeastPrimeDescent.scalar_compression_iff` proves positive upper density is preserved in both directions under every fixed positive integer dilation when the original starts are restricted to multiples of that dilation. Its least-step corollary proves (1). These proofs use the standard Lean axioms. [Prime-strip proof](SmoothPrimeStrip.lean) [Residue equivalence](RawSmoothStep.lean) [Scalar and least-step proofs](LeastPrimeDescent.lean)
 
 ## Comparison with stable-set results
 
@@ -76,3 +78,5 @@ This construction identifies a fixed exceptional triple compatible with all the 
 The [arbitrary-length recurrence proof](Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R2.H2.R4.H1.R1.H1.lean) is accepted by the Lean kernel. Every fixed length uses the same positive-density prime band and its own finite Szemerédi block size.
 
 The kernel-checked [prime-strip estimate](SmoothPrimeStrip.lean) shows that fixed rescalings of the cubic smoothness threshold change a set of starts of density zero. The [raw common-prime equivalence](RawSmoothStep.lean) proves that the second hypothesis in the registered reduction is equivalent to the following statement. For each fixed progression length and each step $d>1$ with a positive upper density of cube-smooth progressions, the subset of starts $a$ satisfying $\gcd(a,d)>1$ has positive upper density. This arithmetic assertion is open. The prime-strip module imports Mathlib. The equivalence imports the prime-strip module and the registered parent reduction in this directory.
+
+The [scalar compression theorem](LeastPrimeDescent.lean) also proves that, if the least recurring step exceeds one, then its starts sharing a factor with the step have upper density zero. It imports the common-prime equivalence above.
