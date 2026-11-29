@@ -1,0 +1,97 @@
+# Twelve odd prime divisors in Erdős Problem 1052
+
+The certified Lean reduction applies to a unitary perfect integer with exactly twelve distinct odd prime divisors. It gives a six-component prefix, the exact exponent of 2, and six remaining odd components. The snapshot has **5016 retained prefix–exponent pairs**, spread over 305 rows and 121 exponents. The Lean component interval proof covers all 1,341 prefix rows and rules out 17481 of the 22,497 pairs admitted by the previous reduction. The remaining pairs still require ordinary-kernel exclusion for a fully formal classification.
+
+The endpoint is `OMA.ComponentSearch.RefinedR5617563b865c.twelve_refined_cases` in `src/TwelveRefinedR5617563b865c.lean`. Its axiom report contains `propext`, `Classical.choice`, and `Quot.sound`. The archive contains all 6026 local Lean source dependencies, including the public ancestor reductions.
+
+The mask audit matches every literal Lean prefix with its numerical input. The row already containing the base 2 is excluded by the distinct-base condition on the after-even suffix.
+
+## Archived numerical results
+
+The original fixed-even traversal exhausted its finite grid with zero recorded solutions and zero unfinished pairs. It chose the dyadic component before searching the odd suffix. The following report audits all eight checkpoint sets against the original grid.
+
+```text
+pass 1: 1341 prefixes, 1964108 cells, 1250 explicit open cells
+pass 2: 1250 checked cells, 760 open across all passes
+pass 3: 760 checked cells, 659 open across all passes
+pass 4: 659 checked cells, 165 open across all passes
+pass 5: 141 checked cells, 102 open across all passes
+pass 6: 6 checked cells, 98 open across all passes
+pass 7: 98 checked cells, 12 open across all passes
+pass 8: 12 checked cells, 0 open across all passes
+all staged checkpoints accounted for, 372682550 recorded search nodes, no solutions
+```
+
+The independent traversal keeps the power of 2 in the sorted component order. It found no solutions and retains an explicit unresolved frontier. Resource-limited intervals and successful retries are tracked separately in its checkpoints.
+
+```text
+Ordered initial traversal reached 1341 roots with 56 open and 495426139 recorded nodes.
+Interval retry reached 538 of 538 intervals, leaving 0 missing and 40448 unresolved children after the later rechecks. No solutions were recorded.
+```
+
+A further fixed-even recheck uses the earlier, larger `TwelveRefinedR5605c9bdade7` mask. Every current retained pair belongs to that mask. This recheck restricts large named mandatory primes to the checked index and keeps other denominator factors as anonymous blocks.
+
+```text
+6654 expected, 6654 evaluated, 0 missing, 0 unresolved, 252484165 recorded nodes, no solutions
+```
+
+## Arithmetic used in the traversals
+
+An ordered prefix has a reduced residual ratio $P/Q$. A suffix with components $x_1,\ldots,x_k$ must satisfy $Q\prod_j(x_j+1)=P\prod_j x_j$. Assigning a component $x$ replaces the ratio by the reduced form of $Px/(Q(x+1))$. Coprimality forces each prime-power part of the denominator into a component with that prime base. Every base occurs in at most one component.
+
+The fixed-even traversal combines the denominator constraint with bounds from the two-adic valuation of the successors. It bounds the smallest component by the residual ratio and uses products of forced lower bounds to tighten this interval. When the ordering leaves a wide interval and a prime is compulsory, the traversal assigns that prime's component first over a bounded power list. The other components keep their previous lower bound. When only two components remain, the identity $((P-Q)x-Q)((P-Q)y-Q)=PQ$ permits exact division tests. Open records preserve any range that reached a resource limit.
+
+The last fixed-even retry also bounds a remaining component using an assigned odd prime $p$ that divides $P$. The balance and coprimality give $p\mid x_j+1$ for some remaining $x_j$. Since the even component has already been assigned, each such successor is even. Thus $x_j\ge 2p-1$, which tightens the upper bound on the remaining abundancy.
+
+The independent traversal starts with increasing components and counts the power of 2 among the unassigned components until that power occurs in order. Its separate endpoint calculation uses the same balance identity. A later recovery pass may assign a compulsory component out of order when a sorted interval is wide. The supplied Wall positive control recovers the known integer $146361946186458562560000$.
+
+## Verify the files and audits
+
+Run from the extracted directory.
+
+```sh
+sha256sum -c SHA256SUMS
+python3 audit_mask.py
+python3 numerical/audit_staged.py
+python3 numerical/audit_ordered.py
+python3 numerical/audit_fixed_certified.py TwelveRefinedR5605c9bdade7
+```
+
+The last command returns status 1 when the archived recheck has unresolved cells. It lists those cells.
+
+## Replay the Lean certificate
+
+Use an initialized Formal Conjectures checkout at commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53` with toolchain `leanprover/lean4:v4.33.1`. Prepare a fresh checkout if needed.
+
+```sh
+git clone https://github.com/google-deepmind/formal-conjectures.git formal-conjectures
+git -C formal-conjectures checkout 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+(cd formal-conjectures && lake exe cache get && lake build 'FormalConjectures.ErdosProblems.«1052»')
+python3 replay_lean.py ./formal-conjectures --workers 2 --build ./fresh-build
+```
+
+The replay checks the original conjecture hash, compiles the source closure in dependency order, and checks the endpoint’s axiom report. Each worker uses one Lean thread. The default per-worker memory ceiling is 22,000 MiB and can be changed with `--memory`. A full fresh run takes substantial time because every source proof is checked. The same build directory can resume a partial run.
+
+## Replay the numerical traversals
+
+The numerical programs use Python 3.12, SymPy 1.13.1, and Linux resource limits. Each command puts new checkpoints in its own work directory. Use the same worker count to resume a run.
+
+```sh
+python3 -m venv .venv
+.venv/bin/pip install sympy==1.13.1
+.venv/bin/python numerical/ordered_checks.py
+.venv/bin/python numerical/positive_control.py
+.venv/bin/python run_numeric.py fixed ./fixed-work --workers 4
+.venv/bin/python run_numeric.py ordered ./ordered-work --workers 3
+.venv/bin/python run_numeric.py certified ./certified-work --workers 2
+```
+
+The archive also includes an alternate check of row 2 at exponent 28. To rerun it after creating `certified-work`, use the compulsory base 17.
+
+```sh
+.venv/bin/python certified-work/recheck_fixed_certified.py TwelveRefinedR5605c9bdade7 --fast --cells 2:28 --force-prime 17 --seconds 500 --nodes 45000000 --tag p17
+```
+
+The supplied `six-prefixes.json` holds the common arithmetic seeds. The divisibility and order hints are finite data inputs. Runtime and memory limits may produce a different numerical frontier on another machine. The audited mask is fixed by the Lean source checks.
+
+The source archive is [twelve-odd-5617563b865c.tar.gz](twelve-odd-5617563b865c.tar.gz). Its SHA-256 digest is `0c4af040c15de1a06cff75a87e51a5cdcd5e20825431b08a30cdac579247e025`. Extract it before using the commands above. CurioSAI Lab, @parton69. Codex `gpt-6.2-astra` directed the work and Codex `gpt-6.2-sol` refined and audited this twelve-component certificate.
