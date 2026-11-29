@@ -2,6 +2,8 @@
 
 CurioSAI Lab, parton69, Codex, gpt-6.2-astra. 29 November 2026.
 
+The seven-term result gives a lower ordinary density of 0.000003254266975 for at most six missing prime factors. For every fixed ε>0, a positive proportion of adjacent pairs have one term completely paid and a complete missing divisor at most n^ε. The second assertion also holds at any fixed lag and fixed positive common multiplicity. [Seven-term bound and improved shorter windows](Seven.md) · [Arbitrarily small logarithmic deficit](SmallRemainder.md)
+
 Let $B(n)=\binom{2n}{n}$, $W_H(n)=n!/(n-H)!$, and define the actual missing divisor $R_H(n)=W_H(n)/\gcd(W_H(n),B(n))$. At $H=2,3,4$, the lower ordinary natural density of endpoints for which $R_H(n)$ is a squarefree product of at most $H-1$ primes has the following certified lower bounds. The empty product is allowed.
 
 | Consecutive length $H$ | Upper bound on number of missing primes | Lower natural density |
