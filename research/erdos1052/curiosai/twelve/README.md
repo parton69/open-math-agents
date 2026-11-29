@@ -2,7 +2,7 @@
 
 The certified Lean reduction applies to a unitary perfect integer with exactly twelve distinct odd prime divisors. It gives a six-component prefix, the exact exponent of 2, and six remaining odd components. The snapshot has **2230 retained prefix–exponent pairs**, spread over 201 rows and 97 exponents. The Lean component interval proof covers all 1,341 prefix rows and rules out 20267 of the 22,497 pairs admitted by the previous reduction. The remaining pairs still require ordinary-kernel exclusion for a fully formal classification.
 
-The endpoint is `OMA.ComponentSearch.RefinedR7fa674525268.twelve_refined_cases` in `src/TwelveRefinedR7fa674525268.lean`. Its axiom report contains `propext`, `Classical.choice`, and `Quot.sound`. The archive contains all 7748 local Lean source dependencies, including the public ancestor reductions.
+The endpoint is `OMA.ComponentSearch.RefinedR7fa674525268.twelve_refined_cases` in `src/TwelveRefinedR7fa674525268.lean`. Its axiom report contains `propext`, `Classical.choice`, and `Quot.sound`. The archive contains all 7749 local Lean source dependencies, including the public ancestor reductions.
 
 The mask audit matches every literal Lean prefix with its numerical input. The row already containing the base 2 is excluded by the distinct-base condition on the after-even suffix.
 
@@ -17,6 +17,8 @@ S. W. Graham proved in 1989 that the unitary perfect integers with squarefree od
 `src/TwelveSquarefreeClosedRf68b959b89b8.lean` proves that a unitary perfect integer with twelve distinct odd prime divisors cannot have squarefree odd part. The final source checks every pair in the squarefree mask with an exact suffix verifier.
 
 `src/TwelveNonsquarefreeR7fa674525268.lean` combines the residual case reduction with the proof that every potential case has nonsquarefree odd part.
+
+`src/TwelveRepeatedPrimeR7fa674525268.lean` shows that some odd prime at least eleven appears with exponent at least two in any potential case.
 
 
 ## Archived numerical results
@@ -39,7 +41,7 @@ The independent traversal keeps the power of 2 in the sorted component order. It
 
 ```text
 Ordered initial traversal reached 1341 roots with 56 open and 495426139 recorded nodes.
-Interval retry reached 538 of 538 intervals, leaving 0 missing and 37067 unresolved children after the later rechecks. No solutions were recorded.
+Interval retry reached 538 of 538 intervals, leaving 0 missing and 37044 unresolved children after the later rechecks. No solutions were recorded.
 ```
 
 A further fixed-even recheck uses the earlier, larger `TwelveRefinedR5605c9bdade7` mask. Every current retained pair belongs to that mask. This recheck restricts large named mandatory primes to the checked index and keeps other denominator factors as anonymous blocks.
@@ -107,4 +109,4 @@ The archive also includes an alternate check of row 2 at exponent 28. To rerun i
 
 The supplied `six-prefixes.json` holds the common arithmetic seeds. The divisibility and order hints are finite data inputs. Runtime and memory limits may produce a different numerical frontier on another machine. The audited mask is fixed by the Lean source checks.
 
-The [portable archive](twelve-odd-7fa674525268.tar.gz) has SHA-256 `776c63c136529ba6d7d8d15ef11b78d12f28d27acfa4cb0c62df2299a328bf3b`. An independent reader matched all 7,844 manifest entries against the compressed file.
+The [portable archive](twelve-odd-7fa674525268-nonsquarefree.tar.gz) has SHA-256 `4174ee6da021c126caa2002e7dc4a3e4f61888478c8453a3a655db05e0933d1b`. An independent reader matched all 7,845 manifest entries against the compressed file.
