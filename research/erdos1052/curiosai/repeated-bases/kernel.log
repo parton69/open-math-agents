@@ -1,0 +1,6 @@
+'CurioSAI.NoThree.simple_base_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.NoThree.leaf_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.NoThree.admissible_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.NoThree.cap_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.NoThree.source_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.NoThree.capacity_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
