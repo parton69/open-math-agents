@@ -1,0 +1,10 @@
+p 2 L 5 actual local mismatch 12 deep 7 all weighted words 13
+p 2 L 8 actual local mismatch 54 deep 46 all weighted words 55
+p 2 L 9 actual local mismatch 88 deep 79 all weighted words 89
+p 2 L 12 actual local mismatch 376 deep 364 all weighted words 377
+p 2 L 15 actual local mismatch 1596 deep 1581 all weighted words 1597
+local growth exponent at 2 0.6942419136306174
+p 3 L 5 actual local mismatch 29 deep 5 all weighted words 33
+p 3 L 8 actual local mismatch 427 deep 139 all weighted words 411
+p 3 L 9 actual local mismatch 1006 deep 366 all weighted words 942
+local growth exponent at 3 0.7592443694250238

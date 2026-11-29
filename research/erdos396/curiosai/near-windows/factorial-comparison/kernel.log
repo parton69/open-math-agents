@@ -1,0 +1,2 @@
+'CurioSAI.FactorialTransfer.factorial_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.FactorialTransfer.large_prime_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
