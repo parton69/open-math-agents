@@ -27,3 +27,5 @@ A [finite classification with nine distinct odd prime divisors](nine/README.md) 
 For the [unique repeated odd prime 257 with 5 dividing n](five-257/README.md), a kernel-verified allocation search forces a≥8216, 2¹⁹ dividing e, and at least 1,265,973 digits.
 
 The [ten-prime exclusion](ten/README.md) rules out exactly ten distinct odd prime divisors without any bound on the integer. Together with Wall and our nine-prime exclusion, any sixth unitary perfect number must have at least eleven distinct odd prime divisors.
+
+For every fixed positive rational abundance and every fixed number of components outside one ordinary prime path, only finitely many supports are possible. The path may have unbounded length and arbitrary positive step exponents. [Proof, general unitary-perfect specialization, and standalone Lean source](prime-path/README.md)
