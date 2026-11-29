@@ -81,7 +81,8 @@ instance : DecidablePred (· ∈ adjacentSet) := fun n => by
   change Decidable (2 ≤ n ∧ n*(n-1) ∣ n.centralBinom)
   infer_instance
 
-private theorem pointwise {X n : ℕ} (hX : 2^18 ≤ X) (hn : n ∈ Ico X (2*X)) :
+/-- The four sieve summands bound the indicator of complete adjacent divisibility pointwise. -/
+theorem pointwise_sieve {X n : ℕ} (hX : 2^18 ≤ X) (hn : n ∈ Ico X (2*X)) :
     smoothTerm X n - lowerLoss X n - upperLoss X n - excessTerm X n ≤
       3 * (if n ∈ adjacentSet then (1 : ℝ) else 0) := by
   obtain ⟨hlo,hhi⟩ := mem_Ico.mp hn
@@ -117,7 +118,8 @@ private theorem pointwise {X n : ℕ} (hX : 2^18 ≤ X) (hn : n ∈ Ico X (2*X))
   · simp only [smoothTerm,lowerLoss,upperLoss,excessTerm,hu,false_and,if_false,sub_zero]
     split <;> norm_num
 
-private theorem indicator_count (S : Set ℕ) [DecidablePred (· ∈ S)] (x : ℕ) :
+/-- Summing a set indicator below a natural endpoint gives its initial count. -/
+theorem indicator_count (S : Set ℕ) [DecidablePred (· ∈ S)] (x : ℕ) :
     (∑ n ∈ range x, if n ∈ S then (1 : ℝ) else 0) = countBelow S x := by
   have heq : S ∩ Set.Iio x = (((range x).filter (· ∈ S) : Finset ℕ) : Set ℕ) := by
     ext n
@@ -131,7 +133,7 @@ theorem concrete_sieve :
       dyadicMean upperLoss X - dyadicMean excessTerm X ≤
       3 * ((countBelow adjacentSet (2*X) - countBelow adjacentSet X)/X) := by
   filter_upwards [eventually_ge_atTop (2^18 : ℕ)] with X hX
-  have hs := sum_le_sum fun n hn => pointwise hX (n:=n) hn
+  have hs := sum_le_sum fun n hn => pointwise_sieve hX (n:=n) hn
   simp only [sum_sub_distrib, ← mul_sum] at hs
   let f := fun n => if n ∈ adjacentSet then (1 : ℝ) else 0
   have hc := sum_range_add_sum_Ico f (show X ≤ 2*X by omega)

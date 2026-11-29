@@ -14,7 +14,7 @@ Let $B(n)=\binom{2n}{n}$, $W_H(n)=n!/(n-H)!$, and define the actual missing divi
 | 3 | 2 | 0.001874573306600 |
 | 4 | 3 | 0.000075207126408 |
 
-This concerns the entire missing divisor, with no omitted prime range. In particular at a positive proportion of adjacent endpoints $n(n-1)$ divides $B(n)$ after removing at most a single prime. Whether there is positive natural density with no missing prime remains unresolved.
+This concerns the entire missing divisor, with no omitted prime range. In particular at a positive proportion of adjacent endpoints $n(n-1)$ divides $B(n)$ after removing at most a single prime. The complete two-term divisibility condition has since been proved on a set of ordinary lower density greater than $2^{-63}$, also within each fixed residue class. [Complete pair](complete-adjacent/verification/README.md) · [Fixed residue classes](../registered-progress/bonferroni/FixedResidueJointBins.md)
 
 The argument uses the published ordinary joint unmarked prime-bin law at **consecutive** integers, the one-site Ford–Konyagin density and our marked prime-product simplex computation. The fixed progression connecting (n) and (n-H) to two consecutive integers is essential for the ordinary-density assertion. [OpenAI, *The joint Dickman law for consecutive integers*, §1.2 and §11](https://github.com/openai/math/tree/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026) [Ford and Konyagin](https://ford126.web.illinois.edu/wwwpapers/binomial.pdf) [Marked simplex theorem](../medium-sieve/README.md)
 

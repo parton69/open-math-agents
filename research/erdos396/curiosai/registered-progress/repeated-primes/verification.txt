@@ -1,0 +1,5 @@
+'CurioSAI.RepeatedPrimes.repeated_failures_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.RepeatedDigits.factorization_eq_one_of_one_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.RepeatedDigits.factorization_eq_high_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.RepeatedDigits.strict_high_words_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+Verified 4 theorems with the standard Lean axioms.
