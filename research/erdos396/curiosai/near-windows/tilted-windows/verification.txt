@@ -1,0 +1,13 @@
+9 gap 0.08456344503645227 lower density 0.0010439931485981763
+18 gap 0.07843283989187645 lower density 0.000242076666332952
+64 gap 0.04709863581959998 lower density 1.1498690385644526e-05
+100 gap 0.022576215241296653 lower density 2.2576215241296654e-06
+125 gap 0.00554675650636379 lower density 3.5499241640728256e-07
+132 gap 0.0007785080605825883 lower density 4.468021467990062e-08
+133 gap 9.732971118527383e-05 lower density 5.502273231119556e-09
+lambda <= 174490407241546356895793641/171798691840000000000000000 variance in 43476197100540173/1000000000000000000 43476197100540189/1000000000000000000 mixed central moment <= 14973319574716431/500000000000000000
+independent density lower 5.502153182061799e-09 H 133
+'CurioSAI.CarryWindow.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.CarryWindow.moment_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurioSAI.CarryWindow.numerical_gap_133' depends on axioms: [propext, Classical.choice, Quot.sound]
+seconds=6.26 peak_kib=6585596
