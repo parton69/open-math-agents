@@ -41,3 +41,19 @@ The arithmetic transfer is independent of any recurrence theorem. The polynomial
 ## Machine-checked arithmetic
 
 `DilatedWindow.lean` proves `OMA.DilatedWindow.nearby`, the signed valuation identity at each center, and `OMA.DilatedWindow.product_primewise_iff`, its exact equivalence for any finite set of offsets and individually chosen exponents. `OMA.DilatedWindow.product_dvd_at_center` assembles the intrinsic divisibilities and the genuine tests at finitely many small primes into the whole product. Run `lake env lean /path/to/DilatedWindow.lean` against event Lean 4.33.1 and Mathlib 0df444a360eaa60ab8c11dca51a86af692955474. The density-zero comparison, Ford–Konyagin and the recurrence step are paper arguments.
+
+## Explicit bounds for unrestricted offset sets
+
+Every prescribed nine distinct integer offsets contain a pair with positive upper natural density of the simultaneous signed divisibilities. For one pair the density is at least $(9c_1-1)/36>0.00076$. Indeed, for each translate let $q$ be its number of marked elements in $G_1$. The elementary inequality $\binom q2\ge q-1$ and the ordinary marginal density give the bound on averaging. In particular a fixed difference $1\le d\le8$ has this property. More generally, if $M c_1>L-1$, any prescribed $M$ offsets contain a fixed $L$-element subset with positive upper natural density of simultaneous divisibility at all selected centers. Use $\binom qL\ge q-(L-1)$ and average. Thus 18 of any 149 distinct prescribed offsets work. This does not give 18 consecutive factors.
+
+Here is an exact lower certificate for the numerical density used above. Ford--Konyagin's Theorem 1 gives $c_1=L(1)$, where $L(x)=\mathbb E\prod_j f(xV_j)$, $f(z)=1-2^{1-\lfloor1/z\rfloor}$ for $0<z\le1$ and $f(0)=1$, and $V_j$ are the uniform stick-breaking lengths. $L$ and $f$ are nonincreasing. Conditioning on the first uniform break gives
+$$xL(x)=\int_0^x f(t)L(x-t)\,dt.$$
+For $x\le1/24$, $1-f(z)\le25\,2^{-23}z$ for $z\le x$, since $(j+1)2^{1-j}$ decreases for $j\ge24$. Therefore $1-25\,2^{-23}x\le L(x)\le1$ by the product union bound and $\sum_j V_j\le1$.
+
+On a grid $k/M$ write $L_k=L(k/M)$ and $f_j=f(j/M)$. On each cell use the lower product of the minima of the two factors, or their maxima for the upper product. This gives
+$$(k-f_1)L_k\ge\sum_{i=1}^{k-1}f_{i+1}L_{k-i},\qquad
+kL_k\le\sum_{i=0}^{k-1}f_iL_{k-i-1}.$$
+The supplied standard-library Python certificate propagates the inequalities by integer arithmetic in units of $2^{-40}$, rounding outwards at every step. With $M=8192$ it gives
+$$\frac{125527394897}{1099511627776}\le c_1\le
+\frac{125811393535}{1099511627776}.$$
+The lower bound exceeds both $1/9$ and $17/149$. Ford and Konyagin's Table 1 gives a substantially more precise numerical estimate. The wider rational enclosure here suffices for the combinatorial inequalities. Run `python3 governor_constant.py 8192`.
