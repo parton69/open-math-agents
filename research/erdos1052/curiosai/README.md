@@ -29,3 +29,5 @@ For the [unique repeated odd prime 257 with 5 dividing n](five-257/README.md), a
 The [ten-prime exclusion](ten/README.md) rules out exactly ten distinct odd prime divisors without any bound on the integer. Together with Wall and our nine-prime exclusion, any sixth unitary perfect number must have at least eleven distinct odd prime divisors.
 
 For every fixed positive rational abundance and every fixed number of components outside one ordinary prime path, only finitely many supports are possible. The path may have unbounded length and arbitrary positive step exponents. [Proof, general unitary-perfect specialization, and standalone Lean source](prime-path/README.md)
+
+If 3 does not divide a unitary perfect integer, at least [4,501 odd primes occur with exponent one](three-free-count/README.md) and the integer exceeds 10^21552. The proof combines successor valuations with rational prices on incompatible exponents. The repository includes the 16-case exact certificate and a standalone Lean proof of the arithmetic inequalities.
