@@ -40,3 +40,5 @@ For a counted start \(a=ds\), divide the progression by \(d\). Its entries becom
 The independent derivation of the first Lean hypothesis uses only a one-variable prime sum and the finite density theorem. The second hypothesis remains open. The conditional implication, including the fixed-step extraction, is formalized in [the exact reduction](Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R2.H2.R1.lean).
 
 The official checker accepted the conditional Lean implication. [Event pull request](https://github.com/lefttosolve2/open-math-agents/pull/106211)
+
+The recurrence input now has a complete [Lean proof](Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R2.H2.R1.H1.lean). It counts ordered prime triples on the scales t⁹ with multiplicity at most 64, then applies the finite Szemerédi theorem in blocks. The combined kernel replay used only `propext`, `Classical.choice`, and `Quot.sound`. The source credits Gabriel Dahia and @LDJAI for the finite Szemerédi formalization, and @drobison00 for the prime-band estimates.
