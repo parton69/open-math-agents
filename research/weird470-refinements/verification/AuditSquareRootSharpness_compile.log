@@ -1,0 +1,20 @@
+'WeirdAbundance.SquareRootSharpness.quadratic_deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SquareRootSharpness.size_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SquareRootSharpness.rational_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SquareRootSharpness.family_exceeds_smaller_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SquareRootSharpness.family_core_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SquareRootSharpness.family_size_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SquareRootSharpness.dyadic_model_core_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SquareRootSharpness.dyadic_model_size_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditSquareRootSharpness.core_coefficient_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditSquareRootSharpness.size_coefficient_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+'WeirdAbundance.OptimalMonotonicity.affine_cube_fifth_decreases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.OptimalMonotonicity.d_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.OptimalMonotonicity.endpoint_square_ratio_increases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.OptimalMonotonicity.endpoint_ratio_increases' depends on axioms: [propext, Classical.choice, Quot.sound]

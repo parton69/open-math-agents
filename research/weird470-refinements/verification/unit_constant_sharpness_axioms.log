@@ -1,0 +1,19 @@
+'WeirdAbundance.UnitSharpness.linear_deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.UnitSharpness.cubic_deficit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.UnitSharpness.rational_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.UnitSharpness.family_exceeds_smaller_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.UnitSharpness.family_coefficient_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.UnitSharpness.dyadic_model_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditUnitConstantSharpness.family_exceeds_smaller_coefficient_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditUnitConstantSharpness.family_coefficient_lower_bound_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditUnitConstantSharpness.dyadic_model_coefficient_lower_bound_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,541 @@
+{
+  "elapsed_seconds": 1191.8625924279968,
+  "modules": [
+    {
+      "module": "OddHighExponent.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 8.614288091000162,
+      "cumulative_peak_rss_kib": 1998912,
+      "user_seconds": 7.186452,
+      "system_seconds": 1.44546
+    },
+    {
+      "module": "OddHighExponent.Certificate000",
+      "exit_code": 0,
+      "elapsed_seconds": 4.61681677200022,
+      "cumulative_peak_rss_kib": 2007272,
+      "user_seconds": 3.257441,
+      "system_seconds": 1.3584750000000003
+    },
+    {
+      "module": "OddHighExponent.Certificate001",
+      "exit_code": 0,
+      "elapsed_seconds": 7.095934511999985,
+      "cumulative_peak_rss_kib": 2171644,
+      "user_seconds": 5.789254999999999,
+      "system_seconds": 1.278219
+    },
+    {
+      "module": "OddHighExponent.Certificate002",
+      "exit_code": 0,
+      "elapsed_seconds": 11.688498065999738,
+      "cumulative_peak_rss_kib": 2440916,
+      "user_seconds": 10.639159,
+      "system_seconds": 1.004695
+    },
+    {
+      "module": "OddHighExponent.Certificate003",
+      "exit_code": 0,
+      "elapsed_seconds": 27.745266591000018,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 22.240534999999998,
+      "system_seconds": 5.318983
+    },
+    {
+      "module": "OddHighExponent.Certificate004",
+      "exit_code": 0,
+      "elapsed_seconds": 18.902785641000264,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 17.220255,
+      "system_seconds": 1.6750119999999997
+    },
+    {
+      "module": "OddHighExponent.Certificate005",
+      "exit_code": 0,
+      "elapsed_seconds": 14.722203186000115,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 13.459397000000003,
+      "system_seconds": 1.2381689999999992
+    },
+    {
+      "module": "OddHighExponent.Certificate006",
+      "exit_code": 0,
+      "elapsed_seconds": 10.939369497999905,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 9.920075999999995,
+      "system_seconds": 1.0143910000000016
+    },
+    {
+      "module": "OddHighExponent.Certificate007",
+      "exit_code": 0,
+      "elapsed_seconds": 8.793518832999325,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 7.728740999999999,
+      "system_seconds": 1.0667429999999989
+    },
+    {
+      "module": "OddHighExponent.Certificate008",
+      "exit_code": 0,
+      "elapsed_seconds": 9.102791440999681,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 7.884849000000003,
+      "system_seconds": 1.2263850000000005
+    },
+    {
+      "module": "OddHighExponent.Certificate009",
+      "exit_code": 0,
+      "elapsed_seconds": 11.466355993999969,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 9.947688999999997,
+      "system_seconds": 1.474124999999999
+    },
+    {
+      "module": "OddHighExponent.Certificate010",
+      "exit_code": 0,
+      "elapsed_seconds": 17.75716094299969,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 14.803098000000006,
+      "system_seconds": 2.906912
+    },
+    {
+      "module": "OddHighExponent.Certificate011",
+      "exit_code": 0,
+      "elapsed_seconds": 11.262519570999757,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 10.330229000000003,
+      "system_seconds": 0.9157940000000018
+    },
+    {
+      "module": "OddHighExponent.Certificate012",
+      "exit_code": 0,
+      "elapsed_seconds": 31.631402248000086,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 29.795627999999994,
+      "system_seconds": 1.7533739999999973
+    },
+    {
+      "module": "OddHighExponent.Certificate013",
+      "exit_code": 0,
+      "elapsed_seconds": 21.856586629999583,
+      "cumulative_peak_rss_kib": 3261256,
+      "user_seconds": 20.544607000000013,
+      "system_seconds": 1.2210430000000017
+    },
+    {
+      "module": "OddHighExponent.Certificate014",
+      "exit_code": 0,
+      "elapsed_seconds": 98.05348351300017,
+      "cumulative_peak_rss_kib": 4094600,
+      "user_seconds": 84.70913099999999,
+      "system_seconds": 11.871154999999998
+    },
+    {
+      "module": "OddHighExponent.Certificate015",
+      "exit_code": 0,
+      "elapsed_seconds": 102.5123678179998,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 89.55857599999999,
+      "system_seconds": 8.001506
+    },
+    {
+      "module": "OddHighExponent.Certificate016",
+      "exit_code": 0,
+      "elapsed_seconds": 18.404874056000153,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 11.175591999999995,
+      "system_seconds": 2.6936740000000015
+    },
+    {
+      "module": "OddHighExponent.Certificate017",
+      "exit_code": 0,
+      "elapsed_seconds": 13.757292387999769,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 12.568768000000034,
+      "system_seconds": 1.156922999999999
+    },
+    {
+      "module": "OddHighExponent.Certificate018",
+      "exit_code": 0,
+      "elapsed_seconds": 24.412981305999892,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 22.86316499999998,
+      "system_seconds": 1.4991890000000012
+    },
+    {
+      "module": "OddHighExponent.Certificate019",
+      "exit_code": 0,
+      "elapsed_seconds": 37.363776494000376,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 35.63959299999999,
+      "system_seconds": 1.6579559999999987
+    },
+    {
+      "module": "OddHighExponent.Certificate020",
+      "exit_code": 0,
+      "elapsed_seconds": 36.32487558499997,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 33.73595,
+      "system_seconds": 2.5015570000000054
+    },
+    {
+      "module": "OddHighExponent.Certificate021",
+      "exit_code": 0,
+      "elapsed_seconds": 32.43506592899939,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 30.800313000000017,
+      "system_seconds": 1.5407299999999964
+    },
+    {
+      "module": "OddHighExponent.Certificate022",
+      "exit_code": 0,
+      "elapsed_seconds": 21.178981117999683,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 19.47920499999998,
+      "system_seconds": 1.6433680000000024
+    },
+    {
+      "module": "OddHighExponent.Certificate023",
+      "exit_code": 0,
+      "elapsed_seconds": 17.363323159000174,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 16.018678999999963,
+      "system_seconds": 1.3259279999999976
+    },
+    {
+      "module": "OddHighExponent.Certificate024",
+      "exit_code": 0,
+      "elapsed_seconds": 11.197969001999809,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.21218900000008,
+      "system_seconds": 0.9859209999999976
+    },
+    {
+      "module": "OddHighExponent.Certificate025",
+      "exit_code": 0,
+      "elapsed_seconds": 11.518937777999781,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.202031999999917,
+      "system_seconds": 1.3259340000000037
+    },
+    {
+      "module": "OddHighExponent.Certificate026",
+      "exit_code": 0,
+      "elapsed_seconds": 7.892248336999728,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 6.806290000000104,
+      "system_seconds": 1.046092999999999
+    },
+    {
+      "module": "OddHighExponent.Certificate027",
+      "exit_code": 0,
+      "elapsed_seconds": 6.87176017100046,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 5.680556999999908,
+      "system_seconds": 1.1712910000000036
+    },
+    {
+      "module": "OddHighExponent.Certificate028",
+      "exit_code": 0,
+      "elapsed_seconds": 6.098425311000028,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 5.074153000000024,
+      "system_seconds": 1.0229089999999985
+    },
+    {
+      "module": "OddHighExponent.Certificate029",
+      "exit_code": 0,
+      "elapsed_seconds": 9.746657745999983,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 8.572967000000062,
+      "system_seconds": 1.1468279999999993
+    },
+    {
+      "module": "OddHighExponent.Certificate030",
+      "exit_code": 0,
+      "elapsed_seconds": 8.897153615999741,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 7.791144999999915,
+      "system_seconds": 1.1270019999999974
+    },
+    {
+      "module": "OddHighExponent.Certificate031",
+      "exit_code": 0,
+      "elapsed_seconds": 9.767618059000597,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 8.525081,
+      "system_seconds": 1.2229670000000041
+    },
+    {
+      "module": "OddHighExponent.Certificate032",
+      "exit_code": 0,
+      "elapsed_seconds": 24.210445011000047,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 22.713453000000072,
+      "system_seconds": 1.4453249999999969
+    },
+    {
+      "module": "OddHighExponent.Certificate033",
+      "exit_code": 0,
+      "elapsed_seconds": 18.18052652300048,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 16.799341000000027,
+      "system_seconds": 1.3463650000000058
+    },
+    {
+      "module": "OddHighExponent.Certificate034",
+      "exit_code": 0,
+      "elapsed_seconds": 11.122315342999173,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.10312799999997,
+      "system_seconds": 0.9700869999999924
+    },
+    {
+      "module": "OddHighExponent.Certificate035",
+      "exit_code": 0,
+      "elapsed_seconds": 14.273998057999961,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 12.993190000000027,
+      "system_seconds": 1.2416369999999972
+    },
+    {
+      "module": "OddHighExponent.Certificate036",
+      "exit_code": 0,
+      "elapsed_seconds": 22.766303756000525,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 21.109085999999934,
+      "system_seconds": 1.610602
+    },
+    {
+      "module": "OddHighExponent.Certificate037",
+      "exit_code": 0,
+      "elapsed_seconds": 23.06089167099981,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 21.59273900000005,
+      "system_seconds": 1.4037430000000057
+    },
+    {
+      "module": "OddHighExponent.Certificate038",
+      "exit_code": 0,
+      "elapsed_seconds": 12.788015643999643,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.442577999999912,
+      "system_seconds": 1.966695999999999
+    },
+    {
+      "module": "OddHighExponent.Certificate039",
+      "exit_code": 0,
+      "elapsed_seconds": 13.982888102999823,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 9.317291000000068,
+      "system_seconds": 2.290623999999994
+    },
+    {
+      "module": "OddHighExponent.Certificate040",
+      "exit_code": 0,
+      "elapsed_seconds": 11.61257630899945,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 9.79416900000001,
+      "system_seconds": 1.5852800000000116
+    },
+    {
+      "module": "OddHighExponent.Certificate041",
+      "exit_code": 0,
+      "elapsed_seconds": 23.620471252000243,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 15.279304000000025,
+      "system_seconds": 3.418914000000001
+    },
+    {
+      "module": "OddHighExponent.Certificate042",
+      "exit_code": 0,
+      "elapsed_seconds": 25.124829595999472,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 13.70272799999998,
+      "system_seconds": 4.911747999999989
+    },
+    {
+      "module": "OddHighExponent.Certificate043",
+      "exit_code": 0,
+      "elapsed_seconds": 16.9946212549994,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 9.766862999999944,
+      "system_seconds": 3.088852000000003
+    },
+    {
+      "module": "OddHighExponent.Certificate044",
+      "exit_code": 0,
+      "elapsed_seconds": 15.450896182000179,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.314253000000008,
+      "system_seconds": 3.138666999999998
+    },
+    {
+      "module": "OddHighExponent.Certificate045",
+      "exit_code": 0,
+      "elapsed_seconds": 10.705777719999787,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 8.178806000000009,
+      "system_seconds": 1.89195500000001
+    },
+    {
+      "module": "OddHighExponent.Certificate046",
+      "exit_code": 0,
+      "elapsed_seconds": 20.321102653999333,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 18.62341600000002,
+      "system_seconds": 1.6158499999999947
+    },
+    {
+      "module": "OddHighExponent.Certificate047",
+      "exit_code": 0,
+      "elapsed_seconds": 12.467237141000624,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.941861000000017,
+      "system_seconds": 1.482090999999997
+    },
+    {
+      "module": "OddHighExponent.Certificate048",
+      "exit_code": 0,
+      "elapsed_seconds": 17.13387315199998,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 15.431404999999927,
+      "system_seconds": 1.6862569999999977
+    },
+    {
+      "module": "OddHighExponent.Certificate049",
+      "exit_code": 0,
+      "elapsed_seconds": 22.816955975000383,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 21.223354000000086,
+      "system_seconds": 1.5612390000000005
+    },
+    {
+      "module": "OddHighExponent.Certificate050",
+      "exit_code": 0,
+      "elapsed_seconds": 16.830399643999954,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 15.265463999999952,
+      "system_seconds": 1.5178489999999982
+    },
+    {
+      "module": "OddHighExponent.Certificate051",
+      "exit_code": 0,
+      "elapsed_seconds": 15.481558855999538,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 13.804106000000047,
+      "system_seconds": 1.6580399999999997
+    },
+    {
+      "module": "OddHighExponent.Certificate052",
+      "exit_code": 0,
+      "elapsed_seconds": 23.099482141999943,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 21.348600999999917,
+      "system_seconds": 1.6553630000000084
+    },
+    {
+      "module": "OddHighExponent.Certificate053",
+      "exit_code": 0,
+      "elapsed_seconds": 19.16606158400009,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 17.59423300000003,
+      "system_seconds": 1.5313529999999957
+    },
+    {
+      "module": "OddHighExponent.Certificate054",
+      "exit_code": 0,
+      "elapsed_seconds": 15.792453202000615,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 14.408303000000046,
+      "system_seconds": 1.353777000000008
+    },
+    {
+      "module": "OddHighExponent.Certificate055",
+      "exit_code": 0,
+      "elapsed_seconds": 13.260856083999897,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 11.96648899999991,
+      "system_seconds": 1.2734299999999905
+    },
+    {
+      "module": "OddHighExponent.Certificate056",
+      "exit_code": 0,
+      "elapsed_seconds": 18.869048794000264,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 17.40878100000009,
+      "system_seconds": 1.3937860000000057
+    },
+    {
+      "module": "OddHighExponent.Certificate057",
+      "exit_code": 0,
+      "elapsed_seconds": 11.3209029869995,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 10.282940999999937,
+      "system_seconds": 1.0230140000000034
+    },
+    {
+      "module": "OddHighExponent.Certificate058",
+      "exit_code": 0,
+      "elapsed_seconds": 8.673406810000415,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 7.253620000000069,
+      "system_seconds": 1.4246249999999918
+    },
+    {
+      "module": "OddHighExponent.Certificate059",
+      "exit_code": 0,
+      "elapsed_seconds": 6.008755879000091,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 4.827633999999989,
+      "system_seconds": 1.1925910000000073
+    },
+    {
+      "module": "OddHighExponent.Certificate060",
+      "exit_code": 0,
+      "elapsed_seconds": 7.9332020640003975,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 6.919219999999996,
+      "system_seconds": 1.0127349999999922
+    },
+    {
+      "module": "OddHighExponent.Certificate061",
+      "exit_code": 0,
+      "elapsed_seconds": 5.646916761000284,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 4.752507999999921,
+      "system_seconds": 0.893841000000009
+    },
+    {
+      "module": "OddHighExponent.Certificate062",
+      "exit_code": 0,
+      "elapsed_seconds": 7.550585938999575,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 6.328862000000072,
+      "system_seconds": 1.2471529999999973
+    },
+    {
+      "module": "OddHighExponent.Certificate063",
+      "exit_code": 0,
+      "elapsed_seconds": 4.760598429000311,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 3.9437130000000025,
+      "system_seconds": 0.8263929999999959
+    },
+    {
+      "module": "OddHighExponent.Certificate064",
+      "exit_code": 0,
+      "elapsed_seconds": 2.687066431999483,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 1.9314540000000306,
+      "system_seconds": 0.7587089999999961
+    },
+    {
+      "module": "OddHighExponent",
+      "exit_code": 0,
+      "elapsed_seconds": 8.154282073000104,
+      "cumulative_peak_rss_kib": 4260668,
+      "user_seconds": 6.729900999999927,
+      "system_seconds": 1.3898280000000085
+    }
+  ]
+}

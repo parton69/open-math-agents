@@ -1,0 +1,31 @@
+{
+  "threshold": 17,
+  "cofactor_bound": 7743524375140,
+  "window_denominator": 129140162,
+  "window_numerator": 172186884,
+  "states": 279528,
+  "chunks": 924,
+  "estimated_modules": 116,
+  "hits": [
+    {
+      "m": 4557526410415,
+      "sigma": 6076701910656
+    },
+    {
+      "m": 7551810306865,
+      "sigma": 10069080412608
+    },
+    {
+      "m": 5777583543925,
+      "sigma": 7703444751552
+    }
+  ],
+  "seconds": 0.6715421480002988,
+  "counts": {
+    "states": 279528,
+    "done": 88278,
+    "prime": 103459,
+    "exponent": 46936,
+    "jump": 40855
+  }
+}

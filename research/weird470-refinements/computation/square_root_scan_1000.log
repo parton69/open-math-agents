@@ -1,0 +1,24 @@
+new_max M=10 d=7 p=17 q=21 E=33 C=363/1190 decimal=0.305042 s=4 h=1 e=1 t=1 l=2 r=0
+new_max M=14 d=5 p=19 q=41 E=75 C=5625/10906 decimal=0.515771 s=3 h=1 e=1 t=2 l=1 r=1
+new_dyadic_max M=15 d=12 p=27 q=31 E=48 C=256/1395 decimal=0.183513 s=4 h=1 e=6 t=1 l=2 r=0
+new_dyadic_max M=31 d=13 p=44 q=94 E=173 C=29929/128216 decimal=0.233426 s=6 h=1 e=3 t=2 l=2 r=1
+new_dyadic_max M=31 d=25 p=56 q=64 E=167 C=27889/111104 decimal=0.251017 s=8 h=2 e=1 t=1 l=4 r=0
+new_max M=39 d=10 p=49 q=151 E=440 C=193600/288561 decimal=0.670915 s=4 h=2 e=1 t=3 l=1 r=2
+new_dyadic_max M=63 d=13 p=76 q=309 E=834 C=19321/41097 decimal=0.470132 s=5 h=2 e=2 t=4 l=1 r=2
+new_max M=84 d=17 p=101 q=409 E=1615 C=2608225/3469956 decimal=0.751659 s=5 h=3 e=1 t=4 l=1 r=3
+new_max M=155 d=26 p=181 q=911 E=4524 C=20466576/25558105 decimal=0.800786 s=6 h=4 e=1 t=5 l=1 r=4
+new_dyadic_max M=255 d=46 p=301 q=1511 E=7504 C=8044288/16568115 decimal=0.485528 s=6 h=4 e=21 t=5 l=1 r=4
+new_max M=258 d=37 p=295 q=1777 E=10619 C=112763161/135247470 decimal=0.833754 s=7 h=5 e=1 t=6 l=1 r=5
+new_max M=399 d=50 p=449 q=3151 E=22000 C=484000000/564504801 decimal=0.857389 s=8 h=6 e=1 t=7 l=1 r=6
+new_dyadic_max M=511 d=57 p=568 q=4553 E=31238 C=243953161/330374786 decimal=0.738413 s=9 h=6 e=2 t=8 l=1 r=6
+new_max M=584 d=65 p=649 q=5201 E=41535 C=1725156225/1971262216 decimal=0.875153 s=9 h=7 e=1 t=8 l=1 r=7
+new_max M=819 d=82 p=901 q=8119 E=72980 C=5326080400/5991164361 decimal=0.888989 s=10 h=8 e=1 t=9 l=1 r=8
+FINAL_ALL M=819 d=82 p=901 q=8119 E=72980 C=5326080400/5991164361 decimal=0.888989 s=10 h=8 e=1 t=9 l=1 r=8
+FINAL_POSITIVE M=819 d=82 p=901 q=8119 E=72980 C=5326080400/5991164361 decimal=0.888989 s=10 h=8 e=1 t=9 l=1 r=8
+FINAL_NEGATIVE M=753 d=58 p=811 q=9718 E=47792 C=1142037632/2967308697 decimal=0.384873 s=-14 h=4 e=57 t=12 l=1 r=10
+FINAL_DYADIC M=511 d=57 p=568 q=4553 E=31238 C=243953161/330374786 decimal=0.738413 s=9 h=6 e=2 t=8 l=1 r=6
+FINAL_POSITIVE_L_GE2 M=862 d=115 p=977 q=6855 E=54711 C=997764507/1924367590 decimal=0.51849 s=16 h=7 e=1 t=7 l=2 r=6
+FINAL_NEGATIVE_A_LE0 M=25 d=13 p=38 q=67 E=104 C=5408/31825 decimal=0.169929 s=-9 h=1 e=10 t=2 l=3 r=0
+FINAL_NEGATIVE_A_GE1 M=753 d=58 p=811 q=9718 E=47792 C=1142037632/2967308697 decimal=0.384873 s=-14 h=4 e=57 t=12 l=1 r=10
+TOTAL candidates=1720230731 free=648891 positive=523924 negative=124967
+BRANCHES positive_l_ge2=496244 negative_a_le0=109675 negative_a_ge1=15292

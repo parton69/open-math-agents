@@ -1,0 +1,18 @@
+[
+  {
+    "module": "SquareRootExample",
+    "exit": 0,
+    "seconds": 2.214158535003662,
+    "peak_rss": 2327060480,
+    "killed_for_memory": false,
+    "log": "verification/SquareRootExample_compile.log"
+  },
+  {
+    "module": "AuditSquareRootExample",
+    "exit": 0,
+    "seconds": 1.7133376598358154,
+    "peak_rss": 2300518400,
+    "killed_for_memory": false,
+    "log": "verification/AuditSquareRootExample_compile.log"
+  }
+]

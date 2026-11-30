@@ -1,0 +1,47 @@
+'OddValuation17.checkCertificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_admissible5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_admissible6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_admissible7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_admissible8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_admissible9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_admissible10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.cofactor_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.primitive_abundant_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.primitive_abundant_pseudoperfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.no_odd_primitive_weird_high_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.high_three_slice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_same_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_pseudoperfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_seven_primes_cofactor_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_cofactor_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddValuation17.Unbounded.cofactor_lower_bound_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_cofactor_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_size_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_size_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_eighteen_size_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddValuation17.Unbounded.primitive_abundant_twenty_size_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddValuation17.Unbounded.weird_cofactor_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.weird_size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.weird_twenty_size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.small_cofactor_slice_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.Unbounded.sharp_cofactor_bound_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddValuation17.below_cutoff_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddValuation17.unbounded_classification_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditOddValuation17.sharp_bound_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddValuation17.equality_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddValuation17.weird_size_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddValuation17.eighteen_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddValuation17.twenty_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

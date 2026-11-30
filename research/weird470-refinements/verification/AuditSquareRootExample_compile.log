@@ -1,0 +1,4 @@
+'WeirdAbundance.SquareRootExample.exact_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SquareRootExample.exact_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SquareRootExample.near_sharp_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditSquareRootExample.statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

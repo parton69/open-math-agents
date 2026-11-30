@@ -1,0 +1,4 @@
+'WeirdAbundance.OptimalPositive.large_ell_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.OptimalPositive.transfer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.OptimalPositive.positive_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOptimalPositive.positive_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

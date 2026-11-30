@@ -1,0 +1,123 @@
+name = "weird470_research"
+defaultTargets = ["IannucciBound", "ImprovedAbundance", "GeneralAbundance", "Stability", "SmallOffset", "PrimeFourGap", "Construction", "ResidueFamily", "ExponentProgressions", "MelfiBase", "PrimeGapImproved", "DyadicFamily", "DyadicPrimes", "DyadicGeneral", "SharperAbundance", "SharperStability", "OddHighExponent", "OddBoundary17", "SharpModelMaximum", "GeneralProgressions", "OptimalMonotonicity", "OptimalPositive", "OptimalNegative", "OptimalAbundance", "OptimalStability", "OddCofactorBound", "OptimalEquality", "OptimalEqualityStability", "OddBoundary19", "SquareRootAbundance", "SquareRootExample", "PrimeCoreAbundance", "OddValuation17", "OddValuation17Unbounded", "OddValuation17PrimitiveWeird", "UnitConstantSharpness", "SquareRootSharpness"]
+moreLeanArgs = ["-j1"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures.git"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+[[lean_lib]]
+name = "IannucciBound"
+
+[[lean_lib]]
+name = "ImprovedAbundance"
+
+[[lean_lib]]
+name = "GeneralAbundance"
+
+[[lean_lib]]
+name = "Stability"
+
+[[lean_lib]]
+name = "SmallOffset"
+
+[[lean_lib]]
+name = "PrimeFourGap"
+
+[[lean_lib]]
+name = "Construction"
+
+[[lean_lib]]
+name = "ResidueFamily"
+
+[[lean_lib]]
+name = "ExponentProgressions"
+
+[[lean_lib]]
+name = "MelfiBase"
+
+[[lean_lib]]
+name = "PrimeGapImproved"
+
+[[lean_lib]]
+name = "GeneralProgressions"
+
+[[lean_lib]]
+name = "DyadicFamily"
+
+[[lean_lib]]
+name = "DyadicPrimes"
+
+[[lean_lib]]
+name = "DyadicGeneral"
+
+[[lean_lib]]
+name = "SharperAbundance"
+
+[[lean_lib]]
+name = "SharperStability"
+
+[[lean_lib]]
+name = "OddHighExponent"
+
+[[lean_lib]]
+name = "OddBoundary17"
+
+[[lean_lib]]
+name = "SharpModelMaximum"
+
+[[lean_lib]]
+name = "OptimalMonotonicity"
+
+[[lean_lib]]
+name = "OptimalPositive"
+
+[[lean_lib]]
+name = "OptimalNegative"
+
+[[lean_lib]]
+name = "OptimalAbundance"
+
+[[lean_lib]]
+name = "OptimalStability"
+
+[[lean_lib]]
+name = "OddCofactorBound"
+
+[[lean_lib]]
+name = "OptimalEquality"
+
+[[lean_lib]]
+name = "OptimalEqualityStability"
+
+[[lean_lib]]
+name = "OddBoundary19"
+
+[[lean_lib]]
+name = "SquareRootAbundance"
+
+[[lean_lib]]
+name = "SquareRootExample"
+
+[[lean_lib]]
+name = "PrimeCoreAbundance"
+
+[[lean_lib]]
+name = "OddValuation17"
+
+[[lean_lib]]
+name = "OddValuation17Unbounded"
+
+[[lean_lib]]
+name = "OddValuation17PrimitiveWeird"
+
+[[lean_lib]]
+name = "UnitConstantSharpness"
+
+[[lean_lib]]
+name = "SquareRootSharpness"

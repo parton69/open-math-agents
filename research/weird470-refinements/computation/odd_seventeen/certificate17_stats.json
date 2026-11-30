@@ -1,0 +1,38 @@
+{
+  "exponent_threshold": 17,
+  "cofactor_bound": 7743524375140,
+  "window_denominator": 129140162,
+  "window_numerator": 172186884,
+  "chunk_size": 180,
+  "chunks_per_module": 8,
+  "certificate_modules": 193,
+  "exception_cofactors": [
+    4557526410415,
+    5777583543925,
+    7551810306865
+  ],
+  "exception_hits": [
+    {
+      "m": 4557526410415,
+      "sigma": 6076701910656
+    },
+    {
+      "m": 7551810306865,
+      "sigma": 10069080412608
+    },
+    {
+      "m": 5777583543925,
+      "sigma": 7703444751552
+    }
+  ],
+  "chunks": 1539,
+  "certificate_bytes": 1743245,
+  "maximum_prime_parameter": 9600247,
+  "max_recursion_depth": 336,
+  "seconds": 0.7137357120000161,
+  "states": 279528,
+  "done": 88278,
+  "prime": 103459,
+  "exponent": 46936,
+  "jump": 40855
+}

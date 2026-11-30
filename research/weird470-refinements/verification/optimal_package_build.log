@@ -1,0 +1,21 @@
+⚠ [1200/1209] Replayed IannucciBound
+warning: IannucciBound.lean:755:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: IannucciBound.lean:759:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1201/1209] Replayed GeneralAbundance
+warning: GeneralAbundance.lean:215:5: Variable name `hM` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hM
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [1203/1209] Built SharpModelMaximum (4.6s)
+✔ [1204/1209] Built OptimalMonotonicity (13s)
+✔ [1205/1209] Built SharperAbundance (27s)
+✔ [1206/1209] Built OptimalPositive (14s)
+✔ [1207/1209] Built OptimalNegative (55s)
+✔ [1208/1209] Built OptimalAbundance (2.7s)
+Build completed successfully (1209 jobs).
