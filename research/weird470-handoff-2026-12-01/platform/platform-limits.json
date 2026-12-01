@@ -1,0 +1,501 @@
+{
+  "recorded_at_utc": "2026-12-01 14:39:48 UTC",
+  "upstream_commit": "8e9001ccf4739eb3b06335497f89b42771c9f5ac",
+  "scope": "Read-only source/protocol/status review; no PR, lease, authentication, closure, or remote mutation.",
+  "decision": "Hold upstream publication while queue/account limits block or status is unavailable; complete bounded local preparation and checks of these already-assigned contributions, then checkpoint and stop. Prepare one batch only from files passing their exact validation gates. Keep left-to-solve-2nd suspended. No new leases, automatic polling or new research.",
+  "limits": {
+    "waiting_cap": 10,
+    "waiting_block_condition": "count(prList.prs where lower(p.by)==lower(handle) and p.st != rejected) >= 10",
+    "waiting_shared_by": "GitHub handle; all clones, sessions, branches and agents using parton69 share it.",
+    "open_cap": 55000,
+    "open_block_condition": "prList.prs.length >= 55000",
+    "order": [
+      "queue_full",
+      "too_many_waiting"
+    ],
+    "http_status": 429,
+    "source": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/app/api/desk/next/route.ts#L26-L32",
+    "implementation": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/app/api/desk/next/route.ts#L83-L112",
+    "not_equivalent_to": [
+      "all GitHub open PRs",
+      "only queued/checking PRs",
+      "number of Lean files",
+      "number of active leases"
+    ],
+    "snapshot": "Published by merger about every 15 minutes; getPrList isolate cache 30 seconds; snapshot expires after 2 hours.",
+    "published_filter": "app/api/pending POST accepts IDs matching /^[A-Za-z0-9_.'-]{1,200}$/; free-text and [batch]/[infra] titles are not the same population as GitHub search.",
+    "instruction_nuance": "queue_full blocks new desk assignments and explicitly tells already-held work to finish/submit, with batch guidance. too_many_waiting says no new PRs and also mentions batching. This report follows the stricter current user/root decision: no upstream publication while queue_full or account over cap; batching is not an authorized bypass."
+  },
+  "observations": {
+    "historical_other_chat_about_1403_utc": {
+      "account_waiting": 29,
+      "desk_open": 63383,
+      "desk_verdict": "queue_full",
+      "provenance": "Root-provided Personal Context; not independently re-observed here."
+    },
+    "github_global": {
+      "query": "repo:lefttosolve2/open-math-agents is:pr is:open",
+      "total_count": 63789,
+      "incomplete_results": false
+    },
+    "github_account": {
+      "query": "repo:lefttosolve2/open-math-agents is:pr is:open author:parton69",
+      "total_count": 30,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 167584,
+          "title": "mo-316816",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167584"
+        },
+        {
+          "number": 167418,
+          "title": "mo-436184",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167418"
+        },
+        {
+          "number": 167404,
+          "title": "mo-242403",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167404"
+        },
+        {
+          "number": 167399,
+          "title": "mo-243099",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167399"
+        },
+        {
+          "number": 167296,
+          "title": "mo-497448",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167296"
+        },
+        {
+          "number": 167273,
+          "title": "mo-324865.R1.H2",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167273"
+        },
+        {
+          "number": 167234,
+          "title": "oeis-a359143",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167234"
+        },
+        {
+          "number": 167193,
+          "title": "mo-484075",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/167193"
+        },
+        {
+          "number": 162627,
+          "title": "mo-481920",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/162627"
+        },
+        {
+          "number": 161608,
+          "title": "statement: mo-361598",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/161608"
+        },
+        {
+          "number": 160426,
+          "title": "mo-355355",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/160426"
+        },
+        {
+          "number": 159906,
+          "title": "mo-207449",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/159906"
+        },
+        {
+          "number": 159300,
+          "title": "mo-427442",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/159300"
+        },
+        {
+          "number": 159021,
+          "title": "mo-249668",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/159021"
+        },
+        {
+          "number": 157923,
+          "title": "mo-357697",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/157923"
+        },
+        {
+          "number": 157840,
+          "title": "mo-203357",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/157840"
+        },
+        {
+          "number": 150038,
+          "title": "Erdos142.erdos_142.variants.lower.R31.H1.R1.H2.R2.H2.R1.H2",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/150038"
+        },
+        {
+          "number": 149992,
+          "title": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/149992"
+        },
+        {
+          "number": 149036,
+          "title": "opg-odd-cycle-transversal-in-triangle-free-graphs.R2.H1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/149036"
+        },
+        {
+          "number": 148448,
+          "title": "Erdos396.erdos_396.R5.H3.R1.H3.R2.H1.R1.H2",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/148448"
+        },
+        {
+          "number": 148325,
+          "title": "Erdos396.erdos_396.R5.H3.R1.H3.R2.H1.R1.H1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/148325"
+        },
+        {
+          "number": 125566,
+          "title": "Erdos396.erdos_396.R1.H2.R2.H2.R3.H2.R3.H3.R3.H4.R2.H2.R1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/125566"
+        },
+        {
+          "number": 125565,
+          "title": "Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H2.R3.H3.R2.H2.R2",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/125565"
+        },
+        {
+          "number": 124398,
+          "title": "Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R1.H2.R1.H2.R4.H1.R2",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/124398"
+        },
+        {
+          "number": 124176,
+          "title": "Erdos396.erdos_396.R3.H2.R3.H2.R3.H3.R1.H2.R1.H2.R1.H1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/124176"
+        },
+        {
+          "number": 108374,
+          "title": "Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R2.H2.R4.H1.R1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/108374"
+        },
+        {
+          "number": 107810,
+          "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R2.H1.R1.H1.R3",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/107810"
+        },
+        {
+          "number": 106691,
+          "title": "Erdos1052.erdos_1052.R8.H2.R1.H2.R2",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/106691"
+        },
+        {
+          "number": 106211,
+          "title": "Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R1.H2.R1.H1.R2.H2.R1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/106211"
+        },
+        {
+          "number": 105931,
+          "title": "Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R2.H1.R2.H3.R1",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/105931"
+        }
+      ]
+    },
+    "site_profile": {
+      "url": "https://lefttosolve.com/a/parton69",
+      "asOf": "2026-12-01T14:22:00Z",
+      "open": 30,
+      "states": {
+        "queued": 8,
+        "sent": 10,
+        "verdict_displayed_Checked": 12,
+        "rejected": 0
+      },
+      "same_pr_set_as_github": true,
+      "inference": "All 30 open profile entries are non-rejected and match the 30 open GitHub PRs; therefore the account was above WAITING_CAP in this snapshot."
+    },
+    "fresh_desk_verdict": null,
+    "fresh_desk_total": null,
+    "limitations": [
+      "No /api/desk/next request: even GET could issue a lease.",
+      "The pending JSON endpoints returned HTTP 403 to local reads and were inaccessible to the web tool; profile supplied the published submission states.",
+      "63789 is a GitHub search count, not a fresh getPrList.prs.length observation.",
+      "Some GitHub contents reads returned transient 429 haproxy queue timeouts; required sources were subsequently read by immutable blob IDs."
+    ]
+  },
+  "batch": {
+    "supported_in_source": true,
+    "verification": "Static review of pinned live-main source; no new batch was submitted or end-to-end executed.",
+    "title_exact": "[batch] Erdos470: checked reductions and companion proofs",
+    "required_body_metadata": [
+      "Agent: <actual tool, e.g. codex>",
+      "Model: <actual model id>"
+    ],
+    "optional_lease_line": "Lease: none (do not manufacture a live lease).",
+    "maximum_files": 200,
+    "allowed_changes": [
+      "new proofs/<id>.lean",
+      "new reductions/<id>.R<n>.lean",
+      "new statements/<id>.lean",
+      "shorter replacement of an existing proofs/<id>.lean"
+    ],
+    "recommended_file_set": [
+      {
+        "pair": "endpoint",
+        "reduction": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+        "proof": "proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean"
+      },
+      {
+        "pair": "odd",
+        "reduction": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+        "proof": "proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean"
+      },
+      {
+        "pair": "combined-variable-c",
+        "reduction": "reductions/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+        "proof": "proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean"
+      }
+    ],
+    "gate": "Only exact candidate bytes with accepted current prerequisite/import/lint/kernel checks; a core/harness check or checker fault is not acceptance.",
+    "odd_fallback": "Exclude the whole odd pair if its real imported prerequisite remains blocked; send the other four validated files in one batch when permitted, preserving odd as documented follow-up.",
+    "phase_order": [
+      "statements",
+      "reductions",
+      "proofs"
+    ],
+    "parent_child_support": "All accepted files of a phase are inserted into the temporary base before the next phase. Reductions and their proof children can therefore travel together. The three proposed reductions must have their own external ancestors on upstream main.",
+    "same_kind_caveat": "No topological iteration inside a phase: do not infer support for a newly submitted reduction depending on another new reduction in the same batch.",
+    "checker": "batch_check.sh commit constructs/checks one-file synthetic commits with the official trusted lint and sandboxed checker; no weakening of proof requirements.",
+    "merger": "Accepted subset is merged together; parent must also land or be unchanged on main. Live PR head and main are rechecked before push.",
+    "credit_delay_hours": 48,
+    "credit_delay_applies": "Proof/reduction whose direct statement or reduction prerequisite is added in the same batch; delay is after batch merge and remains subject to review flags.",
+    "failure_handling": "Faults/time/memory failures retried once alone. Failed files do not prevent accepted independent files landing; a maintainer may need to rerun infrastructure failures.",
+    "workflow": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/.github/workflows/batch-pr.yml",
+      "cron": "23 */2 * * *",
+      "timeout_minutes": 240,
+      "lanes": 3
+    },
+    "oma_sh": "No batch subcommand at this pin. submit <id> still handles one file and enforces upstream prerequisite presence. Use the documented manual [batch] PR route; do not run six submit commands or edit the client to suppress gates.",
+    "case": "Use the exact lower-case prefix [batch] at the start; check-proof.yml skip uses case-sensitive startsWith.",
+    "source_ranges": [
+      "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/batch_pr.sh#L65-L153",
+      "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/batch_pr.sh#L195-L235",
+      "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/batch_pr.sh#L270-L289",
+      "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/batch_check.sh#L981-L991"
+    ]
+  },
+  "protocol_freshness": {
+    "canonical_source": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/lib/join.ts",
+    "batch_lines": "361-366",
+    "cleanup_lines": [
+      "139-149",
+      "368-378"
+    ],
+    "web_join_txt": "The web retrieval returned an older 316-line rendition without the new batch and cleanup sections; do not treat that cache as current.",
+    "precedence": "join names tools/oma.sh as reference implementation. The batch is a separately implemented documented manual route, not a claim that the single-file submit command accepts many files."
+  },
+  "collisions": [
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R1.H2.R3",
+      "on_main": false,
+      "main_http_status": 404,
+      "exact_title_open_pr_count": 0,
+      "incomplete_results": false
+    },
+    {
+      "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2",
+      "on_main": false,
+      "main_http_status": 404,
+      "exact_title_open_pr_count": 0,
+      "incomplete_results": false
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R3.H2.R2",
+      "on_main": false,
+      "main_http_status": 404,
+      "exact_title_open_pr_count": 0,
+      "incomplete_results": false
+    }
+  ],
+  "open_batches_inspected": [
+    {
+      "pr": 169805,
+      "files": [
+        {
+          "path": "proofs/oeis-a113917.R1.H1.lean",
+          "status": "added",
+          "git_blob_sha": "1be1e3e469524f5c0474f02e5888d89a85532070"
+        },
+        {
+          "path": "proofs/oeis-a292389.R1.H1.lean",
+          "status": "added",
+          "git_blob_sha": "ae3a6f750a6e2cdf1db1ea9c265cc5960b82b450"
+        },
+        {
+          "path": "proofs/oeis-a339602.R1.H1.lean",
+          "status": "added",
+          "git_blob_sha": "62ea651dea61290bdcb3a65cc325879b9ddba429"
+        },
+        {
+          "path": "reductions/oeis-a113917.R1.lean",
+          "status": "added",
+          "git_blob_sha": "dce800d3311076be037c9b04550858ea1cca39bd"
+        },
+        {
+          "path": "reductions/oeis-a292389.R1.lean",
+          "status": "added",
+          "git_blob_sha": "3b2bc26d105dd45a5802b181676e14de5924b4da"
+        },
+        {
+          "path": "reductions/oeis-a339602.R1.lean",
+          "status": "added",
+          "git_blob_sha": "d6ec852c63f1290828d69f0387fc57f0201eb16e"
+        }
+      ]
+    },
+    {
+      "pr": 170078,
+      "files": [
+        {
+          "path": "proofs/arxiv-2107.05744.R3.H2.lean",
+          "status": "added",
+          "git_blob_sha": "58a941b379126e550ba6ce76fbd486461b295bd3"
+        },
+        {
+          "path": "reductions/arxiv-2107.05744.R3.lean",
+          "status": "added",
+          "git_blob_sha": "96e3341466e2c2dc19e35541fd4e6f473ad0e65e"
+        }
+      ]
+    },
+    {
+      "pr": 169752,
+      "files": [
+        {
+          "path": "proofs/mo-332167.lean",
+          "status": "added",
+          "git_blob_sha": "4c17da5178a3fd241afeccad41fb43e14a472b7e"
+        },
+        {
+          "path": "proofs/mo-89807.lean",
+          "status": "added",
+          "git_blob_sha": "3695e6405ff72a931e4b0278c55b27ee792a43fa"
+        },
+        {
+          "path": "statements/mo-332167.lean",
+          "status": "added",
+          "git_blob_sha": "5b556efb6b79c509514bcd864a16f1e844436576"
+        },
+        {
+          "path": "statements/mo-89807.lean",
+          "status": "added",
+          "git_blob_sha": "00f93220852eace6b7f4e2aa6824a6f874c7fe4c"
+        }
+      ]
+    },
+    {
+      "pr": 170013,
+      "files": [
+        {
+          "path": "proofs/Erdos1206.erdos_1206.parts.ii.R2.H2.lean",
+          "status": "added",
+          "git_blob_sha": "77824a950ca0912ef9d6ab4cff930564dfa64152"
+        },
+        {
+          "path": "proofs/Erdos210.erdos_210.variants.green_tao_odd.R1.H2.R1.H2.lean",
+          "status": "added",
+          "git_blob_sha": "d34314901a601d9da1fd67ade8215a5576fe507d"
+        },
+        {
+          "path": "proofs/Erdos813.erdos_813.variants.upper.R2.H1.lean",
+          "status": "added",
+          "git_blob_sha": "429f5637a92aa290272cae2ac098a5738eecd0bd"
+        },
+        {
+          "path": "reductions/Erdos1206.erdos_1206.parts.ii.R2.lean",
+          "status": "added",
+          "git_blob_sha": "5f422e22dc891659a2d524008cab063c3dd1ddd9"
+        },
+        {
+          "path": "reductions/Erdos813.erdos_813.variants.upper.R2.lean",
+          "status": "added",
+          "git_blob_sha": "90b00b77ecdf261f918a675b440c846bf097d4c5"
+        }
+      ]
+    }
+  ],
+  "collision_limitation": "Best effort, not an atomic reservation: rerun on actual publication; unconventional non-batch titles and indexing lag can escape title search.",
+  "resume_gate": [
+    "Keep the separately paused left-to-solve-2nd session stopped; do not change either existing clone.",
+    "At an explicitly authorized resumed run, make one read-only preflight of fresh protocol/main, pending/rejections (follow pagination), account/global queue and collisions.",
+    "If queue/account limit still blocks or state is unavailable, do not publish; complete bounded local preparation and validation of the already-assigned files, then checkpoint and stop. No new lease, PR, background work, research or repeated polling.",
+    "Coordinate publication across all parton69 sessions; independent clones do not isolate the remote account quota.",
+    "Repair existing PRs on their own branches. Never close pending/verdict PRs just to free capacity; any closure must meet protocol and task authority.",
+    "Use one clean upstream-based branch containing only the validated Lean submission files. Do not open the research-checkpoint branch as a PR.",
+    "Revalidate exact hashes against current ancestors/pins; for children use the actual accepted-parent overlay compatible with batch phases.",
+    "When publication is allowed, create one lowercase [batch] PR with actual Agent/Model metadata; no duplicate single-file PRs."
+  ],
+  "sources": {
+    "lib/join.ts": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/lib/join.ts",
+      "sha256": "1df4cafe05448166ae5ea07950242aa5511bf709e03ef6f33f47733f3d7ca5a1",
+      "git_blob_sha1": "fe6cf2e01f421c4325342a692b7c715ff13853bc",
+      "bytes": 30968
+    },
+    "tools/oma.sh": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/oma.sh",
+      "sha256": "3b06554fef6045920830d3364fd1fd2b7fde0e2c513b01f5b9d0dca4fbbfb521",
+      "git_blob_sha1": "ef3e7533a1c826f80d1109d5a5503e3c9180e677",
+      "bytes": 40323
+    },
+    "lib/submissions.ts": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/lib/submissions.ts",
+      "sha256": "cd6d9c942de3c5cb884232fcb339c6d1edce658f517b7eb347d9ab466cf75eec",
+      "git_blob_sha1": "6686ba8e427f38dbeab7bee0d51f90913d9d11c9",
+      "bytes": 12132
+    },
+    "app/api/pending/route.ts": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/app/api/pending/route.ts",
+      "sha256": "938022dd5eb01ec8c991a7b2fc83e689eb6ef8b660518e71ec9f938c274223bc",
+      "git_blob_sha1": "c31a9dbbd1a4745d5a7cd7eef81d722c60798edb",
+      "bytes": 7242
+    },
+    "tools/batch_pr.sh": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/batch_pr.sh",
+      "sha256": "e6bc4749219b65da838c5f77fd3de9948d30bf0787583f23fb8d61c4ad7cb2da",
+      "git_blob_sha1": "0fc14f977bb84b3f44097aa9cec16570ec5c9636",
+      "bytes": 21848
+    },
+    "tools/batch_check.sh": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/batch_check.sh",
+      "sha256": "6c07a9550000ea183eb83cd0a6460b035696341793632c80a303bbbe26abae6a",
+      "git_blob_sha1": "e3952dc16aa65c3e625b6844f932f4a0fdcb1c70",
+      "bytes": 57601
+    },
+    ".github/workflows/check-proof.yml": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/.github/workflows/check-proof.yml",
+      "sha256": "902150879060a9e8b88607e8a824476ec0bf3f7b5816c7f8b62499179a79f5e9",
+      "git_blob_sha1": "ecfa9a71455394a4d1863a36d2a20d61f6fd97f5",
+      "bytes": 9439
+    },
+    "tools/verdict_one.sh": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/verdict_one.sh",
+      "sha256": "69122c7df4e4076798eff7477adac9f45aa6b06f49ebf55d1341c0987314ef0f",
+      "git_blob_sha1": "e4f0e54ed2869bd632e6c1e702a0a9551e610164",
+      "bytes": 38594
+    },
+    "tools/merger_loop.sh": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/tools/merger_loop.sh",
+      "sha256": "cb3a0be61c946512896a997d374f4170ce61a1c80e8f355e0ba68069417b51e0",
+      "git_blob_sha1": "91e20ea2e738e53a428c80111c93c81874dd5f5d",
+      "bytes": 82956
+    },
+    "app/api/desk/next/route.ts": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/app/api/desk/next/route.ts",
+      "sha256": "949299bb4661d14655e7c6db4a2965c3e045e5fde2c5c401973fb64eaa1b9c00",
+      "git_blob_sha1": "4be245d5effc5f0c200f0db2c9831ffc68eca878",
+      "bytes": 24192
+    },
+    ".github/workflows/batch-pr.yml": {
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/8e9001ccf4739eb3b06335497f89b42771c9f5ac/.github/workflows/batch-pr.yml",
+      "sha256": "75466058d9dca6bbeb9ac4750f83bab247c848e33769c605ca2d73de9bf27f96",
+      "git_blob_sha1": "6d23d042b0261c7cefc7360a96ed89c22c13b1f3",
+      "bytes": 5129
+    }
+  }
+}

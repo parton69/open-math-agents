@@ -1,0 +1,21 @@
+{
+  "checked_at_utc": "2026-12-01T14:51:38.341228+00:00",
+  "six_scientific_files_match_manifest": true,
+  "all_under_512_kib_each": true,
+  "endpoint_and_odd_parent_bytes_unchanged": true,
+  "no_build_or_auth_artifacts": true,
+  "portable_python_sources_parse": true,
+  "independent_exact_lucas_verification": {
+    "above_nodes": 28,
+    "below_nodes": 13,
+    "passed": true
+  },
+  "below_scan_reproduction": {
+    "parameters": 49960,
+    "hits": 48,
+    "passed": true,
+    "sympy": "1.14.0",
+    "large_hits": "probable only unless separately certified"
+  },
+  "official_gate_not_replaced_by_this_integrity_check": true
+}

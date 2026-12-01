@@ -1,0 +1,59 @@
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:98:49: warning: This simp argument is unused:
+  show i ≠ 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh, coeff_X, coeff_C, show i ≠ 0 by omega, show i ≠ 2 by omega, show 0 ≠ i by omega,
+    show 1 ≠ i by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:99:6: warning: This simp argument is unused:
+  show 0 ≠ i by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hh, coeff_X, coeff_C, show i ≠ 0 by omega, show i ≠ 1 by omega, show i ≠ 2 by omega,
+    show 1 ≠ i by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:147:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:154:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:154:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:180:11: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:215:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:216:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:225:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean:237:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`

@@ -1,0 +1,14 @@
+'WeirdAbundance.VariableCArithmetic.arithmetic_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.VariableCPrimes.prime_4722366764341975018609' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.VariableCPrimes.prime_79228908648168414443901911531' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.VariableCPrimes.primitive_weird_at_twenty_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.VariableCPrimes.excess_at_twenty_four' depends on axioms: [propext]
+'WeirdAbundance.VariableCPolynomials.values_coprime' depends on axioms: [propext, Quot.sound]
+'WeirdAbundance.VariableCPolynomials.polynomials_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.VariableCPolynomials.first_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.VariableCPolynomials.second_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.VariableCPolynomials.no_fixed_prime_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]

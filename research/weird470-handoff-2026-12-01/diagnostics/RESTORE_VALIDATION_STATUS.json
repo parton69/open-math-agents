@@ -1,0 +1,292 @@
+{
+  "checked_at": "2026-12-01T14:35:48.758639+00:00",
+  "official_odd_acceptance": false,
+  "lean_processes_active": false,
+  "canonical_ancestor_unchanged": true,
+  "canonical_ancestor_sha256": "26c95b57c3f7aee1d2782df3bd881cf6f5adbf306f2072334240ab3dfe6295ea",
+  "typed_candidate_sha256": "e257139e00dca154dc4c8a56fb02ff4e49994dcea45556b3374012dc7f16aad3",
+  "typed_candidate_bytes": 3195,
+  "proposed_patch_sha256": "0f186f65046b632db20e20e8164a048e2e40ecabe0b4eab1d25f8c1544f5f801",
+  "controlled_ab": {
+    "flags": [
+      "-Dprofiler=true",
+      "-Dprofiler.threshold=20",
+      "-j8",
+      "-M6500"
+    ],
+    "shared_audit": "#print axioms OMA.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1.main",
+    "source_changes": "Exactly the two Nat binder annotations, apart from distinct diagnostic filenames. Both files append the same axiom audit.",
+    "typed": {
+      "label": "diagnostic-typed-legacy",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j8",
+        "-M6500",
+        "TypedLegacyFirst.lean"
+      ],
+      "started_at": "2026-12-01T14:27:56.958362+00:00",
+      "status": "completed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "1",
+        "LEAN_PATH_source": "lean-path.txt"
+      },
+      "last_process_sample": {
+        "elapsed_s": 110.05183126599968,
+        "state": "S",
+        "cpu_ticks": 5632,
+        "rss_pages": 724590,
+        "wchan": "__futex_wait",
+        "threads": 4
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 111.18077029999995,
+      "maxrss_kb": 4949752,
+      "user_seconds": 23.048001,
+      "sys_seconds": 34.388872,
+      "finished_at": "2026-12-01T14:29:48.139904+00:00"
+    },
+    "untyped": {
+      "label": "diagnostic-untyped-legacy",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j8",
+        "-M6500",
+        "UntypedLegacyFirst.lean"
+      ],
+      "started_at": "2026-12-01T14:30:31.782469+00:00",
+      "status": "failed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "1",
+        "LEAN_PATH_source": "lean-path.txt"
+      },
+      "last_process_sample": {
+        "elapsed_s": 240.15375904599978,
+        "state": "S",
+        "cpu_ticks": 12586,
+        "rss_pages": 885794,
+        "wchan": "__futex_wait",
+        "threads": 9
+      },
+      "exit_code": 124,
+      "elapsed_seconds": 240.93525042199963,
+      "maxrss_kb": 4889012,
+      "user_seconds": 44.629016,
+      "sys_seconds": 82.038093,
+      "finished_at": "2026-12-01T14:34:32.718434+00:00"
+    }
+  },
+  "jobs": {
+    "build-fc470": {
+      "label": "build-fc470",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures",
+      "command": [
+        "lake",
+        "build",
+        "FormalConjectures.ErdosProblems.\u00ab470\u00bb"
+      ],
+      "started_at": "2026-12-01T13:53:48.329892+00:00",
+      "status": "completed",
+      "exit_code": 0,
+      "elapsed_seconds": 274.92580682000016,
+      "maxrss_kb": 3330364,
+      "user_seconds": 492.14351,
+      "sys_seconds": 118.339702,
+      "finished_at": "2026-12-01T13:58:23.256548+00:00"
+    },
+    "build-odd-first": {
+      "label": "build-odd-first",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures",
+      "command": [
+        "lake",
+        "-v",
+        "build",
+        "OMAReductions.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1"
+      ],
+      "started_at": "2026-12-01T13:58:41.696616+00:00",
+      "status": "interrupted",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "2",
+        "PATH_prefix": "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin"
+      },
+      "exit_code": 130,
+      "finished_at": "2026-12-01T14:02:38.255861+00:00",
+      "reason": "Stopped after roughly three minutes with no completed target to run a targeted profiler. No olean or trace was manufactured."
+    },
+    "profile-odd-first": {
+      "label": "profile-odd-first",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j1",
+        "-M6500",
+        "OMAReductions/R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1.lean"
+      ],
+      "started_at": "2026-12-01T14:02:52.245594+00:00",
+      "status": "failed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "2",
+        "PATH_prefix": "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin"
+      },
+      "exit_code": 124,
+      "elapsed_seconds": 360.11759066000013,
+      "maxrss_kb": 821536,
+      "user_seconds": 1.30679,
+      "sys_seconds": 1.05501,
+      "finished_at": "2026-12-01T14:08:52.364251+00:00",
+      "resource_metrics_note": "On a timed out Lake subprocess the reported child resource accounting may exclude its killed Lean descendants; do not interpret these fields as a complete Lean resource measurement."
+    },
+    "diagnostic-module-first": {
+      "label": "diagnostic-module-first",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j1",
+        "-M6500",
+        "ModuleFirstMarked.lean"
+      ],
+      "started_at": "2026-12-01T14:16:21.272324+00:00",
+      "status": "completed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "1",
+        "LEAN_PATH_source": "lean-path.txt"
+      },
+      "last_process_sample": {
+        "elapsed_s": 25.00674933099981,
+        "state": "S",
+        "cpu_ticks": 1515,
+        "rss_pages": 885616,
+        "wchan": "__futex_wait",
+        "threads": 5
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 26.28352340599986,
+      "maxrss_kb": 3598656,
+      "user_seconds": 10.825405,
+      "sys_seconds": 5.607789,
+      "finished_at": "2026-12-01T14:16:47.556587+00:00"
+    },
+    "diagnostic-legacy-eight": {
+      "label": "diagnostic-legacy-eight",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j8",
+        "-M6500",
+        "LegacyFirstMarked.lean"
+      ],
+      "started_at": "2026-12-01T14:24:19.854231+00:00",
+      "status": "failed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "1",
+        "LEAN_PATH_source": "lean-path.txt"
+      },
+      "last_process_sample": {
+        "elapsed_s": 180.0929527850003,
+        "state": "S",
+        "cpu_ticks": 9481,
+        "rss_pages": 897926,
+        "wchan": "__futex_wait",
+        "threads": 10
+      },
+      "exit_code": 124,
+      "elapsed_seconds": 180.76125440100031,
+      "maxrss_kb": 5036168,
+      "user_seconds": 37.88699,
+      "sys_seconds": 57.566268,
+      "finished_at": "2026-12-01T14:27:20.615965+00:00"
+    },
+    "diagnostic-typed-legacy": {
+      "label": "diagnostic-typed-legacy",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j8",
+        "-M6500",
+        "TypedLegacyFirst.lean"
+      ],
+      "started_at": "2026-12-01T14:27:56.958362+00:00",
+      "status": "completed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "1",
+        "LEAN_PATH_source": "lean-path.txt"
+      },
+      "last_process_sample": {
+        "elapsed_s": 110.05183126599968,
+        "state": "S",
+        "cpu_ticks": 5632,
+        "rss_pages": 724590,
+        "wchan": "__futex_wait",
+        "threads": 4
+      },
+      "exit_code": 0,
+      "elapsed_seconds": 111.18077029999995,
+      "maxrss_kb": 4949752,
+      "user_seconds": 23.048001,
+      "sys_seconds": 34.388872,
+      "finished_at": "2026-12-01T14:29:48.139904+00:00"
+    },
+    "diagnostic-untyped-legacy": {
+      "label": "diagnostic-untyped-legacy",
+      "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-Dprofiler=true",
+        "-Dprofiler.threshold=20",
+        "-j8",
+        "-M6500",
+        "UntypedLegacyFirst.lean"
+      ],
+      "started_at": "2026-12-01T14:30:31.782469+00:00",
+      "status": "failed",
+      "environment_overrides": {
+        "LEAN_NUM_THREADS": "1",
+        "LEAN_PATH_source": "lean-path.txt"
+      },
+      "last_process_sample": {
+        "elapsed_s": 240.15375904599978,
+        "state": "S",
+        "cpu_ticks": 12586,
+        "rss_pages": 885794,
+        "wchan": "__futex_wait",
+        "threads": 9
+      },
+      "exit_code": 124,
+      "elapsed_seconds": 240.93525042199963,
+      "maxrss_kb": 4889012,
+      "user_seconds": 44.629016,
+      "sys_seconds": 82.038093,
+      "finished_at": "2026-12-01T14:34:32.718434+00:00"
+    }
+  },
+  "preserved_source_hashes": {
+    "diagnostics/UntypedLegacyFirst.lean": "b9eb90f7e5b40eb0a1d95ad19150699afaed6a50d8fb00cd0f238b74d75d864a",
+    "diagnostics/TypedLegacyFirst.lean": "4daec059efecefac3c982890f28c2a64af89c85f5af87ad2a11a64660b4a08ee",
+    "diagnostics/TypedLegacyFirstMarked.lean": "c5b8ea58d0e67e7015a7e371a0fb7d0a791015c17efb68b39b20df88e2173a2f",
+    "diagnostics/ModuleFirstMarked.lean": "ad4991adfef3a2542a924b8ef7c880b7718964dba8b51767b5fda91485bb7732",
+    "diagnostics/LegacyFirstMarked.lean": "dca87331922215963a143e1251949bf42ffdc6ff2a095ccdd7437c1d0e2723ec"
+  },
+  "limitations": [
+    "Typed candidate has passed a direct kernel run and axiom audit, not the current official checker.",
+    "The canonical merged ancestor has not been edited or replaced.",
+    "No diagnostic olean, setup file, or Lake trace has been installed into the canonical build cache.",
+    "The first historical Lake profiling timeout has incomplete resource accounting for killed descendants; use direct A/B metrics instead."
+  ],
+  "typed_clean_is_exact_prefix_of_checked_diagnostic": true,
+  "diagnosis_handoff_sha256": "1e724bf286afc6e4f6059f50350a29f20cd605346ab579e887dd5989b8d15801"
+}

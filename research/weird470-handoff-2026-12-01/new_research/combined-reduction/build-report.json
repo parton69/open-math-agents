@@ -1,0 +1,87 @@
+[
+  {
+    "module": "BelowCubeArithmetic",
+    "source_sha256": "8837d2ec8a3598c1b3e04d1a288cf0eb6c7a0b5f8a210cf6864150a79e5103ae",
+    "source_bytes": 4517,
+    "exit_code": 0,
+    "elapsed_seconds": 10.318273767999926,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/BelowCubeArithmetic.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/BelowCubeArithmetic.lean"
+    ]
+  },
+  {
+    "module": "CombinedAudit",
+    "source_sha256": "874cb50b4ad87834a4de34d785145b018e775a6bbda1f6dfd8d17afe1c4d1077",
+    "source_bytes": 182,
+    "exit_code": 0,
+    "elapsed_seconds": 1.7227524439999797,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/CombinedAudit.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/CombinedAudit.lean"
+    ]
+  },
+  {
+    "module": "OMAReductions.R_Erdos470_erdos_470_parts_ii_R3",
+    "source_sha256": "faa0d8b509f590f294ee97e077774e4f1901097e0ac57b05ff6249eb8648a629",
+    "source_bytes": 3315,
+    "exit_code": 0,
+    "elapsed_seconds": 101.28365866400009,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j8",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/OMAReductions/R_Erdos470_erdos_470_parts_ii_R3.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/OMAReductions/R_Erdos470_erdos_470_parts_ii_R3.lean"
+    ]
+  },
+  {
+    "module": "OMAReductions.R_Erdos470_erdos_470_parts_ii_R3_H2_R2",
+    "source_sha256": "311e4b28d99a41fa09bc7fa0cf25ab3c3e3154722b6a673cde7df4dc89ddfc26",
+    "source_bytes": 2437,
+    "exit_code": 0,
+    "elapsed_seconds": 112.11845197499997,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j8",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/OMAReductions/R_Erdos470_erdos_470_parts_ii_R3_H2_R2.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/OMAReductions/R_Erdos470_erdos_470_parts_ii_R3_H2_R2.lean"
+    ]
+  },
+  {
+    "module": "CombinedBindings",
+    "source_sha256": "2ce0e2896a8553782c336aa0117c02703ab6664b5c9e05e3751fe5036d2f3954",
+    "source_bytes": 974,
+    "exit_code": 0,
+    "elapsed_seconds": 96.47052654199979,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j8",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/CombinedBindings.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build/CombinedBindings.lean"
+    ]
+  }
+]

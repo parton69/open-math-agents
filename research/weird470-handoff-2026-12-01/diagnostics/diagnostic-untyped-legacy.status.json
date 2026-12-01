@@ -1,0 +1,32 @@
+{
+  "label": "diagnostic-untyped-legacy",
+  "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+  "command": [
+    "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+    "-Dprofiler=true",
+    "-Dprofiler.threshold=20",
+    "-j8",
+    "-M6500",
+    "UntypedLegacyFirst.lean"
+  ],
+  "started_at": "2026-12-01T14:30:31.782469+00:00",
+  "status": "failed",
+  "environment_overrides": {
+    "LEAN_NUM_THREADS": "1",
+    "LEAN_PATH_source": "lean-path.txt"
+  },
+  "last_process_sample": {
+    "elapsed_s": 240.15375904599978,
+    "state": "S",
+    "cpu_ticks": 12586,
+    "rss_pages": 885794,
+    "wchan": "__futex_wait",
+    "threads": 9
+  },
+  "exit_code": 124,
+  "elapsed_seconds": 240.93525042199963,
+  "maxrss_kb": 4889012,
+  "user_seconds": 44.629016,
+  "sys_seconds": 82.038093,
+  "finished_at": "2026-12-01T14:34:32.718434+00:00"
+}

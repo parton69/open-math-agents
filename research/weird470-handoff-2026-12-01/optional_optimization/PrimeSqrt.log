@@ -1,0 +1,30 @@
+import took 3.74s
+.olean serialization took 115ms
+'Weird470Optimization.primeSqrt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	.olean serialization 115ms
+	attribute application 1.04ms
+	blocked (unaccounted) 113ms
+	compilation (IR) 0.333ms
+	compilation (LCNF base) 4.84ms
+	compilation (LCNF impure) 4.67ms
+	compilation (LCNF mono) 2.54ms
+	congr simp thm 0.673ms
+	elaboration 50.5ms
+	fix level params 0.154ms
+	import 3.74s
+	initialization 50.2ms
+	instantiate metavars 0.341ms
+	interpretation 300ms
+	let-to-have transformation 0.0288ms
+	linting 6.39ms
+	module linting 0.016ms
+	overlappingInstancesLinter 5.49ms
+	parsing 2.52ms
+	process pre-definitions 3.82ms
+	share common exprs 0.921ms
+	simp 3.48ms
+	tactic execution 29.9ms
+	tacticAnalysis 8.3ms
+	type checking 13.3ms
+	typeclass inference 13.5ms

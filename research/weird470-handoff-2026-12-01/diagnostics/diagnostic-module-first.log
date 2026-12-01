@@ -1,0 +1,36 @@
+import took 22.1s
+MARKER after import
+MARKER after namespace
+elaboration took 1.62s
+MARKER after H1
+elaboration took 1.13s
+MARKER after H2
+MARKER after pp_of_dvd
+MARKER after all_pp
+MARKER after main
+cumulative profiling times:
+	attribute application 0.113ms
+	blocked (unaccounted) 373ms
+	compilation (IR) 2.77ms
+	compilation (LCNF base) 33.6ms
+	compilation (LCNF impure) 8.96ms
+	compilation (LCNF mono) 21.7ms
+	congr simp thm 0.314ms
+	elaboration 2.77s
+	fix level params 0.177ms
+	import 22.1s
+	initialization 68.1ms
+	instantiate metavars 0.796ms
+	interpretation 673ms
+	let-to-have transformation 0.168ms
+	linting 12.2ms
+	module linting 0.00137ms
+	overlappingInstancesLinter 4.06ms
+	parsing 5.96ms
+	process pre-definitions 4.95ms
+	share common exprs 1.28ms
+	simp 2.91ms
+	tactic execution 55.2ms
+	tacticAnalysis 10.9ms
+	type checking 42.8ms
+	typeclass inference 114ms

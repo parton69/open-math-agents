@@ -1,0 +1,121 @@
+{
+  "checkpoint_date": "2026-12-01",
+  "purpose": "Codex handoff to finish existing Erdos 470 publication tasks",
+  "new_upstream_prs": [],
+  "publication_state": "Research preserved in fork; no new upstream PR is claimed",
+  "fork": "parton69/open-math-agents",
+  "research_branch": "research/weird470-continuation-20261201",
+  "historical_v3_commit": "a367b4a6568d53fa2301daede5a8d89728f3e6d8",
+  "scientific_commits": {
+    "Erdos470.erdos_470.parts.ii.R1.H2.R3": "547db67c59c489844b41c514b8e79c714ae953d0",
+    "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2": "9640c4315f44f49096f56f7871b650a24f883565"
+  },
+  "pins": {
+    "lean": "leanprover/lean4:v4.33.1",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+  },
+  "submission_files": [
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R1.H2.R3",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+      "package_source": "publication/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+      "bytes": 13699,
+      "sha256": "75e33229feb9bbf892d89f9bd35a11ff387388e5b2d759cc7fe07f8ac45219d6",
+      "status": "historical_official_local_accepted",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/verification/endpoint-shifted-verdict.json",
+      "remaining": "Refresh official gate and unchanged parent before publication"
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R1.H2.R3.H2",
+      "path": "proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean",
+      "package_source": "publication/proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean",
+      "bytes": 667,
+      "sha256": "3d1e4590ec2de26b6f2870fe70b041a2ffa4abe0f39e581ffb287c0a7d8a0e6c",
+      "status": "development_exact_type_passed",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/awaiting-parent-merge",
+      "remaining": "Run official gate with exact parent as a batch prerequisite, or after parent merge"
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R3.H2.R2",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+      "package_source": "publication/reductions/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+      "bytes": 2437,
+      "sha256": "311e4b28d99a41fa09bc7fa0cf25ab3c3e3154722b6a673cde7df4dc89ddfc26",
+      "status": "strict_real_parent_kernel_and_official_lint_passed",
+      "evidence": "new_research/combined-reduction/validation-summary.json",
+      "remaining": "Full current tools/check.sh still required"
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R3.H2.R2.H1",
+      "path": "proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+      "package_source": "publication/proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+      "bytes": 20067,
+      "sha256": "27f09aa4bc5d7bb8b4afe895633d3bf5d4a34b973055a7daf3718518e5e2adde",
+      "status": "strict_real_parent_monofile_kernel_target_guard_and_official_lint_passed",
+      "evidence": "new_research/combined-child/validation-report.json",
+      "remaining": "Full current tools/check.sh still required"
+    },
+    {
+      "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+      "package_source": "publication/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+      "bytes": 9627,
+      "sha256": "0a9714499dd391fe2776ff3de5f7fc34de692337cdad3f35a25f7f02b6c1d70c",
+      "status": "development_passed_official_prerequisite_fault",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/verification/odd-verdict.json",
+      "remaining": "Resolve real ancestor preparation and obtain full official verdict"
+    },
+    {
+      "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2",
+      "path": "proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean",
+      "package_source": "publication/proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean",
+      "bytes": 507400,
+      "sha256": "62a02a48b75d35caaf33102ca8d6c078ebcb78a858d39e908b1de24ccba00438",
+      "status": "complete_exact_type_development_harness_passed",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/compact-classification/README.md",
+      "remaining": "Real parent import and full resource/official gate still required"
+    }
+  ],
+  "queue": {
+    "platform_report": "platform/platform-limits.md",
+    "snapshot_utc": "2026-12-01T14:22:00Z",
+    "parton69_snapshot_count": 30,
+    "states": {
+      "queued": 8,
+      "sent": 10,
+      "verdict": 12,
+      "rejected": 0
+    },
+    "waiting_cap": 10,
+    "global_snapshot_cap": 55000,
+    "global_github_search_count": 63789,
+    "global_github_count_is_not_desk_snapshot": true,
+    "decision": "Complete bounded local preparation; no new upstream PR until queue/account permits; then at most one coherent batch; no polling or new research"
+  },
+  "mathematical_frontier": {
+    "endpoint_H1": "open prime gap input",
+    "combined_H1": "proved, standalone child kernel checked",
+    "combined_H2": "open prime pairs in moving finite windows",
+    "odd_high_valuation": "finite classification, development check only for full child",
+    "PolynomialPowerValueFiniteness": "explicit general input, not proved in Lean",
+    "VariableCQuartic.lean": "uncompiled experimental source; stronger x>=0 extension paper-only"
+  },
+  "coordination": {
+    "protected_clones": [
+      "codex/lefttosolve",
+      "codex/lefttosolve-2nd"
+    ],
+    "second_session": "leave suspended",
+    "working_clone": "new independent publication clone",
+    "no_force_push": true,
+    "do_not_modify_pr": 149992
+  },
+  "auth_history": {
+    "github_connector_upstream_pr": "403 Resource not accessible by integration; fork writes available",
+    "cli_device_flow": "No usable local CLI authentication; api.github.com blocked by policy in this environment",
+    "browser_pr_path": "502/504 during one bounded attempt; no new PR created",
+    "handoff_action": "Use Codex existing authorized environment; do not loop authentication or request tokens"
+  },
+  "formal_caveat": "Only the endpoint parent has a historical accepted official local gate. Current batch and official gates for all final files must be run by Codex. No upstream acceptance or merge claimed."
+}

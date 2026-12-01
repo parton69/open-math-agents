@@ -1,0 +1,96 @@
+{
+  "canonical_reduction": "Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+  "files": [
+    {
+      "file": "BelowCubeArithmetic.build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "BelowCubeArithmetic.lean",
+      "bytes": 4517,
+      "sha256": "8837d2ec8a3598c1b3e04d1a288cf0eb6c7a0b5f8a210cf6864150a79e5103ae"
+    },
+    {
+      "file": "CombinedAudit.build.log",
+      "bytes": 222,
+      "sha256": "9a2b1034249c532bdbc0d3a5ac93ed1a18ebe170276341d3ddfcdd2a8ee88127"
+    },
+    {
+      "file": "CombinedAudit.lean",
+      "bytes": 182,
+      "sha256": "874cb50b4ad87834a4de34d785145b018e775a6bbda1f6dfd8d17afe1c4d1077"
+    },
+    {
+      "file": "CombinedBindings.build.log",
+      "bytes": 2052,
+      "sha256": "c782c0da5e97c5efc9ffd0bf24b43e2fb834eef373c00b7923e82df05ccc8612"
+    },
+    {
+      "file": "CombinedBindings.lean",
+      "bytes": 974,
+      "sha256": "2ce0e2896a8553782c336aa0117c02703ab6664b5c9e05e3751fe5036d2f3954"
+    },
+    {
+      "file": "Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+      "bytes": 2437,
+      "sha256": "311e4b28d99a41fa09bc7fa0cf25ab3c3e3154722b6a673cde7df4dc89ddfc26"
+    },
+    {
+      "file": "HANDOFF.md",
+      "bytes": 9242,
+      "sha256": "cf23328154617f6dfdc63aa1a76134be0b7934afe50730b2366e1f2d379d7fad"
+    },
+    {
+      "file": "OMAReductions_R_Erdos470_erdos_470_parts_ii_R3.build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "OMAReductions_R_Erdos470_erdos_470_parts_ii_R3_H2_R2.build.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "build-report.json",
+      "bytes": 3663,
+      "sha256": "05bf5d71b3da7ec2af3bdfd70c376280b85d00a5a04fbdbb781151a8b2a1ef19"
+    },
+    {
+      "file": "gate-inputs.json",
+      "bytes": 1348,
+      "sha256": "7d3048818396b1d0a2ca7357117996922b68dc4de8a2b299762bf1934d57a828"
+    },
+    {
+      "file": "official-lint.json",
+      "bytes": 1324,
+      "sha256": "1e3ed7bb751f25bacceca4ade06e0b05d30b93b0ed21449d67060d42a62af055"
+    },
+    {
+      "file": "official-lint.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "run_builds.py",
+      "bytes": 2447,
+      "sha256": "ecdbbd8ba7f2e54687edafa2154af0e61e323add5e50646b0bb51de99efffbb6"
+    },
+    {
+      "file": "validation-report.md",
+      "bytes": 6522,
+      "sha256": "d8e0842adb6a156ae682b02fd237fccfe1ced59dcb79e1df42fa871fc5e9a724"
+    },
+    {
+      "file": "validation-summary.json",
+      "bytes": 5416,
+      "sha256": "4e0a42a94a48a10013ffba8437cbca9a30bee0d3142e2e82cf3a6b13f058f958"
+    }
+  ],
+  "excluded_build_artifacts": [
+    "build/",
+    "lint-stage/",
+    "__pycache__/"
+  ],
+  "superseded_draft": "drafts/three-hypotheses-superseded.lean"
+}

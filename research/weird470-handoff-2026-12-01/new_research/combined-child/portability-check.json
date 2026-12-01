@@ -1,0 +1,13 @@
+{
+  "command": [
+    "python",
+    "integration470/new_research/combined-child/assemble.py",
+    "--baseline",
+    "/workspace/scratch/4163180ef221/integration470/restored/weird470-integration/research/weird470-refinements/lean"
+  ],
+  "exit_code": 0,
+  "candidate_unchanged": true,
+  "manifest_unchanged": true,
+  "sha256": "27f09aa4bc5d7bb8b4afe895633d3bf5d4a34b973055a7daf3718518e5e2adde",
+  "portable_baseline_parameter": true
+}

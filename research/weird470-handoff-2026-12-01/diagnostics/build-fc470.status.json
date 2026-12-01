@@ -1,0 +1,17 @@
+{
+  "label": "build-fc470",
+  "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures",
+  "command": [
+    "lake",
+    "build",
+    "FormalConjectures.ErdosProblems.\u00ab470\u00bb"
+  ],
+  "started_at": "2026-12-01T13:53:48.329892+00:00",
+  "status": "completed",
+  "exit_code": 0,
+  "elapsed_seconds": 274.92580682000016,
+  "maxrss_kb": 3330364,
+  "user_seconds": 492.14351,
+  "sys_seconds": 118.339702,
+  "finished_at": "2026-12-01T13:58:23.256548+00:00"
+}

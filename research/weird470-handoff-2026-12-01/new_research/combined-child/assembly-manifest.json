@@ -1,0 +1,206 @@
+{
+  "target": "OMA.R_Erdos470_erdos_470_parts_ii_R3_H2_R2.H1",
+  "parent": {
+    "path": "new_research/combined-reduction/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+    "sha256": "311e4b28d99a41fa09bc7fa0cf25ab3c3e3154722b6a673cde7df4dc89ddfc26"
+  },
+  "sources": [
+    {
+      "path": "restored/weird470-integration/research/weird470-refinements/lean/IannucciBound.lean",
+      "sha256": "3486c7faf057dae81474cef322f755189546469cc1b192d43dd6fb94664931f4",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.BlockFree",
+          "first_line": 31,
+          "last_line": 33,
+          "sha256": "454e89bcf485c5c508718d4e96b39998776ecd98c0bc964d1c231ac960b19891"
+        }
+      ]
+    },
+    {
+      "path": "restored/weird470-integration/research/weird470-refinements/lean/Construction.lean",
+      "sha256": "4e39c4436c30a14d472c06595a17f3786aebbe4efd0f8a1fe5e150f8da689e18",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.Construction.residue_certificate",
+          "first_line": 139,
+          "last_line": 165,
+          "sha256": "89f24f53a84adde34375b243d06a52d104b39e71025a8cc063367ddd74c1e0b9"
+        },
+        {
+          "name": "WeirdAbundance.Construction.positive_parameter_family",
+          "first_line": 169,
+          "last_line": 220,
+          "sha256": "314c78b66384dca035a79e87d036e66a7b6c022bcebc84d45803a9bc43e9610f"
+        }
+      ]
+    },
+    {
+      "path": "restored/weird470-integration/research/weird470-refinements/lean/DyadicFamily.lean",
+      "sha256": "72c93f0dbfb64bb4fef03ec6574d32518173abd86f1f000ff6fa516b0ff38da5",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.DyadicFamily.core",
+          "first_line": 16,
+          "last_line": 16,
+          "sha256": "f6607a52509471afec1a6b43227cf09a6bcb36687371f57219d4ce6e0e6298e9"
+        }
+      ]
+    },
+    {
+      "path": "restored/weird470-integration/research/weird470-refinements/lean/DyadicGeneral.lean",
+      "sha256": "a2860d23ed7bbabacfdd0b19363d718e460e11b1d83e491fb3238654a62cfb5e",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.DyadicGeneral.offset",
+          "first_line": 16,
+          "last_line": 16,
+          "sha256": "7741ffacde4efe61f0b6bae256aa64c70b08cb3c26da1a90fc8206c7797793d1"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.first",
+          "first_line": 17,
+          "last_line": 17,
+          "sha256": "f31f9be6039321127a0b5db2a3ac7ee7951199a84bd6f1f85a6dcb2932c0de40"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.second",
+          "first_line": 18,
+          "last_line": 18,
+          "sha256": "7163ec313f85bb805e15558f73b771dd6bd6c5e2ac5ddc97f38f276ef4c85c62"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.excess",
+          "first_line": 19,
+          "last_line": 20,
+          "sha256": "2e77141ef3cf4c95b02d359d7c2101beaab04ffc54bca17936b7f20f657e27e2"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.core_identity",
+          "first_line": 22,
+          "last_line": 26,
+          "sha256": "ffc188757ead6ea7e27d536c7be54cd210341793b5e6225aeff011f4cddf90e8"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.residue_identity",
+          "first_line": 28,
+          "last_line": 32,
+          "sha256": "eccb5775e1f13e0cbea44b430234bf284706b107bb824fb144075e21d2e0318f"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.x_lower_bound",
+          "first_line": 34,
+          "last_line": 38,
+          "sha256": "5d534ac5bff871b2c2b7ff9634581cac0a0167fb260d1e173f5507b49b37e970"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.residue_gap",
+          "first_line": 40,
+          "last_line": 51,
+          "sha256": "291cc3fe4c3a6ec0300cf19f78db4fc2c7ef84e49505e8b7cc154c93222cc397"
+        },
+        {
+          "name": "WeirdAbundance.DyadicGeneral.admissible",
+          "first_line": 55,
+          "last_line": 71,
+          "sha256": "3a42d05b9e11b8f696006ee7719858a008018f7acb2b559c284e3ce0dd7ca233"
+        }
+      ]
+    },
+    {
+      "path": "new_research/variable_c/VariableCArithmetic.lean",
+      "sha256": "e27f69629db8c340dc1d749e9cac0eb0e6899112817919f308fcb5e06200118c",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.VariableCArithmetic.arithmetic_nat",
+          "first_line": 12,
+          "last_line": 102,
+          "sha256": "a596dba19498222528b5669eb0437c7591b21da1cbfe046dd3ab6c82fc702939"
+        }
+      ]
+    },
+    {
+      "path": "new_research/below_cube/BelowCube.lean",
+      "sha256": "282083306809039c03f2883ab43d3413447ddf8dc75fca4f8939aa22fc8df389",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.BelowCube.offset",
+          "first_line": 14,
+          "last_line": 14,
+          "sha256": "7e2437b088d2877a347d05095695f18b197fcab6edd5b29bdba5ca460895b93a"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.first",
+          "first_line": 15,
+          "last_line": 15,
+          "sha256": "9ba61b84cf7e348c60c2468041cdce50bc61dd7ab401329cc3ee58108626f347"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.second",
+          "first_line": 16,
+          "last_line": 16,
+          "sha256": "eda94d5c741314aaddfa2f12d23d484e800c0315bd9a6d8de74ca7cda571a084"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.excess",
+          "first_line": 17,
+          "last_line": 18,
+          "sha256": "7283a36c817dda2ab019023361d9c2705bb1a89a0dc919e44099a327e382e004"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.core_identity",
+          "first_line": 37,
+          "last_line": 40,
+          "sha256": "edfa7eed09c63c452c3035176672ffd9614e840e8771f2c4b8e05021298dabbc"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.cube_bound",
+          "first_line": 42,
+          "last_line": 46,
+          "sha256": "8409d9e24e201acd93eeac5684f2afc69d71adb2c2003900f707e0a834c32adb"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.x_bound",
+          "first_line": 48,
+          "last_line": 51,
+          "sha256": "11d4bde0cc4af9dcf4c37b768bcbb9b19c43aeff12048ee5249e0d29b4af18d6"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.residue_gap",
+          "first_line": 53,
+          "last_line": 67,
+          "sha256": "b3c315f9ebb99de4f6a079a47e8b2e7a9f1d13a6181c5405ad10aa94b63ea638"
+        },
+        {
+          "name": "WeirdAbundance.BelowCube.admissible",
+          "first_line": 70,
+          "last_line": 84,
+          "sha256": "afc654f2a509343a8503e5478018073a648d5004325bfdacf210e06a97679873"
+        }
+      ]
+    },
+    {
+      "path": "new_research/combined-reduction/BelowCubeArithmetic.lean",
+      "sha256": "8837d2ec8a3598c1b3e04d1a288cf0eb6c7a0b5f8a210cf6864150a79e5103ae",
+      "declarations": [
+        {
+          "name": "WeirdAbundance.BelowCubeArithmetic.arithmetic_nat",
+          "first_line": 12,
+          "last_line": 111,
+          "sha256": "f7eb4e4612e749d93115cb8eed7ea194260c70aad1dfabe622c243e3fa3a786d"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "path": "restored/weird470-integration/research/weird470-refinements/lean/GeneralAbundance.lean",
+      "reason": "No declaration from this module is used by the arithmetic dependency closure."
+    }
+  ],
+  "output": {
+    "path": "proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+    "sha256": "27f09aa4bc5d7bb8b4afe895633d3bf5d4a34b973055a7daf3718518e5e2adde",
+    "bytes": 20067
+  }
+}

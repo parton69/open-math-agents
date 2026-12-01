@@ -1,0 +1,8 @@
+{
+  "candidate_identical_after_reassembly": true,
+  "manifest_identical_after_reassembly": true,
+  "candidate_sha256": "27f09aa4bc5d7bb8b4afe895633d3bf5d4a34b973055a7daf3718518e5e2adde",
+  "original_sources_unchanged": true,
+  "lint_staging_candidate_identical": true,
+  "checked_candidate_exact_prefix": true
+}

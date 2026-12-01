@@ -1,0 +1,53 @@
+[
+  {
+    "module": "BelowCube",
+    "source_sha256": "282083306809039c03f2883ab43d3413447ddf8dc75fca4f8939aa22fc8df389",
+    "source_bytes": 3908,
+    "exit_code": 0,
+    "elapsed_seconds": 3.695611319999898,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/below_cube/build/BelowCube.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/below_cube/build/BelowCube.lean"
+    ]
+  },
+  {
+    "module": "BelowCubePrimes",
+    "source_sha256": "13a21ee7515d5290b1c4905362ceda22d2097e4c4a49043dd1afb5c53b94dd04",
+    "source_bytes": 4564,
+    "exit_code": 0,
+    "elapsed_seconds": 2.7105239389998133,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/below_cube/build/BelowCubePrimes.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/below_cube/build/BelowCubePrimes.lean"
+    ]
+  },
+  {
+    "module": "BelowCubeAudit",
+    "source_sha256": "d0407f767694b2f47288026a68de6a1476710427431ca134d9c218d8a2424254",
+    "source_bytes": 852,
+    "exit_code": 0,
+    "elapsed_seconds": 2.2551227240001026,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/below_cube/build/BelowCubeAudit.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/below_cube/build/BelowCubeAudit.lean"
+    ]
+  }
+]

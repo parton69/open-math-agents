@@ -1,0 +1,91 @@
+{
+  "checked_utc": "2026-12-01T14:23:36.221487+00:00",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "flags": [
+    "-j1",
+    "-M4500",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false"
+  ],
+  "verified_modules": [
+    {
+      "module": "VariableCArithmetic",
+      "source_sha256": "e27f69629db8c340dc1d749e9cac0eb0e6899112817919f308fcb5e06200118c",
+      "source_bytes": 4207,
+      "exit_code": 0,
+      "elapsed_seconds": 3.4811793459998626,
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-j1",
+        "-M4500",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-o",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCArithmetic.olean",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCArithmetic.lean"
+      ]
+    },
+    {
+      "module": "VariableCPrimes",
+      "source_sha256": "91c68b25ebaf420c3d3778097b077da011a4870da4f8e64c2332942d8e26721d",
+      "source_bytes": 11477,
+      "exit_code": 0,
+      "elapsed_seconds": 4.983806761000324,
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-j1",
+        "-M4500",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-o",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPrimes.olean",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPrimes.lean"
+      ]
+    },
+    {
+      "module": "VariableCPolynomials",
+      "source_sha256": "07f23f4d71bd888d40aa55a653c4fe61aac0fc571f5b8d58a81ad1d79802d3ec",
+      "source_bytes": 9804,
+      "exit_code": 0,
+      "elapsed_seconds": 6.44376119799972,
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-j1",
+        "-M4500",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-o",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.olean",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean"
+      ]
+    },
+    {
+      "module": "AuditVariableC",
+      "source_sha256": "e97c00a5ca64613fbdcbb2e0154499b6da65a41e5b3742e348c1bf22cc07d6c1",
+      "source_bytes": 786,
+      "exit_code": 0,
+      "elapsed_seconds": 1.9428890359999968,
+      "command": [
+        "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+        "-j1",
+        "-M4500",
+        "-DautoImplicit=false",
+        "-DrelaxedAutoImplicit=false",
+        "-o",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/AuditVariableC.olean",
+        "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/AuditVariableC.lean"
+      ]
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "axiom_audit_declarations": 10,
+  "catalogue_reduction_exact_platform_check": "above-only wrapper superseded; canonical combined candidate is in ../combined-reduction",
+  "quartic_all_nonnegative_x": "paper proof only; even x formally verified",
+  "lucas_exact_python_check": "28 nodes, 12 Lucas steps, all checks passed"
+}

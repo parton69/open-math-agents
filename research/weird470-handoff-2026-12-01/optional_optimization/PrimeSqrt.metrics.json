@@ -1,0 +1,20 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "--root=/workspace/scratch/4163180ef221/integration470/compact-optimization",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "--threads=1",
+    "--memory=768",
+    "--profile",
+    "-o",
+    "/workspace/scratch/4163180ef221/integration470/compact-optimization/PrimeSqrt.olean",
+    "/workspace/scratch/4163180ef221/integration470/compact-optimization/PrimeSqrt.lean"
+  ],
+  "exit_code": 0,
+  "wall_s": 11.873963673999924,
+  "user_s": 3.510308,
+  "max_rss_kb": 800984
+}

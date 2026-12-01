@@ -1,0 +1,206 @@
+[
+  {
+    "module": "IannucciBound",
+    "source_sha256": "3486c7faf057dae81474cef322f755189546469cc1b192d43dd6fb94664931f4",
+    "source_bytes": 37443,
+    "exit_code": 0,
+    "elapsed_seconds": 66.98252550100005,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/IannucciBound.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/IannucciBound.lean"
+    ]
+  },
+  {
+    "module": "GeneralAbundance",
+    "source_sha256": "bdf42be6ec4ce6076a7ab3df0328e39f3ae8dcf23d271b17afdd0ec2cd8d0695",
+    "source_bytes": 30003,
+    "exit_code": 0,
+    "elapsed_seconds": 45.94256061899978,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/GeneralAbundance.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/GeneralAbundance.lean"
+    ]
+  },
+  {
+    "module": "Construction",
+    "source_sha256": "4e39c4436c30a14d472c06595a17f3786aebbe4efd0f8a1fe5e150f8da689e18",
+    "source_bytes": 20373,
+    "exit_code": 0,
+    "elapsed_seconds": 19.483441330999995,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/Construction.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/Construction.lean"
+    ]
+  },
+  {
+    "module": "DyadicFamily",
+    "source_sha256": "72c93f0dbfb64bb4fef03ec6574d32518173abd86f1f000ff6fa516b0ff38da5",
+    "source_bytes": 4535,
+    "exit_code": 0,
+    "elapsed_seconds": 4.261221397000099,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/DyadicFamily.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/DyadicFamily.lean"
+    ]
+  },
+  {
+    "module": "DyadicGeneral",
+    "source_sha256": "a2860d23ed7bbabacfdd0b19363d718e460e11b1d83e491fb3238654a62cfb5e",
+    "source_bytes": 4069,
+    "exit_code": 0,
+    "elapsed_seconds": 2.728929996000261,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/DyadicGeneral.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/DyadicGeneral.lean"
+    ]
+  },
+  {
+    "module": "VariableCArithmetic",
+    "source_sha256": "e27f69629db8c340dc1d749e9cac0eb0e6899112817919f308fcb5e06200118c",
+    "source_bytes": 4207,
+    "exit_code": 0,
+    "elapsed_seconds": 3.4811793459998626,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCArithmetic.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCArithmetic.lean"
+    ]
+  },
+  {
+    "module": "VariableCPrimes",
+    "source_sha256": "91c68b25ebaf420c3d3778097b077da011a4870da4f8e64c2332942d8e26721d",
+    "source_bytes": 11477,
+    "exit_code": 0,
+    "elapsed_seconds": 4.983806761000324,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPrimes.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPrimes.lean"
+    ]
+  },
+  {
+    "module": "VariableCPolynomials",
+    "source_sha256": "a23f2f8ab85bfb1135890b6f2db861822c607e5a60a86897f94c56ced0717e0e",
+    "source_bytes": 9123,
+    "exit_code": 1,
+    "elapsed_seconds": 7.447515650999776,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean"
+    ]
+  },
+  {
+    "module": "VariableCPolynomials",
+    "source_sha256": "cea47df07b6e5e9ea040425610fb028ac37cac85296cf649e4268582e7d60128",
+    "source_bytes": 9759,
+    "exit_code": 1,
+    "elapsed_seconds": 8.000250694999977,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean"
+    ]
+  },
+  {
+    "module": "VariableCPolynomials",
+    "source_sha256": "07f23f4d71bd888d40aa55a653c4fe61aac0fc571f5b8d58a81ad1d79802d3ec",
+    "source_bytes": 9804,
+    "exit_code": 1,
+    "elapsed_seconds": 7.893723824999597,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean"
+    ]
+  },
+  {
+    "module": "VariableCPolynomials",
+    "source_sha256": "07f23f4d71bd888d40aa55a653c4fe61aac0fc571f5b8d58a81ad1d79802d3ec",
+    "source_bytes": 9804,
+    "exit_code": 0,
+    "elapsed_seconds": 6.44376119799972,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/VariableCPolynomials.lean"
+    ]
+  },
+  {
+    "module": "AuditVariableC",
+    "source_sha256": "e97c00a5ca64613fbdcbb2e0154499b6da65a41e5b3742e348c1bf22cc07d6c1",
+    "source_bytes": 786,
+    "exit_code": 0,
+    "elapsed_seconds": 1.9428890359999968,
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j1",
+      "-M4500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/AuditVariableC.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/AuditVariableC.lean"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "label": "diagnostic-module-first",
+  "cwd": "/workspace/scratch/4163180ef221/integration470/lean-validation/diagnostics",
+  "command": [
+    "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+    "-Dprofiler=true",
+    "-Dprofiler.threshold=20",
+    "-j1",
+    "-M6500",
+    "ModuleFirstMarked.lean"
+  ],
+  "started_at": "2026-12-01T14:16:21.272324+00:00",
+  "status": "completed",
+  "environment_overrides": {
+    "LEAN_NUM_THREADS": "1",
+    "LEAN_PATH_source": "lean-path.txt"
+  },
+  "last_process_sample": {
+    "elapsed_s": 25.00674933099981,
+    "state": "S",
+    "cpu_ticks": 1515,
+    "rss_pages": 885616,
+    "wchan": "__futex_wait",
+    "threads": 5
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 26.28352340599986,
+  "maxrss_kb": 3598656,
+  "user_seconds": 10.825405,
+  "sys_seconds": 5.607789,
+  "finished_at": "2026-12-01T14:16:47.556587+00:00"
+}

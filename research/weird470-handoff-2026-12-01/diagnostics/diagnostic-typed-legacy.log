@@ -1,0 +1,35 @@
+interpretation of Mathlib.Tactic.ToAdditive.guessNameExt took 32.9ms
+interpretation of Mathlib.Tactic.ToDual.guessNameExt took 39.1ms
+interpretation of CategoryTheory.Pseudofunctor.CoGrothendieck.term∫ᶜ_ took 72.7ms
+interpretation of _private.Mathlib.Tactic.Positivity.Core.0.Mathlib.Meta.Positivity.initFn._lam_4._@.Mathlib.Tactic.Positivity.Core.3395534674._hygCtx._hyg.2._boxed took 31.2ms
+import took 108s
+elaboration took 33.3ms
+typeclass inference of DecidableEq took 21ms
+typeclass inference of AddCommMonoid took 50.7ms
+tactic execution of Lean.Parser.Tactic.omega took 35.2ms
+tactic execution of Lean.Parser.Tactic.rcases took 32.6ms
+'OMA.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1.main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+cumulative profiling times:
+	attribute application 0.159ms
+	blocked (unaccounted) 177ms
+	congr simp thm 0.598ms
+	elaboration 73.1ms
+	fix level params 0.198ms
+	import 108s
+	initialization 192ms
+	instantiate metavars 1.19ms
+	interpretation 2.27s
+	let-to-have transformation 0.257ms
+	linting 29ms
+	module linting 0.00166ms
+	overlappingInstancesLinter 13.4ms
+	parsing 6.76ms
+	process pre-definitions 5.08ms
+	share common exprs 4.69ms
+	simp 9.72ms
+	tactic execution 171ms
+	tacticAnalysis 24.2ms
+	type checking 34.5ms
+	typeclass inference 177ms

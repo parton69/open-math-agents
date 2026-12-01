@@ -1,0 +1,72 @@
+{
+  "title": "[batch] Erdos470: checked reductions and companion proofs",
+  "all_six_files": [
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R1.H2.R3",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+      "package_source": "publication/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+      "bytes": 13699,
+      "sha256": "75e33229feb9bbf892d89f9bd35a11ff387388e5b2d759cc7fe07f8ac45219d6",
+      "status": "historical_official_local_accepted",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/verification/endpoint-shifted-verdict.json",
+      "remaining": "Refresh official gate and unchanged parent before publication"
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R1.H2.R3.H2",
+      "path": "proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean",
+      "package_source": "publication/proofs/Erdos470.erdos_470.parts.ii.R1.H2.R3.H2.lean",
+      "bytes": 667,
+      "sha256": "3d1e4590ec2de26b6f2870fe70b041a2ffa4abe0f39e581ffb287c0a7d8a0e6c",
+      "status": "development_exact_type_passed",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/awaiting-parent-merge",
+      "remaining": "Run official gate with exact parent as a batch prerequisite, or after parent merge"
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R3.H2.R2",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+      "package_source": "publication/reductions/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+      "bytes": 2437,
+      "sha256": "311e4b28d99a41fa09bc7fa0cf25ab3c3e3154722b6a673cde7df4dc89ddfc26",
+      "status": "strict_real_parent_kernel_and_official_lint_passed",
+      "evidence": "new_research/combined-reduction/validation-summary.json",
+      "remaining": "Full current tools/check.sh still required"
+    },
+    {
+      "id": "Erdos470.erdos_470.parts.ii.R3.H2.R2.H1",
+      "path": "proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+      "package_source": "publication/proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+      "bytes": 20067,
+      "sha256": "27f09aa4bc5d7bb8b4afe895633d3bf5d4a34b973055a7daf3718518e5e2adde",
+      "status": "strict_real_parent_monofile_kernel_target_guard_and_official_lint_passed",
+      "evidence": "new_research/combined-child/validation-report.json",
+      "remaining": "Full current tools/check.sh still required"
+    },
+    {
+      "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+      "package_source": "publication/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+      "bytes": 9627,
+      "sha256": "0a9714499dd391fe2776ff3de5f7fc34de692337cdad3f35a25f7f02b6c1d70c",
+      "status": "development_passed_official_prerequisite_fault",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/verification/odd-verdict.json",
+      "remaining": "Resolve real ancestor preparation and obtain full official verdict"
+    },
+    {
+      "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2",
+      "path": "proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean",
+      "package_source": "publication/proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean",
+      "bytes": 507400,
+      "sha256": "62a02a48b75d35caaf33102ca8d6c078ebcb78a858d39e908b1de24ccba00438",
+      "status": "complete_exact_type_development_harness_passed",
+      "evidence": "../weird470-integration-2026-11-30/catalogue-submissions/compact-classification/README.md",
+      "remaining": "Real parent import and full resource/official gate still required"
+    }
+  ],
+  "policy": "Include only pairs passing their real gates. If odd remains blocked, omit both odd files and use four files. No upstream submission while this handoff queue gate blocks it.",
+  "never_include": [
+    "research reports",
+    "checker modifications",
+    "diagnostic ancestor patch",
+    "experimental VariableCQuartic.lean"
+  ]
+}

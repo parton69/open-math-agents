@@ -1,0 +1,14 @@
+import VariableCArithmetic
+import VariableCPrimes
+import VariableCPolynomials
+
+#print axioms WeirdAbundance.VariableCArithmetic.arithmetic_nat
+#print axioms WeirdAbundance.VariableCPrimes.prime_4722366764341975018609
+#print axioms WeirdAbundance.VariableCPrimes.prime_79228908648168414443901911531
+#print axioms WeirdAbundance.VariableCPrimes.primitive_weird_at_twenty_four
+#print axioms WeirdAbundance.VariableCPrimes.excess_at_twenty_four
+#print axioms WeirdAbundance.VariableCPolynomials.values_coprime
+#print axioms WeirdAbundance.VariableCPolynomials.polynomials_coprime
+#print axioms WeirdAbundance.VariableCPolynomials.first_irreducible
+#print axioms WeirdAbundance.VariableCPolynomials.second_irreducible
+#print axioms WeirdAbundance.VariableCPolynomials.no_fixed_prime_divisor

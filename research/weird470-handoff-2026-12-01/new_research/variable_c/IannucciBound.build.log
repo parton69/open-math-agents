@@ -1,0 +1,6 @@
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/IannucciBound.lean:755:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/workspace/scratch/4163180ef221/integration470/new_research/variable_c/build/IannucciBound.lean:759:6: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`

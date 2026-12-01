@@ -1,0 +1,141 @@
+{
+  "roots": [
+    35185446092353,
+    1152675213985517041
+  ],
+  "parameters": {
+    "m": 15,
+    "c": 8
+  },
+  "method": "Recursive full Lucas with trial-division leaves <=1000",
+  "certificates": {
+    "2": {
+      "method": "trial_division"
+    },
+    "3": {
+      "method": "trial_division"
+    },
+    "19": {
+      "method": "trial_division"
+    },
+    "37": {
+      "method": "trial_division"
+    },
+    "73": {
+      "method": "trial_division"
+    },
+    "109": {
+      "method": "trial_division"
+    },
+    "181": {
+      "method": "trial_division"
+    },
+    "35185446092353": {
+      "method": "full_lucas",
+      "base": 10,
+      "factors": [
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          73,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          181,
+          2
+        ]
+      ]
+    },
+    "5": {
+      "method": "trial_division"
+    },
+    "7": {
+      "method": "trial_division"
+    },
+    "13": {
+      "method": "trial_division"
+    },
+    "17592723046177": {
+      "method": "full_lucas",
+      "base": 5,
+      "factors": [
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          73,
+          1
+        ],
+        [
+          109,
+          1
+        ],
+        [
+          181,
+          2
+        ]
+      ]
+    },
+    "1152675213985517041": {
+      "method": "full_lucas",
+      "base": 11,
+      "factors": [
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17592723046177,
+          1
+        ]
+      ]
+    }
+  }
+}

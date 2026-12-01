@@ -1,0 +1,4 @@
+import VariableCArithmetic
+import BelowCubeArithmetic
+#print axioms WeirdAbundance.VariableCArithmetic.arithmetic_nat
+#print axioms WeirdAbundance.BelowCubeArithmetic.arithmetic_nat

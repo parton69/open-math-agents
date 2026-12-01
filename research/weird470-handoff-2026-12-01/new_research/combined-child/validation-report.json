@@ -1,0 +1,44 @@
+{
+  "candidate": {
+    "path": "proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+    "sha256": "27f09aa4bc5d7bb8b4afe895633d3bf5d4a34b973055a7daf3718518e5e2adde",
+    "bytes": 20067
+  },
+  "parent": {
+    "path": "new_research/combined-reduction/Erdos470.erdos_470.parts.ii.R3.H2.R2.lean",
+    "sha256": "311e4b28d99a41fa09bc7fa0cf25ab3c3e3154722b6a673cde7df4dc89ddfc26"
+  },
+  "official_lint": {
+    "exit_code": 0,
+    "command": [
+      "python3",
+      "-I",
+      "tools/lint.py",
+      "proofs/Erdos470.erdos_470.parts.ii.R3.H2.R2.H1.lean",
+      "data/catalog.json"
+    ],
+    "source_sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c"
+  },
+  "official_platform_gate": "not_run",
+  "real_parent_development_check": {
+    "command": [
+      "/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/bin/lean",
+      "-j8",
+      "-M6500",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false",
+      "-o",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-child/build/CombinedChildChecked.olean",
+      "/workspace/scratch/4163180ef221/integration470/new_research/combined-child/build/CombinedChildChecked.lean"
+    ],
+    "LEAN_PATH": "/workspace/scratch/4163180ef221/integration470/new_research/combined-reduction/build:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/formal-conjectures/.lake/build/lib/lean:/workspace/scratch/4163180ef221/integration470/lean-validation/toolchain/lean-4.33.1-linux/lib/lean",
+    "exit_code": 0,
+    "elapsed_seconds": 130.72474540300027,
+    "timeout_seconds": 300,
+    "timed_out": false,
+    "checked_source_sha256": "46b8df438fb0822fbf9f354173100d285081ad49a3679429a8dc0ebfda39df90",
+    "candidate_is_exact_prefix": true,
+    "parent_olean_sha256": "2e8985870b39ce6df106c8cccac894440ac394bd26249f6a47ba74ddd6036df1",
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/combined-child/build/CombinedChildChecked.lean:36:5: warning: Variable name `hh` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hh\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  }
+}

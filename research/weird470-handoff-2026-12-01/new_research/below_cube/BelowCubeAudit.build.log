@@ -1,0 +1,6 @@
+'WeirdAbundance.BelowCube.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.BelowCube.primitive_weird_of_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.BelowCube.bezout_identity' depends on axioms: [propext, Quot.sound]
+'WeirdAbundance.BelowCubePrimes.prime_35185446092353' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.BelowCubePrimes.prime_1152675213985517041' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.BelowCubePrimes.primitive_weird_at_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
