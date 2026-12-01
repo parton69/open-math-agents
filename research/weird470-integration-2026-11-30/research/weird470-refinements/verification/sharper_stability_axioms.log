@@ -1,0 +1,6 @@
+'WeirdAbundance.SharperStability.of_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SharperStability.weird_large_abundance_localizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SharperStability.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SharperStability.weird_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

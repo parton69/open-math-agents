@@ -1,0 +1,6 @@
+'WeirdAbundance.NearCubeSuccessor.near_cube_not_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.NearCubeSuccessor.unit_or_three_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.NearCubeSuccessor.four_of_each_six_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.NearCubeSuccessor.unit_exponent_count_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

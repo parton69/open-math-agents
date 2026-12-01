@@ -1,0 +1,10 @@
+{
+  "endpoint_local_commit": "87727eb28c10d1da9490483ab58eb578ed1ff320",
+  "odd_local_commit": "18346275fbaf8bbe4f10f503b13ab43f916f24a8",
+  "odd_base": "4c5184f2dda579c4da6e794375396a52e3b7029e",
+  "odd_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+  "odd_blob": "ffe69bd1e9b828abf34ecd6d35a6b8e467edf4fb",
+  "odd_source_sha256": "0a9714499dd391fe2776ff3de5f7fc34de692337cdad3f35a25f7f02b6c1d70c",
+  "publication_status": "local commits only; no new pull request",
+  "odd_official_gate": "prerequisite build fault; development harness previously passed"
+}

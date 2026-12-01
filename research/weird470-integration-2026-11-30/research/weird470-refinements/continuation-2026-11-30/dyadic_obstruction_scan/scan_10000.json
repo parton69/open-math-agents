@@ -1,0 +1,88 @@
+{
+  "problem": "NearCubeCore(2**m-1), exact finite computation",
+  "requested_range": [
+    1,
+    10000
+  ],
+  "completed_range": [
+    1,
+    10000
+  ],
+  "complete": true,
+  "stopping_reason": "completed_requested_range",
+  "counts": {
+    "scanned": 10000,
+    "t_at_least_two": 9997,
+    "divides": 3336,
+    "lower_ok": 7837,
+    "upper_ok": 3306,
+    "window_ok": 1143,
+    "odd_window_ok": 588,
+    "obstructions": 0
+  },
+  "counts_by_m_mod_3": {
+    "0": {
+      "scanned": 3333,
+      "t_at_least_two": 3332,
+      "divides": 3333,
+      "lower_ok": 3333,
+      "upper_ok": 0,
+      "window_ok": 0,
+      "odd_window_ok": 0,
+      "obstructions": 0
+    },
+    "1": {
+      "scanned": 3334,
+      "t_at_least_two": 3333,
+      "divides": 2,
+      "lower_ok": 2215,
+      "upper_ok": 1672,
+      "window_ok": 553,
+      "odd_window_ok": 282,
+      "obstructions": 0
+    },
+    "2": {
+      "scanned": 3333,
+      "t_at_least_two": 3332,
+      "divides": 1,
+      "lower_ok": 2289,
+      "upper_ok": 1634,
+      "window_ok": 590,
+      "odd_window_ok": 306,
+      "obstructions": 0
+    }
+  },
+  "nontrivial_cube_root_divisor_hits": [
+    {
+      "m": 28,
+      "M": "268435455",
+      "t": "645",
+      "quotient": "416179",
+      "lower_ok": false,
+      "upper_ok": true,
+      "M_minus_lower": "-317340",
+      "upper_minus_M_squared": "282105586905975"
+    }
+  ],
+  "obstruction_witnesses": [],
+  "root_certificates_verified": 10000,
+  "root_digest_sha256": "cf7a64f5e3d89f4681bcc0968dc2b752e8b316ea8804538f92670b889bb228ed",
+  "root_digest_format": "For each m: 8-byte big-endian m, 8-byte big-endian byte length of t, unsigned big-endian t",
+  "newton_total_steps": 20000,
+  "newton_max_steps_per_root": 2,
+  "algorithm": "Exact Python integer Newton; upper seed 2*t_(m-3)+2; independent integer root-bracket check at every exponent",
+  "factorization_used": false,
+  "gmp_used": false,
+  "floating_point_used_in_mathematics": false,
+  "cpu_budget_seconds": 40.0,
+  "memory_limit_mib": 200,
+  "cpu_seconds": 0.689601,
+  "wall_seconds": 0.691314,
+  "peak_rss_kb": 11136,
+  "started_utc": "2026-12-01T00:06:25.088765+00:00",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "code_sha256": "f4f2a43f45e2d4665e5291cbdcd9a32c46ce54f75e1027a0cf15dbcfea3f73c5",
+  "csv_sha256": "d9a46145b58f28ae69018202e4766db48476d27c871e5503ea1f3a8ab08783d5",
+  "scope": "Finite computational verification only; no Lean certificate and no infinite nonexistence conclusion"
+}

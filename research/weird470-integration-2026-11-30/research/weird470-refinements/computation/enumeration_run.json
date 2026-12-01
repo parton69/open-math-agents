@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 13.128,
+  "peak_rss_kib": 656856,
+  "max_k": 15,
+  "checks": [
+    "Iannucci",
+    "one-fifth",
+    "cubic-64",
+    "small-offset",
+    "prime-four-gap"
+  ]
+}

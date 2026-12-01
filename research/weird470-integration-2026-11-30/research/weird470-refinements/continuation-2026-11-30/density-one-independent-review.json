@@ -1,0 +1,45 @@
+{
+  "review": "Independent mathematical review; no compiler was rerun by reviewer",
+  "verdict": "No gap found in the unconditional paper argument; full Lean proof still requires the explicit classical CubicValueFiniteness input.",
+  "note": "density-one-independent-review.md",
+  "note_sha256": "e4cd4aff1c2f07c11477ec0853e01c942fb4e3602b6e4f984ffabe465226a231",
+  "sources_read": [
+    {
+      "source": "DyadicPairPolynomial.lean",
+      "sha256": "fdc34ca2af83105ca88a6f4ad2d5c291d338407481c81977ff7bfb8f202bec9e",
+      "audit_log": "DyadicPairPolynomial.build.log",
+      "audited_theorems": 1,
+      "audit_no_sorryAx": true
+    },
+    {
+      "source": "DyadicPairPolynomialBridge.lean",
+      "sha256": "73b9c6d2391c4bf70e571cd852104c3f5591c5869a94ca607bacd47f2b8dacb3",
+      "audit_log": "DyadicPairPolynomialBridge.build.log",
+      "audited_theorems": 2,
+      "audit_no_sorryAx": true
+    },
+    {
+      "source": "ThinShiftDensity.lean",
+      "sha256": "aaa0b8f4b3a1efba84ee93b824da981a4ba6e7ef48ba878025123c743c3f2096",
+      "audit_log": "ThinShiftDensity.build.log",
+      "audited_theorems": 2,
+      "audit_no_sorryAx": true
+    },
+    {
+      "source": "DensityOneReduction.lean",
+      "sha256": "83c082d27da430e8dd6ec3f8b03a38cbbbd780c72230f37fb4cd3f8af09e8718",
+      "audit_log": "DensityOneReduction.build.log",
+      "audited_theorems": 2,
+      "audit_no_sorryAx": true
+    },
+    {
+      "source": "UniformDensityOne.lean",
+      "sha256": "7808cb239d220b97a516ff5a046f81fb70054d1be6aa27ab9ac2ae4a25898786",
+      "audit_log": "UniformDensityOne.build.log",
+      "audited_theorems": 2,
+      "audit_no_sorryAx": true
+    }
+  ],
+  "primary_external_input": "Bugeaud–Evertse–Győry, arXiv:1708.08290, Theorem 2.2, PDF page 3",
+  "generalization": "For every fixed integer g>=2,C>=1, CoreObstruction(C*g^n-1) holds on an exponent set of upper Banach density zero; paper corollary only."
+}

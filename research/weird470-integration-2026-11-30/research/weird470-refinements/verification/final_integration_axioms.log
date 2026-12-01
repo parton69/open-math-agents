@@ -1,0 +1,32 @@
+AuditFinalIntegration.lean:15:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+'AuditFinalIntegration.square_root_actual_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditFinalIntegration.unit_cubic_actual_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditFinalIntegration.optimal_cubic_actual_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditFinalIntegration.inclusive_tail_actual_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditFinalIntegration.canonical_primitive_weird_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditFinalIntegration.canonical_odd_size_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditFinalIntegration.prime_gap_expanded_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.UnitSharpness.dyadic_model_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SquareRootSharpness.dyadic_model_core_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.SquareRootSharpness.dyadic_model_size_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.PrimeCore.supercritical_has_near_cube_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.PrimeCore.weird_mersenne_prime_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.OptimalEquality.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.OptimalEqualityStability.weird_large_abundance_localizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddValuation17.PrimitiveWeird.cofactor_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.PrimitiveWeird.eighteen_size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddValuation17.PrimitiveWeird.twenty_size_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdResearch.melfi_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdResearch.gap_six_square_imp_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]

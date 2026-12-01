@@ -1,0 +1,7 @@
+'OddCofactor15.cofactor_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCofactor15.cofactor_eq_minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCofactor15.weird_cofactor_strict_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCofactor15.sharp_cofactor_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCofactor15.valuation14_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCofactor15.Boundary.boundary_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCofactor15.Counterexample14.boundary_example' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1613 @@
+{
+  "elapsed_seconds": 2242.0647534370037,
+  "modules": [
+    {
+      "module": "OddValuation17.Core",
+      "exit_code": 0,
+      "elapsed_seconds": 5.718138951000583,
+      "cumulative_peak_rss_kib": 1960904,
+      "user_seconds": 4.457774000000001,
+      "system_seconds": 1.249604
+    },
+    {
+      "module": "OddValuation17.Bridge",
+      "exit_code": 0,
+      "elapsed_seconds": 6.271966522999719,
+      "cumulative_peak_rss_kib": 1992132,
+      "user_seconds": 5.278476,
+      "system_seconds": 0.9658900000000001
+    },
+    {
+      "module": "OddValuation17.Certificate000",
+      "exit_code": 0,
+      "elapsed_seconds": 3.577708857000289,
+      "cumulative_peak_rss_kib": 1992132,
+      "user_seconds": 2.4399619999999995,
+      "system_seconds": 1.142731
+    },
+    {
+      "module": "OddValuation17.Certificate001",
+      "exit_code": 0,
+      "elapsed_seconds": 3.5081462119997013,
+      "cumulative_peak_rss_kib": 1992132,
+      "user_seconds": 2.6051029999999997,
+      "system_seconds": 0.9225889999999999
+    },
+    {
+      "module": "OddValuation17.Certificate002",
+      "exit_code": 0,
+      "elapsed_seconds": 4.850141912000254,
+      "cumulative_peak_rss_kib": 2044136,
+      "user_seconds": 3.540405,
+      "system_seconds": 1.2991669999999997
+    },
+    {
+      "module": "OddValuation17.Certificate003",
+      "exit_code": 0,
+      "elapsed_seconds": 6.3946795439997,
+      "cumulative_peak_rss_kib": 2120536,
+      "user_seconds": 5.377656000000002,
+      "system_seconds": 1.029401
+    },
+    {
+      "module": "OddValuation17.Certificate004",
+      "exit_code": 0,
+      "elapsed_seconds": 6.075330108000344,
+      "cumulative_peak_rss_kib": 2120536,
+      "user_seconds": 5.016753999999999,
+      "system_seconds": 1.059234
+    },
+    {
+      "module": "OddValuation17.Certificate005",
+      "exit_code": 0,
+      "elapsed_seconds": 11.307558112999686,
+      "cumulative_peak_rss_kib": 2322760,
+      "user_seconds": 10.305982999999998,
+      "system_seconds": 0.9541280000000008
+    },
+    {
+      "module": "OddValuation17.Certificate006",
+      "exit_code": 0,
+      "elapsed_seconds": 40.43123081199974,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 37.602815,
+      "system_seconds": 2.7099529999999987
+    },
+    {
+      "module": "OddValuation17.Certificate007",
+      "exit_code": 0,
+      "elapsed_seconds": 7.084434477000286,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 5.660201000000001,
+      "system_seconds": 1.4332660000000015
+    },
+    {
+      "module": "OddValuation17.Certificate008",
+      "exit_code": 0,
+      "elapsed_seconds": 5.279578657999991,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 4.308608000000007,
+      "system_seconds": 0.9818109999999987
+    },
+    {
+      "module": "OddValuation17.Certificate009",
+      "exit_code": 0,
+      "elapsed_seconds": 11.050802696000574,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 10.074371999999997,
+      "system_seconds": 0.9463570000000008
+    },
+    {
+      "module": "OddValuation17.Certificate010",
+      "exit_code": 0,
+      "elapsed_seconds": 10.692687043999285,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 9.569610999999995,
+      "system_seconds": 1.124136
+    },
+    {
+      "module": "OddValuation17.Certificate011",
+      "exit_code": 0,
+      "elapsed_seconds": 12.230179141999542,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 11.005766000000008,
+      "system_seconds": 1.1935790000000015
+    },
+    {
+      "module": "OddValuation17.Certificate012",
+      "exit_code": 0,
+      "elapsed_seconds": 9.924473463999675,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 8.573927999999995,
+      "system_seconds": 1.3305789999999966
+    },
+    {
+      "module": "OddValuation17.Certificate013",
+      "exit_code": 0,
+      "elapsed_seconds": 5.907760084999609,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 4.811311999999987,
+      "system_seconds": 1.0853900000000003
+    },
+    {
+      "module": "OddValuation17.Certificate014",
+      "exit_code": 0,
+      "elapsed_seconds": 12.991986211999574,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 11.567604000000017,
+      "system_seconds": 1.4029330000000009
+    },
+    {
+      "module": "OddValuation17.Certificate015",
+      "exit_code": 0,
+      "elapsed_seconds": 12.836426281000058,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 11.432823999999982,
+      "system_seconds": 1.3723139999999994
+    },
+    {
+      "module": "OddValuation17.Certificate016",
+      "exit_code": 0,
+      "elapsed_seconds": 7.158114072999524,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 5.805502000000018,
+      "system_seconds": 1.3805730000000018
+    },
+    {
+      "module": "OddValuation17.Certificate017",
+      "exit_code": 0,
+      "elapsed_seconds": 7.215719877999618,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 6.018433999999985,
+      "system_seconds": 1.1815989999999985
+    },
+    {
+      "module": "OddValuation17.Certificate018",
+      "exit_code": 0,
+      "elapsed_seconds": 5.953404546999991,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 4.950509000000011,
+      "system_seconds": 1.008901999999999
+    },
+    {
+      "module": "OddValuation17.Certificate019",
+      "exit_code": 0,
+      "elapsed_seconds": 6.848986934000095,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 5.583371999999997,
+      "system_seconds": 1.2705350000000024
+    },
+    {
+      "module": "OddValuation17.Certificate020",
+      "exit_code": 0,
+      "elapsed_seconds": 4.739387746999455,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 3.6243430000000103,
+      "system_seconds": 1.1050170000000001
+    },
+    {
+      "module": "OddValuation17.Certificate021",
+      "exit_code": 0,
+      "elapsed_seconds": 7.875249886000347,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 6.98818,
+      "system_seconds": 0.8735800000000005
+    },
+    {
+      "module": "OddValuation17.Certificate022",
+      "exit_code": 0,
+      "elapsed_seconds": 9.255903170000238,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 7.910740000000004,
+      "system_seconds": 1.3493560000000002
+    },
+    {
+      "module": "OddValuation17.Certificate023",
+      "exit_code": 0,
+      "elapsed_seconds": 15.910425727999609,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 14.25565899999998,
+      "system_seconds": 1.674482999999995
+    },
+    {
+      "module": "OddValuation17.Certificate024",
+      "exit_code": 0,
+      "elapsed_seconds": 12.751150113999756,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 11.486922000000021,
+      "system_seconds": 1.2804120000000054
+    },
+    {
+      "module": "OddValuation17.Certificate025",
+      "exit_code": 0,
+      "elapsed_seconds": 20.963208137999573,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 19.031453999999997,
+      "system_seconds": 1.8881219999999956
+    },
+    {
+      "module": "OddValuation17.Certificate026",
+      "exit_code": 0,
+      "elapsed_seconds": 9.7638365720004,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 8.470771999999982,
+      "system_seconds": 1.2910110000000046
+    },
+    {
+      "module": "OddValuation17.Certificate027",
+      "exit_code": 0,
+      "elapsed_seconds": 27.058059973000127,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 25.34740500000001,
+      "system_seconds": 1.657862999999999
+    },
+    {
+      "module": "OddValuation17.Certificate028",
+      "exit_code": 0,
+      "elapsed_seconds": 10.96314587500001,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 9.875918000000013,
+      "system_seconds": 1.0746830000000003
+    },
+    {
+      "module": "OddValuation17.Certificate029",
+      "exit_code": 0,
+      "elapsed_seconds": 30.478937371999564,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 28.64086599999996,
+      "system_seconds": 1.7965639999999965
+    },
+    {
+      "module": "OddValuation17.Certificate030",
+      "exit_code": 0,
+      "elapsed_seconds": 14.836603280000418,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 13.499320000000012,
+      "system_seconds": 1.3212210000000013
+    },
+    {
+      "module": "OddValuation17.Certificate031",
+      "exit_code": 0,
+      "elapsed_seconds": 15.652148688000125,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 14.36677800000001,
+      "system_seconds": 1.251611000000004
+    },
+    {
+      "module": "OddValuation17.Certificate032",
+      "exit_code": 0,
+      "elapsed_seconds": 17.010662701999536,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 15.689126999999985,
+      "system_seconds": 1.3225609999999932
+    },
+    {
+      "module": "OddValuation17.Certificate033",
+      "exit_code": 0,
+      "elapsed_seconds": 41.59981524199975,
+      "cumulative_peak_rss_kib": 3554672,
+      "user_seconds": 38.98291499999999,
+      "system_seconds": 2.5664060000000006
+    },
+    {
+      "module": "OddValuation17.Certificate034",
+      "exit_code": 0,
+      "elapsed_seconds": 185.0723090880001,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 168.47457999999997,
+      "system_seconds": 14.067907
+    },
+    {
+      "module": "OddValuation17.Certificate035",
+      "exit_code": 0,
+      "elapsed_seconds": 49.53008091799893,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 43.638934000000006,
+      "system_seconds": 3.3371920000000017
+    },
+    {
+      "module": "OddValuation17.Certificate036",
+      "exit_code": 0,
+      "elapsed_seconds": 25.260502977000215,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 23.950226000000015,
+      "system_seconds": 1.246544
+    },
+    {
+      "module": "OddValuation17.Certificate037",
+      "exit_code": 0,
+      "elapsed_seconds": 37.10925220600075,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 35.13713900000002,
+      "system_seconds": 1.9035130000000002
+    },
+    {
+      "module": "OddValuation17.Certificate038",
+      "exit_code": 0,
+      "elapsed_seconds": 27.41053313900011,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 26.083331999999984,
+      "system_seconds": 1.2217209999999987
+    },
+    {
+      "module": "OddValuation17.Certificate039",
+      "exit_code": 0,
+      "elapsed_seconds": 4.404264698001498,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.777360999999985,
+      "system_seconds": 0.6128660000000004
+    },
+    {
+      "module": "OddValuation17.Certificate040",
+      "exit_code": 0,
+      "elapsed_seconds": 6.955951841999195,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.153502000000003,
+      "system_seconds": 0.7954939999999979
+    },
+    {
+      "module": "OddValuation17.Certificate041",
+      "exit_code": 0,
+      "elapsed_seconds": 10.230943242999274,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.452701999999988,
+      "system_seconds": 0.7521310000000021
+    },
+    {
+      "module": "OddValuation17.Certificate042",
+      "exit_code": 0,
+      "elapsed_seconds": 7.689582546001475,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.94449400000002,
+      "system_seconds": 0.7411269999999988
+    },
+    {
+      "module": "OddValuation17.Certificate043",
+      "exit_code": 0,
+      "elapsed_seconds": 20.749816546000147,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 19.635482999999965,
+      "system_seconds": 1.0650530000000025
+    },
+    {
+      "module": "OddValuation17.Certificate044",
+      "exit_code": 0,
+      "elapsed_seconds": 15.346259845999157,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.416748000000041,
+      "system_seconds": 0.8642309999999966
+    },
+    {
+      "module": "OddValuation17.Certificate045",
+      "exit_code": 0,
+      "elapsed_seconds": 10.96927857999981,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 10.065534000000014,
+      "system_seconds": 0.8655390000000018
+    },
+    {
+      "module": "OddValuation17.Certificate046",
+      "exit_code": 0,
+      "elapsed_seconds": 40.25611363700045,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 38.16628899999995,
+      "system_seconds": 1.907
+    },
+    {
+      "module": "OddValuation17.Certificate047",
+      "exit_code": 0,
+      "elapsed_seconds": 13.154593736000606,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.930260000000033,
+      "system_seconds": 0.8332100000000011
+    },
+    {
+      "module": "OddValuation17.Certificate048",
+      "exit_code": 0,
+      "elapsed_seconds": 15.590041527999347,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.794543999999973,
+      "system_seconds": 0.7532629999999969
+    },
+    {
+      "module": "OddValuation17.Certificate049",
+      "exit_code": 0,
+      "elapsed_seconds": 33.854985715999646,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 32.35847000000001,
+      "system_seconds": 1.383461000000004
+    },
+    {
+      "module": "OddValuation17.Certificate050",
+      "exit_code": 0,
+      "elapsed_seconds": 31.36236074699991,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 29.93049400000001,
+      "system_seconds": 1.3669039999999981
+    },
+    {
+      "module": "OddValuation17.Certificate051",
+      "exit_code": 0,
+      "elapsed_seconds": 5.93367472600039,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.105421999999976,
+      "system_seconds": 0.813288
+    },
+    {
+      "module": "OddValuation17.Certificate052",
+      "exit_code": 0,
+      "elapsed_seconds": 8.353191753998544,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 7.709613000000047,
+      "system_seconds": 0.6315269999999984
+    },
+    {
+      "module": "OddValuation17.Certificate053",
+      "exit_code": 0,
+      "elapsed_seconds": 12.271145521999642,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.43527199999994,
+      "system_seconds": 0.8182740000000024
+    },
+    {
+      "module": "OddValuation17.Certificate054",
+      "exit_code": 0,
+      "elapsed_seconds": 11.090989106998677,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.959097000000042,
+      "system_seconds": 1.1045990000000003
+    },
+    {
+      "module": "OddValuation17.Certificate055",
+      "exit_code": 0,
+      "elapsed_seconds": 15.6798058330005,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.455925999999977,
+      "system_seconds": 1.1826170000000005
+    },
+    {
+      "module": "OddValuation17.Certificate056",
+      "exit_code": 0,
+      "elapsed_seconds": 19.801799917999233,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 18.881515000000036,
+      "system_seconds": 0.8516830000000013
+    },
+    {
+      "module": "OddValuation17.Certificate057",
+      "exit_code": 0,
+      "elapsed_seconds": 16.520326236000983,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.610030999999935,
+      "system_seconds": 0.8629549999999995
+    },
+    {
+      "module": "OddValuation17.Certificate058",
+      "exit_code": 0,
+      "elapsed_seconds": 5.434794601998874,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.843833000000018,
+      "system_seconds": 0.5891639999999967
+    },
+    {
+      "module": "OddValuation17.Certificate059",
+      "exit_code": 0,
+      "elapsed_seconds": 12.468092141998568,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.778598999999986,
+      "system_seconds": 0.666636000000004
+    },
+    {
+      "module": "OddValuation17.Certificate060",
+      "exit_code": 0,
+      "elapsed_seconds": 9.784901846000139,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.142945000000054,
+      "system_seconds": 0.6301849999999973
+    },
+    {
+      "module": "OddValuation17.Certificate061",
+      "exit_code": 0,
+      "elapsed_seconds": 4.618993289001082,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.063438000000019,
+      "system_seconds": 0.5609029999999962
+    },
+    {
+      "module": "OddValuation17.Certificate062",
+      "exit_code": 0,
+      "elapsed_seconds": 6.418676585999492,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.736948999999981,
+      "system_seconds": 0.6801200000000023
+    },
+    {
+      "module": "OddValuation17.Certificate063",
+      "exit_code": 0,
+      "elapsed_seconds": 3.0197312899999815,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 2.5021789999999555,
+      "system_seconds": 0.5251570000000001
+    },
+    {
+      "module": "OddValuation17.Certificate064",
+      "exit_code": 0,
+      "elapsed_seconds": 3.810470536998764,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.3149140000000443,
+      "system_seconds": 0.5045599999999979
+    },
+    {
+      "module": "OddValuation17.Certificate065",
+      "exit_code": 0,
+      "elapsed_seconds": 3.943453571999271,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.252148000000034,
+      "system_seconds": 0.6891660000000002
+    },
+    {
+      "module": "OddValuation17.Certificate066",
+      "exit_code": 0,
+      "elapsed_seconds": 5.170635737998964,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.570903999999928,
+      "system_seconds": 0.5941810000000061
+    },
+    {
+      "module": "OddValuation17.Certificate067",
+      "exit_code": 0,
+      "elapsed_seconds": 4.0959450869995635,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.498444000000063,
+      "system_seconds": 0.6013969999999986
+    },
+    {
+      "module": "OddValuation17.Certificate068",
+      "exit_code": 0,
+      "elapsed_seconds": 5.234491481000077,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.5012519999999085,
+      "system_seconds": 0.7349229999999949
+    },
+    {
+      "module": "OddValuation17.Certificate069",
+      "exit_code": 0,
+      "elapsed_seconds": 3.8736858629999915,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.174445000000105,
+      "system_seconds": 0.6993539999999996
+    },
+    {
+      "module": "OddValuation17.Certificate070",
+      "exit_code": 0,
+      "elapsed_seconds": 3.949089075998927,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.3885779999999386,
+      "system_seconds": 0.5728940000000051
+    },
+    {
+      "module": "OddValuation17.Certificate071",
+      "exit_code": 0,
+      "elapsed_seconds": 3.8189149440004257,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.3232530000000224,
+      "system_seconds": 0.49963799999999736
+    },
+    {
+      "module": "OddValuation17.Certificate072",
+      "exit_code": 0,
+      "elapsed_seconds": 6.316325887999483,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.675117999999998,
+      "system_seconds": 0.6318290000000033
+    },
+    {
+      "module": "OddValuation17.Certificate073",
+      "exit_code": 0,
+      "elapsed_seconds": 14.625307997001073,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.691904000000022,
+      "system_seconds": 0.8957459999999955
+    },
+    {
+      "module": "OddValuation17.Certificate074",
+      "exit_code": 0,
+      "elapsed_seconds": 6.791446122999332,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.047147999999993,
+      "system_seconds": 0.7384790000000052
+    },
+    {
+      "module": "OddValuation17.Certificate075",
+      "exit_code": 0,
+      "elapsed_seconds": 4.269545274000848,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.535778999999934,
+      "system_seconds": 0.7252569999999992
+    },
+    {
+      "module": "OddValuation17.Certificate076",
+      "exit_code": 0,
+      "elapsed_seconds": 5.181229396999697,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.546516999999994,
+      "system_seconds": 0.6268949999999975
+    },
+    {
+      "module": "OddValuation17.Certificate077",
+      "exit_code": 0,
+      "elapsed_seconds": 14.318165609000062,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.402598000000012,
+      "system_seconds": 0.894440000000003
+    },
+    {
+      "module": "OddValuation17.Certificate078",
+      "exit_code": 0,
+      "elapsed_seconds": 9.997324711999681,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.280914000000053,
+      "system_seconds": 0.7025209999999973
+    },
+    {
+      "module": "OddValuation17.Certificate079",
+      "exit_code": 0,
+      "elapsed_seconds": 17.64031561400043,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 16.36221599999999,
+      "system_seconds": 1.2281270000000006
+    },
+    {
+      "module": "OddValuation17.Certificate080",
+      "exit_code": 0,
+      "elapsed_seconds": 7.764370220998899,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 7.077989000000002,
+      "system_seconds": 0.6908170000000027
+    },
+    {
+      "module": "OddValuation17.Certificate081",
+      "exit_code": 0,
+      "elapsed_seconds": 20.914310318999924,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 19.76847799999996,
+      "system_seconds": 1.1550649999999933
+    },
+    {
+      "module": "OddValuation17.Certificate082",
+      "exit_code": 0,
+      "elapsed_seconds": 5.413915864999581,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.85575300000005,
+      "system_seconds": 0.5586030000000051
+    },
+    {
+      "module": "OddValuation17.Certificate083",
+      "exit_code": 0,
+      "elapsed_seconds": 9.409035372998915,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.699326999999926,
+      "system_seconds": 0.6880179999999996
+    },
+    {
+      "module": "OddValuation17.Certificate084",
+      "exit_code": 0,
+      "elapsed_seconds": 8.315398558999732,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 7.6851780000000645,
+      "system_seconds": 0.6201310000000007
+    },
+    {
+      "module": "OddValuation17.Certificate085",
+      "exit_code": 0,
+      "elapsed_seconds": 4.3724902300000394,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.7359350000000404,
+      "system_seconds": 0.6642049999999955
+    },
+    {
+      "module": "OddValuation17.Certificate086",
+      "exit_code": 0,
+      "elapsed_seconds": 4.766582092001045,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.133314999999925,
+      "system_seconds": 0.6264280000000042
+    },
+    {
+      "module": "OddValuation17.Certificate087",
+      "exit_code": 0,
+      "elapsed_seconds": 5.570508347998839,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.017351000000076,
+      "system_seconds": 0.5464509999999976
+    },
+    {
+      "module": "OddValuation17.Certificate088",
+      "exit_code": 0,
+      "elapsed_seconds": 7.212810177001302,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.620005999999989,
+      "system_seconds": 0.5800040000000024
+    },
+    {
+      "module": "OddValuation17.Certificate089",
+      "exit_code": 0,
+      "elapsed_seconds": 10.114480080999783,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.328787999999918,
+      "system_seconds": 0.7538199999999975
+    },
+    {
+      "module": "OddValuation17.Certificate090",
+      "exit_code": 0,
+      "elapsed_seconds": 11.126853314000982,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 10.394600000000082,
+      "system_seconds": 0.7075280000000035
+    },
+    {
+      "module": "OddValuation17.Certificate091",
+      "exit_code": 0,
+      "elapsed_seconds": 16.077306933000727,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.061995999999908,
+      "system_seconds": 0.9826320000000024
+    },
+    {
+      "module": "OddValuation17.Certificate092",
+      "exit_code": 0,
+      "elapsed_seconds": 16.651552744000583,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.904334000000063,
+      "system_seconds": 0.7030439999999913
+    },
+    {
+      "module": "OddValuation17.Certificate093",
+      "exit_code": 0,
+      "elapsed_seconds": 24.66312456599917,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 23.070739000000003,
+      "system_seconds": 1.5518020000000092
+    },
+    {
+      "module": "OddValuation17.Certificate094",
+      "exit_code": 0,
+      "elapsed_seconds": 31.256280994000917,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 29.85271899999998,
+      "system_seconds": 1.2993779999999902
+    },
+    {
+      "module": "OddValuation17.Certificate095",
+      "exit_code": 0,
+      "elapsed_seconds": 9.216019206000055,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.43634099999997,
+      "system_seconds": 0.7655330000000049
+    },
+    {
+      "module": "OddValuation17.Certificate096",
+      "exit_code": 0,
+      "elapsed_seconds": 9.850811911999699,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.101095999999984,
+      "system_seconds": 0.7099240000000009
+    },
+    {
+      "module": "OddValuation17.Certificate097",
+      "exit_code": 0,
+      "elapsed_seconds": 9.235860144999606,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.655187000000069,
+      "system_seconds": 0.5774880000000024
+    },
+    {
+      "module": "OddValuation17.Certificate098",
+      "exit_code": 0,
+      "elapsed_seconds": 5.023547703998702,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.443842000000018,
+      "system_seconds": 0.5681359999999955
+    },
+    {
+      "module": "OddValuation17.Certificate099",
+      "exit_code": 0,
+      "elapsed_seconds": 5.371749261999867,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.587413999999967,
+      "system_seconds": 0.7867940000000004
+    },
+    {
+      "module": "OddValuation17.Certificate100",
+      "exit_code": 0,
+      "elapsed_seconds": 4.738697208000303,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.147334999999998,
+      "system_seconds": 0.5879199999999969
+    },
+    {
+      "module": "OddValuation17.Certificate101",
+      "exit_code": 0,
+      "elapsed_seconds": 5.227955483000187,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.5800389999999425,
+      "system_seconds": 0.6385050000000092
+    },
+    {
+      "module": "OddValuation17.Certificate102",
+      "exit_code": 0,
+      "elapsed_seconds": 10.910442241000055,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 10.155377000000044,
+      "system_seconds": 0.7108190000000008
+    },
+    {
+      "module": "OddValuation17.Certificate103",
+      "exit_code": 0,
+      "elapsed_seconds": 3.996679038000366,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.4422140000000354,
+      "system_seconds": 0.5539019999999937
+    },
+    {
+      "module": "OddValuation17.Certificate104",
+      "exit_code": 0,
+      "elapsed_seconds": 7.053715246000138,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.4154909999999745,
+      "system_seconds": 0.6386310000000037
+    },
+    {
+      "module": "OddValuation17.Certificate105",
+      "exit_code": 0,
+      "elapsed_seconds": 10.722501517999262,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.942148999999972,
+      "system_seconds": 0.7602629999999948
+    },
+    {
+      "module": "OddValuation17.Certificate106",
+      "exit_code": 0,
+      "elapsed_seconds": 8.47967572000016,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 7.604802000000063,
+      "system_seconds": 0.8598730000000074
+    },
+    {
+      "module": "OddValuation17.Certificate107",
+      "exit_code": 0,
+      "elapsed_seconds": 5.497831099000905,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.7550919999999905,
+      "system_seconds": 0.741232999999994
+    },
+    {
+      "module": "OddValuation17.Certificate108",
+      "exit_code": 0,
+      "elapsed_seconds": 8.808340601000964,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.16704900000002,
+      "system_seconds": 0.6179599999999965
+    },
+    {
+      "module": "OddValuation17.Certificate109",
+      "exit_code": 0,
+      "elapsed_seconds": 9.21515866899972,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.328069999999911,
+      "system_seconds": 0.8639560000000017
+    },
+    {
+      "module": "OddValuation17.Certificate110",
+      "exit_code": 0,
+      "elapsed_seconds": 10.290422804000627,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.559568000000013,
+      "system_seconds": 0.7169099999999986
+    },
+    {
+      "module": "OddValuation17.Certificate111",
+      "exit_code": 0,
+      "elapsed_seconds": 5.501689844999419,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.815627000000063,
+      "system_seconds": 0.6857849999999956
+    },
+    {
+      "module": "OddValuation17.Certificate112",
+      "exit_code": 0,
+      "elapsed_seconds": 5.975355018999835,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.071651999999972,
+      "system_seconds": 0.8773980000000137
+    },
+    {
+      "module": "OddValuation17.Certificate113",
+      "exit_code": 0,
+      "elapsed_seconds": 4.48453097699894,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.904655000000048,
+      "system_seconds": 0.581986999999998
+    },
+    {
+      "module": "OddValuation17.Certificate114",
+      "exit_code": 0,
+      "elapsed_seconds": 4.860582798000905,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.1217909999999165,
+      "system_seconds": 0.7286579999999958
+    },
+    {
+      "module": "OddValuation17.Certificate115",
+      "exit_code": 0,
+      "elapsed_seconds": 3.552376407000338,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 2.887399000000073,
+      "system_seconds": 0.6751280000000008
+    },
+    {
+      "module": "OddValuation17.Certificate116",
+      "exit_code": 0,
+      "elapsed_seconds": 4.064047203000882,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.2880579999998645,
+      "system_seconds": 0.7879530000000017
+    },
+    {
+      "module": "OddValuation17.Certificate117",
+      "exit_code": 0,
+      "elapsed_seconds": 3.878439881000304,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.366468000000168,
+      "system_seconds": 0.5243119999999948
+    },
+    {
+      "module": "OddValuation17.Certificate118",
+      "exit_code": 0,
+      "elapsed_seconds": 7.048759265000626,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.351212000000032,
+      "system_seconds": 0.6556580000000025
+    },
+    {
+      "module": "OddValuation17.Certificate119",
+      "exit_code": 0,
+      "elapsed_seconds": 4.88102693700057,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.268010000000004,
+      "system_seconds": 0.6121579999999938
+    },
+    {
+      "module": "OddValuation17.Certificate120",
+      "exit_code": 0,
+      "elapsed_seconds": 5.154965085001095,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.57244199999991,
+      "system_seconds": 0.5811810000000008
+    },
+    {
+      "module": "OddValuation17.Certificate121",
+      "exit_code": 0,
+      "elapsed_seconds": 6.587546762000784,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.042646999999988,
+      "system_seconds": 0.5515140000000116
+    },
+    {
+      "module": "OddValuation17.Certificate122",
+      "exit_code": 0,
+      "elapsed_seconds": 14.959265477000372,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.066544000000022,
+      "system_seconds": 0.8366299999999995
+    },
+    {
+      "module": "OddValuation17.Certificate123",
+      "exit_code": 0,
+      "elapsed_seconds": 15.619786002000183,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.341151000000082,
+      "system_seconds": 1.245718999999994
+    },
+    {
+      "module": "OddValuation17.Certificate124",
+      "exit_code": 0,
+      "elapsed_seconds": 6.477870504999373,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.795543999999836,
+      "system_seconds": 0.6688999999999936
+    },
+    {
+      "module": "OddValuation17.Certificate125",
+      "exit_code": 0,
+      "elapsed_seconds": 6.3957898259996,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.649278999999979,
+      "system_seconds": 0.7477440000000115
+    },
+    {
+      "module": "OddValuation17.Certificate126",
+      "exit_code": 0,
+      "elapsed_seconds": 5.121846261999963,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.3873640000001615,
+      "system_seconds": 0.7316939999999903
+    },
+    {
+      "module": "OddValuation17.Certificate127",
+      "exit_code": 0,
+      "elapsed_seconds": 9.190222662000451,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.564488999999867,
+      "system_seconds": 0.6155180000000087
+    },
+    {
+      "module": "OddValuation17.Certificate128",
+      "exit_code": 0,
+      "elapsed_seconds": 11.804823971999213,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.062993000000006,
+      "system_seconds": 0.7172999999999945
+    },
+    {
+      "module": "OddValuation17.Certificate129",
+      "exit_code": 0,
+      "elapsed_seconds": 14.488509378001254,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.619114999999965,
+      "system_seconds": 0.8406140000000022
+    },
+    {
+      "module": "OddValuation17.Certificate130",
+      "exit_code": 0,
+      "elapsed_seconds": 16.28551265399983,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.460986000000048,
+      "system_seconds": 0.7889830000000018
+    },
+    {
+      "module": "OddValuation17.Certificate131",
+      "exit_code": 0,
+      "elapsed_seconds": 17.343682708000415,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 16.447805000000017,
+      "system_seconds": 0.896333999999996
+    },
+    {
+      "module": "OddValuation17.Certificate132",
+      "exit_code": 0,
+      "elapsed_seconds": 19.88817205399937,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 18.976503000000093,
+      "system_seconds": 0.8442179999999979
+    },
+    {
+      "module": "OddValuation17.Certificate133",
+      "exit_code": 0,
+      "elapsed_seconds": 17.155890068999724,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 16.32840299999998,
+      "system_seconds": 0.8034660000000002
+    },
+    {
+      "module": "OddValuation17.Certificate134",
+      "exit_code": 0,
+      "elapsed_seconds": 5.916874963000737,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.338862999999947,
+      "system_seconds": 0.5732270000000028
+    },
+    {
+      "module": "OddValuation17.Certificate135",
+      "exit_code": 0,
+      "elapsed_seconds": 5.624892310999712,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.081255000000056,
+      "system_seconds": 0.5365199999999959
+    },
+    {
+      "module": "OddValuation17.Certificate136",
+      "exit_code": 0,
+      "elapsed_seconds": 9.801378783000473,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 9.109954000000016,
+      "system_seconds": 0.6568880000000092
+    },
+    {
+      "module": "OddValuation17.Certificate137",
+      "exit_code": 0,
+      "elapsed_seconds": 12.167660009001338,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.345670999999811,
+      "system_seconds": 0.7966649999999902
+    },
+    {
+      "module": "OddValuation17.Certificate138",
+      "exit_code": 0,
+      "elapsed_seconds": 15.69186746700143,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.756982000000107,
+      "system_seconds": 0.8839669999999984
+    },
+    {
+      "module": "OddValuation17.Certificate139",
+      "exit_code": 0,
+      "elapsed_seconds": 14.111576997000157,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.251592999999957,
+      "system_seconds": 0.8227590000000049
+    },
+    {
+      "module": "OddValuation17.Certificate140",
+      "exit_code": 0,
+      "elapsed_seconds": 14.73381130800044,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.925905000000057,
+      "system_seconds": 0.7649300000000068
+    },
+    {
+      "module": "OddValuation17.Certificate141",
+      "exit_code": 0,
+      "elapsed_seconds": 16.213261439001144,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.026035999999976,
+      "system_seconds": 1.1587419999999895
+    },
+    {
+      "module": "OddValuation17.Certificate142",
+      "exit_code": 0,
+      "elapsed_seconds": 16.907492691001607,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.923195000000078,
+      "system_seconds": 0.9566920000000039
+    },
+    {
+      "module": "OddValuation17.Certificate143",
+      "exit_code": 0,
+      "elapsed_seconds": 17.95956126300007,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 16.874227999999903,
+      "system_seconds": 1.0316070000000082
+    },
+    {
+      "module": "OddValuation17.Certificate144",
+      "exit_code": 0,
+      "elapsed_seconds": 13.228744837000704,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 12.40001499999994,
+      "system_seconds": 0.7924239999999969
+    },
+    {
+      "module": "OddValuation17.Certificate145",
+      "exit_code": 0,
+      "elapsed_seconds": 6.493687587999375,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.829437000000098,
+      "system_seconds": 0.6551249999999982
+    },
+    {
+      "module": "OddValuation17.Certificate146",
+      "exit_code": 0,
+      "elapsed_seconds": 5.8251548939988425,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.240340999999944,
+      "system_seconds": 0.5674959999999913
+    },
+    {
+      "module": "OddValuation17.Certificate147",
+      "exit_code": 0,
+      "elapsed_seconds": 11.542507576999924,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 10.73965300000009,
+      "system_seconds": 0.7856240000000128
+    },
+    {
+      "module": "OddValuation17.Certificate148",
+      "exit_code": 0,
+      "elapsed_seconds": 12.400288894001278,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.719448000000057,
+      "system_seconds": 0.6638739999999927
+    },
+    {
+      "module": "OddValuation17.Certificate149",
+      "exit_code": 0,
+      "elapsed_seconds": 12.61361935000059,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 11.815207999999984,
+      "system_seconds": 0.7453830000000039
+    },
+    {
+      "module": "OddValuation17.Certificate150",
+      "exit_code": 0,
+      "elapsed_seconds": 14.311945178000315,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.433677999999873,
+      "system_seconds": 0.8531019999999927
+    },
+    {
+      "module": "OddValuation17.Certificate151",
+      "exit_code": 0,
+      "elapsed_seconds": 14.874517782000112,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.15679799999998,
+      "system_seconds": 0.6756440000000055
+    },
+    {
+      "module": "OddValuation17.Certificate152",
+      "exit_code": 0,
+      "elapsed_seconds": 17.160284476000015,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 16.20418800000016,
+      "system_seconds": 0.9264359999999954
+    },
+    {
+      "module": "OddValuation17.Certificate153",
+      "exit_code": 0,
+      "elapsed_seconds": 15.207005403999574,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 14.401247999999896,
+      "system_seconds": 0.7812669999999997
+    },
+    {
+      "module": "OddValuation17.Certificate154",
+      "exit_code": 0,
+      "elapsed_seconds": 16.64097335600127,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 15.727080999999998,
+      "system_seconds": 0.8588440000000048
+    },
+    {
+      "module": "OddValuation17.Certificate155",
+      "exit_code": 0,
+      "elapsed_seconds": 18.298746993999885,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 17.22740900000008,
+      "system_seconds": 1.0043560000000014
+    },
+    {
+      "module": "OddValuation17.Certificate156",
+      "exit_code": 0,
+      "elapsed_seconds": 14.623789212000702,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 13.855213999999933,
+      "system_seconds": 0.7081739999999996
+    },
+    {
+      "module": "OddValuation17.Certificate157",
+      "exit_code": 0,
+      "elapsed_seconds": 9.162287683000613,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 8.575215999999955,
+      "system_seconds": 0.5889310000000023
+    },
+    {
+      "module": "OddValuation17.Certificate158",
+      "exit_code": 0,
+      "elapsed_seconds": 4.46699394999996,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.8476949999999306,
+      "system_seconds": 0.6294240000000002
+    },
+    {
+      "module": "OddValuation17.Certificate159",
+      "exit_code": 0,
+      "elapsed_seconds": 5.791506100998959,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.880680000000211,
+      "system_seconds": 0.9080340000000007
+    },
+    {
+      "module": "OddValuation17.Certificate160",
+      "exit_code": 0,
+      "elapsed_seconds": 6.492029462999199,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.848366999999826,
+      "system_seconds": 0.6331579999999946
+    },
+    {
+      "module": "OddValuation17.Certificate161",
+      "exit_code": 0,
+      "elapsed_seconds": 5.500651977999951,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.898393000000169,
+      "system_seconds": 0.591772000000006
+    },
+    {
+      "module": "OddValuation17.Certificate162",
+      "exit_code": 0,
+      "elapsed_seconds": 6.514822151999397,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.826201999999967,
+      "system_seconds": 0.6800779999999946
+    },
+    {
+      "module": "OddValuation17.Certificate163",
+      "exit_code": 0,
+      "elapsed_seconds": 6.311746703000608,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.6711219999999685,
+      "system_seconds": 0.6278549999999967
+    },
+    {
+      "module": "OddValuation17.Certificate164",
+      "exit_code": 0,
+      "elapsed_seconds": 5.267915000998983,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.575139999999919,
+      "system_seconds": 0.6843319999999977
+    },
+    {
+      "module": "OddValuation17.Certificate165",
+      "exit_code": 0,
+      "elapsed_seconds": 7.605656996000107,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 6.959513000000015,
+      "system_seconds": 0.6254619999999989
+    },
+    {
+      "module": "OddValuation17.Certificate166",
+      "exit_code": 0,
+      "elapsed_seconds": 5.527093003000118,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.857508000000053,
+      "system_seconds": 0.6539380000000108
+    },
+    {
+      "module": "OddValuation17.Certificate167",
+      "exit_code": 0,
+      "elapsed_seconds": 6.473960651999732,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.839038999999957,
+      "system_seconds": 0.6290209999999945
+    },
+    {
+      "module": "OddValuation17.Certificate168",
+      "exit_code": 0,
+      "elapsed_seconds": 4.777958423999735,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.086328999999978,
+      "system_seconds": 0.6888569999999987
+    },
+    {
+      "module": "OddValuation17.Certificate169",
+      "exit_code": 0,
+      "elapsed_seconds": 2.8734010939988366,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 2.3418430000001536,
+      "system_seconds": 0.5420040000000057
+    },
+    {
+      "module": "OddValuation17.Certificate170",
+      "exit_code": 0,
+      "elapsed_seconds": 4.051974547001009,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.442450000000008,
+      "system_seconds": 0.6122620000000012
+    },
+    {
+      "module": "OddValuation17.Certificate171",
+      "exit_code": 0,
+      "elapsed_seconds": 4.128272216999903,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.575828999999885,
+      "system_seconds": 0.5594949999999983
+    },
+    {
+      "module": "OddValuation17.Certificate172",
+      "exit_code": 0,
+      "elapsed_seconds": 5.936995513999136,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.2034329999999045,
+      "system_seconds": 0.7282560000000018
+    },
+    {
+      "module": "OddValuation17.Certificate173",
+      "exit_code": 0,
+      "elapsed_seconds": 5.228520147000381,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.6402250000001,
+      "system_seconds": 0.5882819999999924
+    },
+    {
+      "module": "OddValuation17.Certificate174",
+      "exit_code": 0,
+      "elapsed_seconds": 6.5504978640001355,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.932780999999977,
+      "system_seconds": 0.6102640000000008
+    },
+    {
+      "module": "OddValuation17.Certificate175",
+      "exit_code": 0,
+      "elapsed_seconds": 3.0028134870008216,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 2.487276999999949,
+      "system_seconds": 0.5073399999999992
+    },
+    {
+      "module": "OddValuation17.Certificate176",
+      "exit_code": 0,
+      "elapsed_seconds": 3.7203122959999746,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 2.940172999999959,
+      "system_seconds": 0.7865180000000009
+    },
+    {
+      "module": "OddValuation17.Certificate177",
+      "exit_code": 0,
+      "elapsed_seconds": 5.262528354000096,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.498073000000204,
+      "system_seconds": 0.7576669999999979
+    },
+    {
+      "module": "OddValuation17.Certificate178",
+      "exit_code": 0,
+      "elapsed_seconds": 5.216183245998764,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.600156999999854,
+      "system_seconds": 0.6192899999999923
+    },
+    {
+      "module": "OddValuation17.Certificate179",
+      "exit_code": 0,
+      "elapsed_seconds": 4.999511553000048,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.387167999999974,
+      "system_seconds": 0.6127540000000238
+    },
+    {
+      "module": "OddValuation17.Certificate180",
+      "exit_code": 0,
+      "elapsed_seconds": 5.294869872999698,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.494031000000177,
+      "system_seconds": 0.7993309999999951
+    },
+    {
+      "module": "OddValuation17.Certificate181",
+      "exit_code": 0,
+      "elapsed_seconds": 5.764433955999266,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.1044869999998355,
+      "system_seconds": 0.6759799999999814
+    },
+    {
+      "module": "OddValuation17.Certificate182",
+      "exit_code": 0,
+      "elapsed_seconds": 6.012053383999955,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 5.097355000000107,
+      "system_seconds": 0.9108870000000024
+    },
+    {
+      "module": "OddValuation17.Certificate183",
+      "exit_code": 0,
+      "elapsed_seconds": 4.378054614000575,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.8074890000000323,
+      "system_seconds": 0.5709360000000174
+    },
+    {
+      "module": "OddValuation17.Certificate184",
+      "exit_code": 0,
+      "elapsed_seconds": 3.8132315919992834,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.218537999999853,
+      "system_seconds": 0.5939149999999813
+    },
+    {
+      "module": "OddValuation17.Certificate185",
+      "exit_code": 0,
+      "elapsed_seconds": 5.58507921599994,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.897404000000051,
+      "system_seconds": 0.6864030000000128
+    },
+    {
+      "module": "OddValuation17.Certificate186",
+      "exit_code": 0,
+      "elapsed_seconds": 5.592585485001109,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 4.909883000000036,
+      "system_seconds": 0.6999509999999987
+    },
+    {
+      "module": "OddValuation17.Certificate187",
+      "exit_code": 0,
+      "elapsed_seconds": 4.490571484999236,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.7921919999998863,
+      "system_seconds": 0.7320970000000102
+    },
+    {
+      "module": "OddValuation17.Certificate188",
+      "exit_code": 0,
+      "elapsed_seconds": 3.8467546840001887,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.18396400000006,
+      "system_seconds": 0.6652269999999874
+    },
+    {
+      "module": "OddValuation17.Certificate189",
+      "exit_code": 0,
+      "elapsed_seconds": 3.78137513099864,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.236716000000115,
+      "system_seconds": 0.5526859999999942
+    },
+    {
+      "module": "OddValuation17.Certificate190",
+      "exit_code": 0,
+      "elapsed_seconds": 4.225537800000893,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.6488130000000183,
+      "system_seconds": 0.5790570000000059
+    },
+    {
+      "module": "OddValuation17.Certificate191",
+      "exit_code": 0,
+      "elapsed_seconds": 4.565247983999143,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 3.961360999999897,
+      "system_seconds": 0.6124739999999917
+    },
+    {
+      "module": "OddValuation17.Certificate192",
+      "exit_code": 0,
+      "elapsed_seconds": 1.9261043420010537,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 1.4160229999999956,
+      "system_seconds": 0.5077200000000062
+    },
+    {
+      "module": "OddValuation17",
+      "exit_code": 0,
+      "elapsed_seconds": 2.02290712300055,
+      "cumulative_peak_rss_kib": 6096128,
+      "user_seconds": 1.444347000000107,
+      "system_seconds": 0.4548210000000097
+    },
+    {
+      "module": "OddValuation17.UnboundedBridge",
+      "exit_code": 0,
+      "elapsed_seconds": 5.204981099001088,
+      "cumulative_peak_rss_kib": 2000296,
+      "user_seconds": 4.453779,
+      "system_seconds": 0.7207089999999999
+    },
+    {
+      "module": "OddValuation17Unbounded",
+      "exit_code": 0,
+      "elapsed_seconds": 2.541884045000188,
+      "cumulative_peak_rss_kib": 2116540,
+      "user_seconds": 1.9728769999999995,
+      "system_seconds": 0.5581069999999999
+    },
+    {
+      "module": "AuditOddValuation17",
+      "exit_code": 0,
+      "elapsed_seconds": 1.9635180690002016,
+      "cumulative_peak_rss_kib": 2116540,
+      "user_seconds": 1.5411300000000008,
+      "system_seconds": 0.42142800000000014
+    },
+    {
+      "module": "OddValuation17PrimitiveWeird",
+      "exit_code": 0,
+      "elapsed_seconds": 2.133890496001186,
+      "cumulative_peak_rss_kib": 2106696,
+      "user_seconds": 1.300291,
+      "system_seconds": 0.822338
+    },
+    {
+      "module": "AuditOddValuation17PrimitiveWeird",
+      "exit_code": 0,
+      "elapsed_seconds": 2.171948675000749,
+      "cumulative_peak_rss_kib": 2107612,
+      "user_seconds": 1.307716,
+      "system_seconds": 0.8542949999999998
+    }
+  ]
+}

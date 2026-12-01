@@ -1,0 +1,72 @@
+[
+  {
+    "module": "CubicDistinctRoots",
+    "sha256": "1da6526fde69bdd0ad8fa16506509917fea3c65a3b5352a8aed2121f1bbe776d",
+    "exit_code": 0,
+    "seconds": 19.39,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/CubicDistinctRoots.build.log",
+    "process_peak_rss_kb": 1944188
+  },
+  {
+    "module": "RootBaseProbe",
+    "sha256": "d4855ae267d0bd0606d93333ee57a0e69f7508121724385035a84f280b48f7c8",
+    "exit_code": -6,
+    "seconds": 3.34,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/RootBaseProbe.build.log",
+    "process_peak_rss_kb": 2367960
+  },
+  {
+    "module": "RootImportProbe",
+    "sha256": "4cbbcf4eedc79c21b5be833510203fa5dcf309348da543c90cb1463f04091885",
+    "exit_code": -6,
+    "seconds": 1.062,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/RootImportProbe.build.log",
+    "process_peak_rss_kb": 2371524
+  },
+  {
+    "module": "IntegerCubicRoots",
+    "sha256": "0f989679b773a30a877a9a5b49574200ac77854bdc1656c763e8e47156d6cfc8",
+    "exit_code": 0,
+    "seconds": 1.88,
+    "lean_options": [
+      "-j1",
+      "-M3000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/IntegerCubicRoots.build.log",
+    "process_peak_rss_kb": 2510280
+  },
+  {
+    "module": "CubicPowerFinitenessBridge",
+    "sha256": "603a10f8994616fa83d3f7ff1ec8168535a1ceeb4ec7a49f99e0bf8ed3708a78",
+    "exit_code": 0,
+    "seconds": 5.453,
+    "lean_options": [
+      "-j1",
+      "-M4200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/CubicPowerFinitenessBridge.build.log",
+    "process_peak_rss_kb": 3230376
+  }
+]

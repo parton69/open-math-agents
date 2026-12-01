@@ -1,0 +1,8 @@
+{
+  "source": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+  "sha256": "75e33229feb9bbf892d89f9bd35a11ff387388e5b2d759cc7fe07f8ac45219d6",
+  "bytes": 13699,
+  "official_verdict": "endpoint-shifted-verdict.json",
+  "verdict": "accepted",
+  "checker_unmodified": true
+}

@@ -1,0 +1,4 @@
+'WeirdAbundance.DyadicPairPolynomialBridge.obstruction_iff' depends on axioms: [propext]
+'WeirdAbundance.DyadicPairPolynomialBridge.bad_pair_bounded_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

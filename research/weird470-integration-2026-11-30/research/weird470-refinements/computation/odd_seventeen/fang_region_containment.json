@@ -1,0 +1,12 @@
+{
+  "source": "https://arxiv.org/pdf/2207.12906",
+  "source_theorem": "1.2",
+  "fang_n_strict_upper": 10000000000000000000000000000,
+  "fang_excess_strict_upper": 100000000000000,
+  "cofactor_strict_upper": 7743524375140,
+  "sigma_max_from_window": 10324699246801,
+  "n_strict_upper_from_primitivity": 239848680850748452409041017,
+  "excess_strict_upper_from_primitivity": 10324699246801,
+  "contained_in_fang_region": true,
+  "scope": "The weird-exclusion consequence is already implied by Fang 1.2; the PAN classification and its sharp cofactor minimum are distinct statements."
+}

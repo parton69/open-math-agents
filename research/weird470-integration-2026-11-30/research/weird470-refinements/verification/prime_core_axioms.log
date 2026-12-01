@@ -1,0 +1,40 @@
+'WeirdAbundance.PrimeCore.transfer_unit_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.endpoint_unit_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.positive_supercritical_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.supercritical_has_near_cube_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.PrimeCore.block_free_unit_of_no_near_cube_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.PrimeCore.near_cube_lt_two_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.prime_core_no_near_cube_divisor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.cube_minus_one_no_near_cube_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.PrimeCore.prime_power_core_no_near_cube_divisor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.PrimeCore.block_free_prime_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.block_free_cube_minus_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.block_free_prime_power_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.weird_mersenne_prime_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.PrimeCore.weird_exponent_multiple_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditPrimeCoreAbundance.supercritical_has_near_cube_divisor_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditPrimeCoreAbundance.block_free_prime_core_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditPrimeCoreAbundance.block_free_cube_minus_one_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditPrimeCoreAbundance.block_free_prime_power_core_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditPrimeCoreAbundance.weird_mersenne_prime_core_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditPrimeCoreAbundance.weird_exponent_multiple_three_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

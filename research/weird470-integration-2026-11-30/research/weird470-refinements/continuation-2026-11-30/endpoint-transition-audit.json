@@ -1,0 +1,82 @@
+{
+  "title": "Dyadic transitions for the exact gap hypothesis 6g(g-2) <= p",
+  "date": "2026-11-30",
+  "sources": [
+    {
+      "file": "TransitionDyadicScales.lean",
+      "sha256": "4e37205bbc5000a63725ab5358d52e429b722967d94a71a1e55ca923f2806dba",
+      "bytes": 5685
+    }
+  ],
+  "direct_research_dependencies": [
+    {
+      "file": "OddDyadicScales.lean",
+      "sha256": "a34ec37e5492a8632f8fa0207b6bc98b706ffb2d5e79ec349c21f7a7e176379a",
+      "bytes": 3602
+    }
+  ],
+  "research_note": {
+    "file": "endpoint-transition-addendum.md",
+    "sha256": "5c355d51ac5766081cf337dfe8ef8c52a27705238fc927514000b61308039a3d",
+    "bytes": 6726
+  },
+  "proof_log": {
+    "file": "TransitionDyadicScales.build.log",
+    "sha256": "926028b748c74e812949d993d687cc464bd6b851b21bb86fd3b86ca7919ba7d3",
+    "bytes": 120
+  },
+  "validation": {
+    "exit_code": 0,
+    "seconds": 5.76,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declaration": "WeirdResearchTransition.unbounded_transition_dyadic_scales"
+  },
+  "pins": {
+    "lean": "leanprover/lean4:v4.33.1",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e",
+    "integration_commit": "39df8e6de49be2d539afe00b4cadeede66062c80"
+  },
+  "arithmetic_theorem": "forall B : Nat, exists j K : Nat, B <= j and Even K and 6*K^2+6*K+2 <= 4^j and 4^j <= 6*K*(K+2)",
+  "scope": {
+    "arithmetic_step_unconditional": true,
+    "analytic_prime_gap_hypothesis_proved": false,
+    "erdos_470_solved": false,
+    "leading_gap_coefficient": "1/sqrt(6)",
+    "combined_platform_reduction_validation": "Recorded separately by publication workflow"
+  },
+  "novelty_search": {
+    "result": "No matching earlier statement located; not an absolute-priority certification",
+    "primary_sources": [
+      "https://doi.org/10.1016/j.jnt.2014.07.024",
+      "https://libra.unine.ch/server/api/core/bitstreams/9084975d-4950-470b-aa6e-4f3e564c2f4b/content",
+      "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean"
+    ],
+    "queries": [
+      "\"weird numbers\" \"prime gaps\" sqrt 6",
+      "\"primitive weird\" \"gap\" \"Melfi\"",
+      "\"primitive weird numbers\" \"g-2\""
+    ]
+  },
+  "source_admissions_scan": {
+    "terms": [
+      "sorry",
+      "admit",
+      "native_decide",
+      "axiom declaration"
+    ],
+    "matches": []
+  },
+  "earlier_frozen_audit": "new-results-audit.json"
+}

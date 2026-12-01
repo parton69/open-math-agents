@@ -1,0 +1,1278 @@
+{
+  "status": "exact Python exploration; not yet Lean-certified",
+  "threshold": 16,
+  "cofactor_cap": 23230573125419,
+  "window_num": 57395628,
+  "window_den": 43046720,
+  "roots": [
+    {
+      "distinct_cofactor_primes": 5,
+      "states": 131185,
+      "new_hits": 15
+    },
+    {
+      "distinct_cofactor_primes": 6,
+      "states": 275889,
+      "new_hits": 7
+    },
+    {
+      "distinct_cofactor_primes": 7,
+      "states": 91974,
+      "new_hits": 0
+    },
+    {
+      "distinct_cofactor_primes": 8,
+      "states": 2396,
+      "new_hits": 0
+    },
+    {
+      "distinct_cofactor_primes": 9,
+      "states": 118,
+      "new_hits": 0
+    },
+    {
+      "distinct_cofactor_primes": 10,
+      "states": 15,
+      "new_hits": 0
+    }
+  ],
+  "first_excluded_factor_count": 11,
+  "minimum_for_excluded_count": 65882113171875,
+  "counts": {
+    "states": 501577,
+    "done": 156708,
+    "prime": 188936,
+    "exponent": 83040,
+    "jump": 72893
+  },
+  "maximum_prime_parameter": 8357637,
+  "max_depth": 336,
+  "seconds": 0.6056172980006522,
+  "hits": [
+    {
+      "m": 162668858035,
+      "sigma_m": 216891815616,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          257,
+          1
+        ],
+        [
+          569,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 7002360947221253235,
+      "sigma_n": 14004722102562184896,
+      "excess": 208119678426,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        198602985591,
+        9424043253,
+        90810693,
+        1769445,
+        65535,
+        3855,
+        51,
+        3
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        198602985591,
+        9424043253,
+        90810693,
+        1769445,
+        65535,
+        3855,
+        51,
+        3
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 1645789005133,
+      "sigma_m": 2194385378472,
+      "factorization_m": [
+        [
+          7,
+          2
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          257,
+          1
+        ],
+        [
+          769,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 70845820128827818893,
+      "sigma_n": 141691641633152696232,
+      "excess": 1375497058446,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        1365393628989,
+        10061418159,
+        41405013,
+        597051,
+        7497,
+        1701,
+        27,
+        9
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        1365393628989,
+        10061418159,
+        41405013,
+        597051,
+        7497,
+        1701,
+        27,
+        9
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 1956389587999,
+      "sigma_m": 2608519472640,
+      "factorization_m": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          463,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 84216156761897901279,
+      "sigma_n": 168432313638442083840,
+      "excess": 114646281282,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        114087513771,
+        555906969,
+        2832291,
+        28243,
+        7,
+        1
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        114087513771,
+        555906969,
+        2832291,
+        28243,
+        7,
+        1
+      ],
+      "witness_search_states": 7
+    },
+    {
+      "m": 4557526410415,
+      "sigma_m": 6076701910656,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          331,
+          1
+        ],
+        [
+          1933,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 588559703517797997645,
+      "sigma_n": 1177119409828439960064,
+      "excess": 2792843964774,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        2745907285869,
+        46734691905,
+        192323835,
+        9597345,
+        63789,
+        1933,
+        81,
+        15,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        2745907285869,
+        46734691905,
+        192323835,
+        9597345,
+        63789,
+        1933,
+        81,
+        11,
+        5,
+        1
+      ],
+      "witness_search_states": 15
+    },
+    {
+      "m": 5418906512327,
+      "sigma_m": 7225208750592,
+      "factorization_m": [
+        [
+          7,
+          2
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          97,
+          1
+        ],
+        [
+          163,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 233266156761223429767,
+      "sigma_n": 466532314267634237952,
+      "excess": 745187378418,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        737350826949,
+        7788410091,
+        47781657,
+        356481,
+        3201,
+        33,
+        3,
+        1
+      ],
+      "greedy_remainder": 2,
+      "excess_witness": [
+        737350826949,
+        7788410091,
+        47781657,
+        356481,
+        3201,
+        27,
+        11,
+        1
+      ],
+      "witness_search_states": 13
+    },
+    {
+      "m": 5777583543925,
+      "sigma_m": 7703444751552,
+      "factorization_m": [
+        [
+          5,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          131,
+          1
+        ],
+        [
+          151,
+          1
+        ],
+        [
+          829,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 746118080608592159775,
+      "sigma_n": 1492236162463657298688,
+      "excess": 1246472979138,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        1190799661725,
+        55157834925,
+        500998689,
+        14420349,
+        62175,
+        1275
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        1190799661725,
+        55157834925,
+        500998689,
+        14420349,
+        62175,
+        1275
+      ],
+      "witness_search_states": 7
+    },
+    {
+      "m": 7043201788259,
+      "sigma_m": 9390935930880,
+      "factorization_m": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          47,
+          1
+        ],
+        [
+          157,
+          1
+        ],
+        [
+          743,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 303186742325886248739,
+      "sigma_n": 606373493722732001280,
+      "excess": 9070959503802,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        9055545156333,
+        15399565857,
+        14624469,
+        154959,
+        2041,
+        141,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        9055545156333,
+        15399565857,
+        14624469,
+        154959,
+        2041,
+        133,
+        9,
+        1
+      ],
+      "witness_search_states": 13
+    },
+    {
+      "m": 7551810306865,
+      "sigma_m": 10069080412608,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          61,
+          1
+        ],
+        [
+          643,
+          1
+        ],
+        [
+          1871,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 19,
+      "n": 8777178125762635070955,
+      "sigma_n": 17554356252513568857600,
+      "excess": 988298715690,
+      "below_1e21": false,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        980807004045,
+        7265237067,
+        225053235,
+        1406241,
+        14823,
+        243,
+        33,
+        3
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        980807004045,
+        7265237067,
+        225053235,
+        1406241,
+        14823,
+        243,
+        33,
+        3
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 8919410005685,
+      "sigma_m": 11892546904320,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          29,
+          1
+        ],
+        [
+          151,
+          1
+        ],
+        [
+          211,
+          1
+        ],
+        [
+          337,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 383951353999330608885,
+      "sigma_n": 767902716908241649920,
+      "excess": 8909580432150,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        8751507324705,
+        157221630099,
+        839842755,
+        11055285,
+        570807,
+        7701,
+        783,
+        15
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        8751507324705,
+        157221630099,
+        839842755,
+        11055285,
+        570807,
+        7701,
+        783,
+        15
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 8928177680075,
+      "sigma_m": 11904237038400,
+      "factorization_m": [
+        [
+          5,
+          2
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          283,
+          1
+        ],
+        [
+          1061,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 384328773632615784075,
+      "sigma_n": 768657549812688110400,
+      "excess": 2547456542250,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        2537482077495,
+        9919739925,
+        53522145,
+        1189381,
+        13275,
+        27,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        2537482077495,
+        9919739925,
+        53522145,
+        1189381,
+        13275,
+        25,
+        3,
+        1
+      ],
+      "witness_search_states": 13
+    },
+    {
+      "m": 10210786050355,
+      "sigma_m": 13614381607680,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          1031,
+          1
+        ],
+        [
+          1747,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 439540858300323635955,
+      "sigma_n": 879081723172807822080,
+      "excess": 6572160550170,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        6275034661887,
+        290943221301,
+        6086357577,
+        94065057,
+        2122605,
+        120285,
+        1215,
+        243
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        6275034661887,
+        290943221301,
+        6086357577,
+        94065057,
+        2122605,
+        120285,
+        1215,
+        243
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 10935375433235,
+      "sigma_m": 14580500643072,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          67,
+          1
+        ],
+        [
+          311,
+          1
+        ],
+        [
+          3089,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 1412196165914163517305,
+      "sigma_n": 2824392337211634029568,
+      "excess": 5383306994958,
+      "below_1e21": false,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        5368275212679,
+        14936726673,
+        92828835,
+        2197935,
+        27801,
+        1005,
+        27,
+        3
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        5368275212679,
+        14936726673,
+        92828835,
+        2197935,
+        27801,
+        1005,
+        27,
+        3
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 11993569878895,
+      "sigma_m": 15991426581120,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          59,
+          1
+        ],
+        [
+          971,
+          1
+        ],
+        [
+          1951,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 1548851569112390559885,
+      "sigma_n": 3097703144936840993280,
+      "excess": 6712059873510,
+      "below_1e21": false,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        6599956272111,
+        111863665629,
+        234676035,
+        5215023,
+        43695,
+        971,
+        45,
+        1
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        6599956272111,
+        111863665629,
+        234676035,
+        5215023,
+        43695,
+        971,
+        45,
+        1
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 12981081922991,
+      "sigma_m": 17308109408256,
+      "factorization_m": [
+        [
+          7,
+          1
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          3923,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 558793011817137062511,
+      "sigma_n": 1117586026447951988736,
+      "excess": 2813677863714,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        2793000398643,
+        20617416729,
+        59506083,
+        531441,
+        10647,
+        169,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        2793000398643,
+        20617416729,
+        59506083,
+        531441,
+        10647,
+        161,
+        9,
+        1
+      ],
+      "witness_search_states": 13
+    },
+    {
+      "m": 14105881555073,
+      "sigma_m": 18807842390400,
+      "factorization_m": [
+        [
+          7,
+          3
+        ],
+        [
+          11,
+          2
+        ],
+        [
+          37,
+          1
+        ],
+        [
+          107,
+          1
+        ],
+        [
+          293,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 607211947760273565633,
+      "sigma_n": 1214423906583361622400,
+      "excess": 11062814491134,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        10976032784871,
+        86231458467,
+        546852789,
+        3361743,
+        32967,
+        297
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        10976032784871,
+        86231458467,
+        546852789,
+        3361743,
+        32967,
+        297
+      ],
+      "witness_search_states": 7
+    },
+    {
+      "m": 14639238334045,
+      "sigma_m": 19518984576000,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          1
+        ],
+        [
+          79,
+          1
+        ],
+        [
+          103,
+          1
+        ],
+        [
+          149,
+          1
+        ],
+        [
+          431,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 1890513624654419749335,
+      "sigma_n": 3781027264849196544000,
+      "excess": 15540357045330,
+      "below_1e21": false,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        15232736075427,
+        307157486211,
+        436330557,
+        26933985,
+        199511,
+        19395,
+        243,
+        1
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        15232736075427,
+        307157486211,
+        436330557,
+        26933985,
+        199511,
+        19395,
+        243,
+        1
+      ],
+      "witness_search_states": 9
+    },
+    {
+      "m": 14750219308517,
+      "sigma_m": 19666959169536,
+      "factorization_m": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          211,
+          1
+        ],
+        [
+          863,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 1904845725787632668271,
+      "sigma_n": 3809691459468855926784,
+      "excess": 7893590590242,
+      "below_1e21": false,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        7838506567053,
+        54160746633,
+        911605023,
+        11619531,
+        51273,
+        729
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        7838506567053,
+        54160746633,
+        911605023,
+        11619531,
+        51273,
+        729
+      ],
+      "witness_search_states": 7
+    },
+    {
+      "m": 16546899050575,
+      "sigma_m": 22062532563792,
+      "factorization_m": [
+        [
+          5,
+          2
+        ],
+        [
+          17,
+          1
+        ],
+        [
+          83,
+          1
+        ],
+        [
+          397,
+          1
+        ],
+        [
+          1087,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 712289746845266914575,
+      "sigma_n": 1424579514709187107152,
+      "excess": 21018653278002,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        20377533845925,
+        637048660275,
+        3749316255,
+        320931315,
+        506175,
+        17865,
+        153,
+        27,
+        9,
+        3
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        20377533845925,
+        637048660275,
+        3749316255,
+        320931315,
+        506175,
+        17865,
+        153,
+        27,
+        9,
+        3
+      ],
+      "witness_search_states": 11
+    },
+    {
+      "m": 16705539722345,
+      "sigma_m": 22274053401600,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          19,
+          1
+        ],
+        [
+          23,
+          1
+        ],
+        [
+          179,
+          1
+        ],
+        [
+          307,
+          1
+        ],
+        [
+          373,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 719118707582202680745,
+      "sigma_n": 1438237432339637529600,
+      "excess": 17175232168110,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        16836218283915,
+        328673480085,
+        10086156855,
+        253718001,
+        494577,
+        32805,
+        1865,
+        5,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        16836218283915,
+        328673480085,
+        10086156855,
+        253718001,
+        494577,
+        32805,
+        1863,
+        9
+      ],
+      "witness_search_states": 15
+    },
+    {
+      "m": 17075746484005,
+      "sigma_m": 22767662165472,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          89,
+          2
+        ],
+        [
+          211,
+          1
+        ],
+        [
+          431,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 735054894763694197605,
+      "sigma_n": 1470109790205162443232,
+      "excess": 677774048022,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        672722995527,
+        5046032295,
+        5015547,
+        4455,
+        165,
+        33
+      ],
+      "greedy_remainder": 0,
+      "excess_witness": [
+        672722995527,
+        5046032295,
+        5015547,
+        4455,
+        165,
+        33
+      ],
+      "witness_search_states": 7
+    },
+    {
+      "m": 17339939862707,
+      "sigma_m": 23119920325632,
+      "factorization_m": [
+        [
+          7,
+          1
+        ],
+        [
+          11,
+          1
+        ],
+        [
+          29,
+          2
+        ],
+        [
+          31,
+          1
+        ],
+        [
+          2939,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 16,
+      "n": 746427553426726533747,
+      "sigma_n": 1492855128139604616192,
+      "excess": 21286151548698,
+      "below_1e21": true,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        20756676781467,
+        520776836811,
+        8266298997,
+        424870677,
+        6743979,
+        16443,
+        319,
+        3,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        20756676781467,
+        520776836811,
+        8266298997,
+        424870677,
+        6743979,
+        16443,
+        297,
+        27
+      ],
+      "witness_search_states": 13
+    },
+    {
+      "m": 20331401460695,
+      "sigma_m": 27108535446720,
+      "factorization_m": [
+        [
+          5,
+          1
+        ],
+        [
+          13,
+          3
+        ],
+        [
+          53,
+          1
+        ],
+        [
+          251,
+          1
+        ],
+        [
+          373,
+          2
+        ]
+      ],
+      "first_abundant_exponent": 17,
+      "n": 2625600498652590393285,
+      "sigma_n": 5251201015866780199680,
+      "excess": 18561599413110,
+      "below_1e21": false,
+      "primitive_abundant": true,
+      "nondeficient_prime_quotients": [],
+      "greedy_excess_witness": [
+        18558652577139,
+        2902781115,
+        43432493,
+        616005,
+        6201,
+        135,
+        15,
+        5,
+        1
+      ],
+      "greedy_remainder": 1,
+      "excess_witness": [
+        18558652577139,
+        2902781115,
+        43432493,
+        616005,
+        6201,
+        135,
+        13,
+        9
+      ],
+      "witness_search_states": 15
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+'WeirdAbundance.CubicPowerFinitenessBridge.cubic_finiteness_of_polynomial_power_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.CubicPowerFinitenessBridge.unit_uniform_density_one_of_polynomial_power_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

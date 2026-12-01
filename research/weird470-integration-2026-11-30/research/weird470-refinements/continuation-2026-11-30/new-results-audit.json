@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-30",
+  "purpose": "New endpoint parity input and sharp asymptotic cubic remainder research addendum",
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e",
+    "integration_commit": "39df8e6de49be2d539afe00b4cadeede66062c80"
+  },
+  "original_research_archive": {
+    "file": "weird470-research-2026-11-30.zip",
+    "bytes": 768863,
+    "sha256": "e3f29ced0303fa4467ce42335ec408504113292953972f93aa38f4769b97c173",
+    "url": "https://github.com/user-attachments/files/35641872/weird470-research-2026-11-30.zip"
+  },
+  "new_sources": [
+    {
+      "file": "OddDyadicScales.lean",
+      "bytes": 3602,
+      "sha256": "a34ec37e5492a8632f8fa0207b6bc98b706ffb2d5e79ec349c21f7a7e176379a",
+      "verification": {
+        "exit_code": 0,
+        "seconds": 1.716,
+        "options": [
+          "-j1",
+          "-M4000",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "OddDyadicScales.build.log",
+        "log_sha256": "0cd97897e3323458dd5f2a52dbda73ba00771583564df62082703ce8910ff6f0",
+        "axiom_audits": [
+          {
+            "declaration": "WeirdResearchEndpoint.unbounded_odd_dyadic_scales",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "file": "AsymptoticCubic.lean",
+      "bytes": 21198,
+      "sha256": "152b2965f9d7e98a44006ab402b5ab762e607458ec1ddea154e28d94e50be4ad",
+      "verification": {
+        "exit_code": 0,
+        "seconds": 7.276,
+        "options": [
+          "-j1",
+          "-M4000",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "AsymptoticCubic.build.log",
+        "log_sha256": "0b5a6209c2e2185b28609cbd3baca02c93116b55f65c212866a9b3598a0184f5",
+        "axiom_audits": [
+          {
+            "declaration": "WeirdAbundance.Asymptotic.block_free_asymptotic_cubic",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.Asymptotic.block_free_asymptotic_cubic_shifted",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.Asymptotic.block_free_cubic_remainder",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.Asymptotic.weird_asymptotic_cubic",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.Asymptotic.weird_asymptotic_cubic_shifted",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.Asymptotic.weird_cubic_remainder",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "file": "AsymptoticSharpness.lean",
+      "bytes": 7704,
+      "sha256": "2ba8d86424cf835f483afb7a65464f999637242aed4e2ea128ce1101053decec",
+      "verification": {
+        "exit_code": 0,
+        "seconds": 2.927,
+        "options": [
+          "-j1",
+          "-M4000",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "AsymptoticSharpness.build.log",
+        "log_sha256": "0b521248995769eea0b1827cfb5d03c67414c88a07dbe26d37f24bf62345237b",
+        "axiom_audits": [
+          {
+            "declaration": "WeirdAbundance.AsymptoticSharpness.family_exceeds_smaller_remainder_coefficient",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.AsymptoticSharpness.family_arbitrarily_large_remainder_ratio",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          },
+          {
+            "declaration": "WeirdAbundance.AsymptoticSharpness.model_remainder_coefficient_lower_bound",
+            "axioms": [
+              "propext",
+              "Classical.choice",
+              "Quot.sound"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "unchanged_dependencies_recompiled": [
+    {
+      "module": "IannucciBound",
+      "source_sha256": "3486c7faf057dae81474cef322f755189546469cc1b192d43dd6fb94664931f4",
+      "exit_code": 0,
+      "seconds": 27.221,
+      "log": "IannucciBound.build.log"
+    },
+    {
+      "module": "GeneralAbundance",
+      "source_sha256": "bdf42be6ec4ce6076a7ab3df0328e39f3ae8dcf23d271b17afdd0ec2cd8d0695",
+      "exit_code": 0,
+      "seconds": 21.049,
+      "log": "GeneralAbundance.build.log"
+    },
+    {
+      "module": "SmallOffset",
+      "source_sha256": "f479ef8358b6a106121ca254d997dd046739c9e496c818628fb3f517e3097e6b",
+      "exit_code": 0,
+      "seconds": 2.468,
+      "log": "SmallOffset.build.log"
+    },
+    {
+      "module": "SharperAbundance",
+      "source_sha256": "d2f0ca6918bba4e912c1631704e5382d08d54631f2366ea55d80ada785e6ffd2",
+      "exit_code": 0,
+      "seconds": 10.479,
+      "log": "SharperAbundance.build.log"
+    },
+    {
+      "module": "SharpModelMaximum",
+      "source_sha256": "14342093d684841da53d44c1da22b463b1c3027f71ad0fdf016cf3e508e5955a",
+      "exit_code": 0,
+      "seconds": 1.374,
+      "log": "SharpModelMaximum.build.log"
+    },
+    {
+      "module": "OptimalMonotonicity",
+      "source_sha256": "c1f05410739e8fe40c0c1a4f871bb8dde833fb660669f5206a7925c8c9eb79be",
+      "exit_code": 0,
+      "seconds": 5.066,
+      "log": "OptimalMonotonicity.build.log"
+    },
+    {
+      "module": "OptimalPositive",
+      "source_sha256": "89fb6ef4dadb8465f6f01ad82914b5a36b52be0e70427c8e6a4372e181480ec5",
+      "exit_code": 0,
+      "seconds": 7.279,
+      "log": "OptimalPositive.build.log"
+    },
+    {
+      "module": "OptimalNegative",
+      "source_sha256": "dfd54b4a092365592377153014cdaca8f08d43973bfbe9df636c763cab42d3ac",
+      "exit_code": 0,
+      "seconds": 27.006,
+      "log": "OptimalNegative.build.log"
+    },
+    {
+      "module": "OptimalAbundance",
+      "source_sha256": "601cb25ae04d3a620e98fcbaa104c3958fb5ffd9dd336c8c3dc1a57bcf6bb92a",
+      "exit_code": 0,
+      "seconds": 1.367,
+      "log": "OptimalAbundance.build.log"
+    },
+    {
+      "module": "PrimeCoreAbundance",
+      "source_sha256": "bdb608f1197e89f46e587f541c35a82dadd78d98ff96e4e9392f82f267b334d1",
+      "exit_code": 0,
+      "seconds": 7.089,
+      "log": "PrimeCoreAbundance.build.log"
+    }
+  ],
+  "audit_count": 10,
+  "admissions_scan": {
+    "tokens": [
+      "sorry",
+      "admit",
+      "native_decide",
+      "axiom"
+    ],
+    "matches": []
+  },
+  "independent_internal_review": {
+    "reviewer_task": "map_results",
+    "finding": "No mathematical or scope gap found; shifted ratio identity and unrestricted-model sharpness independently checked."
+  },
+  "scope": {
+    "endpoint_prime_gap_assumption_proved": false,
+    "root_erdos470_solved": false,
+    "actual_weird_bridges_require": [
+      "k>=1",
+      "p<q distinct odd primes",
+      "Nat.Weird (2^k*p*q)",
+      "E>=q"
+    ],
+    "remainder_sharpness": "Unrestricted integer BlockFree model only; not primality or dyadic-core sharpness"
+  },
+  "catalogue_endpoint_reduction_validation": "Tracked separately by the integration workflow; this manifest checks its arithmetic odd-scale input only."
+}

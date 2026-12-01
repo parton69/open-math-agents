@@ -1,0 +1,12 @@
+'WeirdAbundance.OptimalEqualityStability.scale_strict_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.OptimalEqualityStability.weird_large_abundance_localizes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.OptimalEqualityStability.weird_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOptimalEqualityStability.scale_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOptimalEqualityStability.weird_large_abundance_localizes_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditOptimalEqualityStability.weird_tail_bound_statement_guard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

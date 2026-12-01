@@ -1,0 +1,164 @@
+{
+  "title": "Formalized root condition and exact reduction to general polynomial pure-power-value finiteness",
+  "checkpoint_status": "All three extension modules kernel-verified; general Diophantine finiteness theorem remains an explicit external parameter",
+  "frozen_checked_modules": [
+    {
+      "source": {
+        "file": "CubicDistinctRoots.lean",
+        "sha256": "1da6526fde69bdd0ad8fa16506509917fea3c65a3b5352a8aed2121f1bbe776d",
+        "bytes": 3100
+      },
+      "proof_log": {
+        "file": "CubicDistinctRoots.build.log",
+        "sha256": "a5a3f641cc061c1d7b9adc1a796b0569cbcb34476eb3952d9b92043f6e294768",
+        "bytes": 133
+      },
+      "validation": {
+        "module": "CubicDistinctRoots",
+        "sha256": "1da6526fde69bdd0ad8fa16506509917fea3c65a3b5352a8aed2121f1bbe776d",
+        "exit_code": 0,
+        "seconds": 19.39,
+        "lean_options": [
+          "-j1",
+          "-M2200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/CubicDistinctRoots.build.log",
+        "process_peak_rss_kb": 1944188
+      },
+      "audited_declarations": [
+        "WeirdAbundance.CubicDistinctRoots.normalized_cubic_two_distinct_roots"
+      ]
+    },
+    {
+      "source": {
+        "file": "IntegerCubicRoots.lean",
+        "sha256": "0f989679b773a30a877a9a5b49574200ac77854bdc1656c763e8e47156d6cfc8",
+        "bytes": 2777
+      },
+      "proof_log": {
+        "file": "IntegerCubicRoots.build.log",
+        "sha256": "a13cb15d37b8c4c13641a1c6185dfae7c7649bc5e78329963c92dc156cfc816f",
+        "bytes": 676
+      },
+      "validation": {
+        "module": "IntegerCubicRoots",
+        "sha256": "0f989679b773a30a877a9a5b49574200ac77854bdc1656c763e8e47156d6cfc8",
+        "exit_code": 0,
+        "seconds": 1.88,
+        "lean_options": [
+          "-j1",
+          "-M3000",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/IntegerCubicRoots.build.log",
+        "process_peak_rss_kb": 2510280
+      },
+      "audited_declarations": [
+        "WeirdAbundance.IntegerCubicRoots.integer_cubic_ne_zero",
+        "WeirdAbundance.IntegerCubicRoots.integer_cubic_two_distinct_roots"
+      ]
+    },
+    {
+      "source": {
+        "file": "CubicPowerFinitenessBridge.lean",
+        "sha256": "603a10f8994616fa83d3f7ff1ec8168535a1ceeb4ec7a49f99e0bf8ed3708a78",
+        "bytes": 2372
+      },
+      "proof_log": {
+        "file": "CubicPowerFinitenessBridge.build.log",
+        "sha256": "780057956415a47de2a649477875ff5b61a8b3de4623a3bffe08ba45852de985",
+        "bytes": 314
+      },
+      "validation": {
+        "module": "CubicPowerFinitenessBridge",
+        "sha256": "603a10f8994616fa83d3f7ff1ec8168535a1ceeb4ec7a49f99e0bf8ed3708a78",
+        "exit_code": 0,
+        "seconds": 5.453,
+        "lean_options": [
+          "-j1",
+          "-M4200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/CubicPowerFinitenessBridge.build.log",
+        "process_peak_rss_kb": 3230376
+      },
+      "audited_declarations": [
+        "WeirdAbundance.CubicPowerFinitenessBridge.cubic_finiteness_of_polynomial_power_finiteness",
+        "WeirdAbundance.CubicPowerFinitenessBridge.unit_uniform_density_one_of_polynomial_power_finiteness"
+      ]
+    }
+  ],
+  "audited_declaration_count": 5,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e",
+    "integration_commit": "39df8e6de49be2d539afe00b4cadeede66062c80",
+    "endpoint_verified_local_commit": "87727eb2",
+    "integration_commit_role": "original development snapshot; not upstream main"
+  },
+  "frozen_density_checkpoint": {
+    "file": "density-one-audit.json",
+    "sha256": "58b214df79597c325ed45bd5b9b0a0c9b37cf70f8f6d7c598ed81490371931a0",
+    "bytes": 11783
+  },
+  "addendum": {
+    "file": "density-one-root-addendum.md",
+    "sha256": "501cc582f181e8e174c295a546b6eb29d6f7c596d221efc739dde1d428413a83",
+    "bytes": 5570
+  },
+  "builder": {
+    "file": "build_roots.py",
+    "sha256": "d7d614789cdb64afd966a5e1c1b2e005501b69baa5d6de3156be969abf0f706c",
+    "bytes": 2036
+  },
+  "build_report_including_diagnostics": {
+    "file": "roots-build-report.json",
+    "sha256": "c272f4302db376cb39137bcdd28b03c77e4b26b49e0c7480f3831e8897e7c1f9",
+    "bytes": 2156
+  },
+  "explicit_external_parameter": {
+    "name": "WeirdAbundance.CubicPowerFinitenessBridge.PolynomialPowerValueFiniteness",
+    "statement": "For each nonzero f in Z[X] with two distinct complex roots, m>0 and g>=2, the exponent set {k in N | exists t in Z, f(t)=m*g^k} is finite.",
+    "theorem_source": "Bugeaud–Evertse–Győry, arXiv:1708.08290, Theorem 2.2 (general pure-power-value finiteness consequence)",
+    "source_url": "https://arxiv.org/pdf/1708.08290",
+    "proved_in_lean_here": false,
+    "new_axiom_declared": false
+  },
+  "scope": {
+    "root_theorem": "Every algebraically closed characteristic-zero field; A>=2,b>0,c+b^2<3Ab",
+    "general_finiteness_specialization": "f=Q_A,b,c; m=2*A^2*b; g=2; witnesses t>=2 form a subset of all integer witnesses",
+    "final_checked_theorem": "WeirdAbundance.CubicPowerFinitenessBridge.unit_uniform_density_one_of_polynomial_power_finiteness",
+    "conclusion": "UniformCountDensityOne UnitCubicExponent, conditional on PolynomialPowerValueFiniteness",
+    "weird_tuple_guards": "k>=1, p<q distinct odd primes, Nat.Weird (2^k*p*q), E>=q",
+    "diophantine_theorem_formalized": false,
+    "unconditional_density_one_in_lean": false,
+    "old_frozen_artifacts_modified": false,
+    "general_geometric_base_paper_corollary_formalized": false
+  },
+  "warnings": [
+    "IntegerCubicRoots has two harmless linter warnings for one redundant trailing ring tactic; proof passed."
+  ],
+  "admissions_scan": {
+    "matches": []
+  },
+  "independent_review": "catalogue_protocol confirmed the root argument, general finiteness parameter and m=2*A^2*b,g=2 specialization; no compiler run by reviewer.",
+  "reproduction_command": [
+    "python3",
+    "integration470/new_research/build_roots.py",
+    "CubicDistinctRoots",
+    "IntegerCubicRoots",
+    "CubicPowerFinitenessBridge"
+  ],
+  "resource_note": "The generic root theorem originally passed at -M2200 and the integer root theorem at -M3000. The final bridge requires the larger -M4200 cap for combined imports; it passed unchanged after two lower-cap resource failures. No compiler remains active."
+}

@@ -1,0 +1,150 @@
+[
+  {
+    "module": "IannucciBound",
+    "sha256": "3486c7faf057dae81474cef322f755189546469cc1b192d43dd6fb94664931f4",
+    "exit_code": 0,
+    "seconds": 27.221,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/IannucciBound.build.log"
+  },
+  {
+    "module": "GeneralAbundance",
+    "sha256": "bdf42be6ec4ce6076a7ab3df0328e39f3ae8dcf23d271b17afdd0ec2cd8d0695",
+    "exit_code": 0,
+    "seconds": 21.049,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/GeneralAbundance.build.log"
+  },
+  {
+    "module": "SmallOffset",
+    "sha256": "f479ef8358b6a106121ca254d997dd046739c9e496c818628fb3f517e3097e6b",
+    "exit_code": 0,
+    "seconds": 2.468,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/SmallOffset.build.log"
+  },
+  {
+    "module": "SharperAbundance",
+    "sha256": "d2f0ca6918bba4e912c1631704e5382d08d54631f2366ea55d80ada785e6ffd2",
+    "exit_code": 0,
+    "seconds": 10.479,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/SharperAbundance.build.log"
+  },
+  {
+    "module": "SharpModelMaximum",
+    "sha256": "14342093d684841da53d44c1da22b463b1c3027f71ad0fdf016cf3e508e5955a",
+    "exit_code": 0,
+    "seconds": 1.374,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/SharpModelMaximum.build.log"
+  },
+  {
+    "module": "OptimalMonotonicity",
+    "sha256": "c1f05410739e8fe40c0c1a4f871bb8dde833fb660669f5206a7925c8c9eb79be",
+    "exit_code": 0,
+    "seconds": 5.066,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/OptimalMonotonicity.build.log"
+  },
+  {
+    "module": "OptimalPositive",
+    "sha256": "89fb6ef4dadb8465f6f01ad82914b5a36b52be0e70427c8e6a4372e181480ec5",
+    "exit_code": 0,
+    "seconds": 7.279,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/OptimalPositive.build.log"
+  },
+  {
+    "module": "OptimalNegative",
+    "sha256": "dfd54b4a092365592377153014cdaca8f08d43973bfbe9df636c763cab42d3ac",
+    "exit_code": 0,
+    "seconds": 27.006,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/OptimalNegative.build.log"
+  },
+  {
+    "module": "OptimalAbundance",
+    "sha256": "601cb25ae04d3a620e98fcbaa104c3958fb5ffd9dd336c8c3dc1a57bcf6bb92a",
+    "exit_code": 0,
+    "seconds": 1.367,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/OptimalAbundance.build.log"
+  },
+  {
+    "module": "PrimeCoreAbundance",
+    "sha256": "bdb608f1197e89f46e587f541c35a82dadd78d98ff96e4e9392f82f267b334d1",
+    "exit_code": 0,
+    "seconds": 7.089,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/PrimeCoreAbundance.build.log"
+  },
+  {
+    "module": "OddDyadicScales",
+    "sha256": "a34ec37e5492a8632f8fa0207b6bc98b706ffb2d5e79ec349c21f7a7e176379a",
+    "exit_code": 0,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 1.716,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/OddDyadicScales.build.log"
+  },
+  {
+    "module": "AsymptoticCubic",
+    "sha256": "152b2965f9d7e98a44006ab402b5ab762e607458ec1ddea154e28d94e50be4ad",
+    "exit_code": 0,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 7.276,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/AsymptoticCubic.build.log"
+  },
+  {
+    "module": "AsymptoticSharpness",
+    "sha256": "2ba8d86424cf835f483afb7a65464f999637242aed4e2ea128ce1101053decec",
+    "exit_code": 0,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 2.927,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/AsymptoticSharpness.build.log"
+  },
+  {
+    "module": "TransitionDyadicScales",
+    "sha256": "4e37205bbc5000a63725ab5358d52e429b722967d94a71a1e55ca923f2806dba",
+    "exit_code": 0,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 5.76,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/TransitionDyadicScales.build.log"
+  },
+  {
+    "module": "NearCubeSuccessor",
+    "sha256": "3837b2e4934b9ac5e898b078b0de0c32380946d07c38fb9c96c135249b1e120e",
+    "exit_code": 0,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 9.43,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/NearCubeSuccessor.build.log"
+  },
+  {
+    "module": "NearCubeSpacing",
+    "sha256": "147a080a8ac900656497558989fa91050ea158c084fec16d95f6bf80a895b24f",
+    "exit_code": 0,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "seconds": 17.533,
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/NearCubeSpacing.build.log"
+  }
+]

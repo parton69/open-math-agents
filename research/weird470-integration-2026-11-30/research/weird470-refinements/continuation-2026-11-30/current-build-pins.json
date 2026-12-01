@@ -1,0 +1,9 @@
+{
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e",
+  "integration_commit": "39df8e6de49be2d539afe00b4cadeede66062c80",
+  "endpoint_verified_local_commit": "87727eb28c10d1da9490483ab58eb578ed1ff320",
+  "integration_commit_role": "original development snapshot; not upstream main"
+}

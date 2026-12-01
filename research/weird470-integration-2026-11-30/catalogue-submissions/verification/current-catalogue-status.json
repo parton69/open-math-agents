@@ -1,0 +1,388 @@
+{
+  "started_at_utc": "2026-11-30T23:57:27Z",
+  "completed_at_utc": "2026-11-30T23:59:51Z",
+  "repository": "lefttosolve2/open-math-agents",
+  "read_only": true,
+  "remote_writes_attempted": false,
+  "main": {
+    "sha": "729ec0329c72abbb63fde811255498a4f044705a",
+    "commit_date": "2026-11-30T23:49:10Z",
+    "url": "https://github.com/lefttosolve2/open-math-agents/commit/729ec0329c72abbb63fde811255498a4f044705a",
+    "tree_sha": "e6826d71b2583fd5413be76e67d9c656472ac4e8"
+  },
+  "pull_requests": [
+    {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/149992",
+      "number": 149992,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "draft": false,
+      "mergeable": false,
+      "title": "Prove Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4",
+      "base": "main",
+      "base_sha": "090333c2a75432f627f17128973356c59fbedb3b",
+      "head": "oma/odd-weird-high-three-h4-20261130",
+      "head_sha": "1b81fbe61039251277bd4d4595c85d8e7bb724af",
+      "head_repo_full_name": "parton69/open-math-agents",
+      "created_at": "2026-11-30T10:53:23Z",
+      "updated_at": "2026-11-30T10:53:23Z"
+    },
+    {
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/147246",
+      "number": 147246,
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "draft": false,
+      "mergeable": false,
+      "title": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1",
+      "base": "main",
+      "base_sha": "9cec64166029ab8d310c7d2098bc0563e2058b92",
+      "head": "oma/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1",
+      "head_sha": "1927df29c4917e738cff42b4efab429448738cd2",
+      "head_repo_full_name": "artnoage/open-math-agents",
+      "created_at": "2026-11-30T09:26:07Z",
+      "updated_at": "2026-11-30T09:26:07Z"
+    }
+  ],
+  "exact_target_searches": [
+    {
+      "target": "Erdos470.erdos_470.parts.ii.R1.H2.R3",
+      "query": "\"Erdos470.erdos_470.parts.ii.R1.H2.R3\"",
+      "state": "all",
+      "max_results": 30,
+      "matches": []
+    },
+    {
+      "target": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2",
+      "query": "\"Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2\"",
+      "state": "all",
+      "max_results": 30,
+      "matches": []
+    }
+  ],
+  "file_reads": [
+    {
+      "key": "endpoint_parent",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R1.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.parts.ii.R1.lean",
+      "status": "unconfirmed",
+      "error": "tool call error: tool call failed for `codex_apps/github.fetch_file`\n\nCaused by:\n    Mcp error: -32603: Internal error",
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.parts.ii.R1.lean",
+        "bytes": 3397,
+        "sha256": "e8fac5c290bbbf722d88e70e49417e70ab80fe0d654ffc2707b816825f48ca8d"
+      }
+    },
+    {
+      "key": "odd_parent",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+      "status": "present",
+      "error": null,
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+        "bytes": 5796,
+        "sha256": "7a72b287e362a91c4bcd845f711dcf44b4cb9e9e9d689fd6d1184344e3892ae2"
+      },
+      "bytes": 5796,
+      "sha256": "7a72b287e362a91c4bcd845f711dcf44b4cb9e9e9d689fd6d1184344e3892ae2",
+      "git_blob_sha1_computed": "6f50bdc20141cc874eda1e70632d36a7714160df",
+      "matches_local_copy": true
+    },
+    {
+      "key": "endpoint_R1",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+      "status": "present",
+      "error": null,
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+        "bytes": 21151,
+        "sha256": "9f0f52f4fc5befd15b6497fe0c82274b91b53e8428174e59a49b4a8a21f10b8a"
+      },
+      "bytes": 21151,
+      "sha256": "9f0f52f4fc5befd15b6497fe0c82274b91b53e8428174e59a49b4a8a21f10b8a",
+      "git_blob_sha1_computed": "140da36e3c0933c5faeaf94114cfc4b0ac2e0b48",
+      "matches_local_copy": true
+    },
+    {
+      "key": "endpoint_R2",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}",
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean",
+        "bytes": 12899,
+        "sha256": "b0889bf38e985060a1489fd65fa4f096a15e88f0e68ddc224e79a02b466fc26c"
+      }
+    },
+    {
+      "key": "endpoint_R3",
+      "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}",
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+        "bytes": 13699,
+        "sha256": "75e33229feb9bbf892d89f9bd35a11ff387388e5b2d759cc7fe07f8ac45219d6"
+      }
+    },
+    {
+      "key": "odd_R1",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R1.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+    },
+    {
+      "key": "odd_R2",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}",
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+        "bytes": 9627,
+        "sha256": "0a9714499dd391fe2776ff3de5f7fc34de692337cdad3f35a25f7f02b6c1d70c"
+      }
+    },
+    {
+      "key": "odd_R3",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R3.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R3.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+    },
+    {
+      "key": "endpoint_proof",
+      "path": "proofs/Erdos470.erdos_470.parts.ii.R1.H2.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/proofs/Erdos470.erdos_470.parts.ii.R1.H2.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+    },
+    {
+      "key": "odd_proof",
+      "path": "proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/proofs/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}"
+    },
+    {
+      "key": "odd_first_ancestor",
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+      "ref": "729ec0329c72abbb63fde811255498a4f044705a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/729ec0329c72abbb63fde811255498a4f044705a/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+      "status": "unconfirmed",
+      "error": "GitHub API error 429: {\"message\":\"haproxy queue timeout For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"429\"}",
+      "local_copy": {
+        "path": "/workspace/scratch/4163180ef221/integration470/repo/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+        "bytes": 3171,
+        "sha256": "26c95b57c3f7aee1d2782df3bd881cf6f5adbf306f2072334240ab3dfe6295ea"
+      }
+    }
+  ],
+  "conclusions": {
+    "pr149992": "Still open and unmerged; do not duplicate its H4 proof.",
+    "pr147246": "Still open and unmerged; reserves the different odd H3.R1 path.",
+    "exact_new_path_pr_collisions": "No matches returned by the two all-state exact-ID searches, including open and merged PRs.",
+    "current_slot_occupancy": "Not conclusively revalidated: current exact path reads failed with backend 429/internal errors, rather than returning authoritative absence.",
+    "prerequisites": "Odd immediate parent confirmed on pinned main. Endpoint immediate parent refresh failed. Previously audited prerequisites remain documented at 4c5184f2dda579c4da6e794375396a52e3b7029e, but that is not a substitute for a successful current read.",
+    "first_odd_ancestor": "One requested read at the pinned current main failed with backend 429; current content cannot be compared to the local copy.",
+    "limitations": "GitHub search may lag. Backend queue errors were not treated as missing files. No claim that current slots are definitively free is made."
+  },
+  "confirmed_current_source_matches": [
+    "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+    "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean"
+  ],
+  "retry_notes": [
+    "Endpoint immediate parent contents read returned 429; a subsequent single fetch_file read returned an internal error.",
+    "The one final read requested for the first odd R1 ancestor returned 429. No additional read retries followed."
+  ],
+  "git_revalidation": {
+    "checked_at_utc": "2026-12-01T00:08:37Z",
+    "fetch_time_utc_from_reflog": "2026-12-01T00:02:11Z",
+    "ref": "refs/remotes/catalogue-check/main",
+    "main_sha": "32743308fc735b76dbe42626e7a5b86f2741cdb1",
+    "commit_time": "2026-11-30T23:58:26Z",
+    "commit_url": "https://github.com/lefttosolve2/open-math-agents/commit/32743308fc735b76dbe42626e7a5b86f2741cdb1",
+    "fetch_reflog": "32743308fc735b76dbe42626e7a5b86f2741cdb1 refs/remotes/catalogue-check/main@{2026-12-01T01:02:11+01:00} fetch --no-tags --depth=1 --filter=blob:none https://github.com/lefttosolve2/open-math-agents.git main:refs/remotes/catalogue-check/main: storing head",
+    "method": "Read-only git ls-tree, git show, git rev-parse and reflog; no checkout, compiler or remote mutation.",
+    "targets": [
+      {
+        "target": "Erdos470.erdos_470.parts.ii.R1.H2",
+        "new_path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R3.lean",
+        "new_path_absent": true,
+        "direct_route_count_on_fetched_main": 2,
+        "direct_routes_on_fetched_main": [
+          "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+          "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean"
+        ],
+        "direct_proof_absent": true,
+        "within_three_route_limit_after_this_addition": true,
+        "known_pending_distinct_route": null
+      },
+      {
+        "target": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3",
+        "new_path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.lean",
+        "new_path_absent": true,
+        "direct_route_count_on_fetched_main": 0,
+        "direct_routes_on_fetched_main": [],
+        "direct_proof_absent": true,
+        "within_three_route_limit_after_this_addition": true,
+        "known_pending_distinct_route": 147246
+      }
+    ],
+    "parent_and_ancestor_source_comparisons": [
+      {
+        "path": "reductions/Erdos470.erdos_470.parts.ii.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.parts.ii.R1.lean",
+        "git_blob_sha": "901338f72142dff73e4e2272bb8f3294956f5aba",
+        "bytes": 3397,
+        "sha256": "e8fac5c290bbbf722d88e70e49417e70ab80fe0d654ffc2707b816825f48ca8d",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+        "git_blob_sha": "6f50bdc20141cc874eda1e70632d36a7714160df",
+        "bytes": 5796,
+        "sha256": "7a72b287e362a91c4bcd845f711dcf44b4cb9e9e9d689fd6d1184344e3892ae2",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [
+          "OMAReductions.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1_H2_R1"
+        ],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+        "git_blob_sha": "140da36e3c0933c5faeaf94114cfc4b0ac2e0b48",
+        "bytes": 21151,
+        "sha256": "9f0f52f4fc5befd15b6497fe0c82274b91b53e8428174e59a49b4a8a21f10b8a",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [
+          "OMAReductions.R_Erdos470_erdos_470_parts_ii_R1"
+        ],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean",
+        "git_blob_sha": "55c740543ea705154a7764d803bf47e47637452f",
+        "bytes": 12899,
+        "sha256": "b0889bf38e985060a1489fd65fa4f096a15e88f0e68ddc224e79a02b466fc26c",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [
+          "OMAReductions.R_Erdos470_erdos_470_parts_ii_R1"
+        ],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.lean",
+        "git_blob_sha": "c8421caab3d7dc946b922c07be71300944c89d26",
+        "bytes": 2677,
+        "sha256": "297c1f53bf7e5a8b847f5c75508c23320936dfd91d3df5110291bfd4c7cf64d6",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [
+          "OMAReductions.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1_H2_R1"
+        ],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.lean",
+        "git_blob_sha": "abcdcff44138fcd7030754a550eab1a8b065b1da",
+        "bytes": 8369,
+        "sha256": "422dd7a139251512f62ace85a868c6424e5fbbeed7f0b5307623055e1bc44fbf",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [
+          "OMAReductions.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1_H1_R1"
+        ],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.lean",
+        "git_blob_sha": "e66145c4fe45be4903341855a3d0d7e3e2618562",
+        "bytes": 30330,
+        "sha256": "1a7cd4ca242078f38df61009816e9d9fb3b0558704c9b723fec3d71fc509a8ea",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [
+          "OMAReductions.R_Erdos470_erdos_470_variants_odd_weird_10_pow_21_R1"
+        ],
+        "unresolved_reduction_imports": []
+      },
+      {
+        "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+        "exists_at_fetched_main": true,
+        "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+        "git_blob_sha": "830add42fb33b82555d3cb6c42c5cc175a45c45e",
+        "bytes": 3171,
+        "sha256": "26c95b57c3f7aee1d2782df3bd881cf6f5adbf306f2072334240ab3dfe6295ea",
+        "local_exists": true,
+        "matches_local_bytes": true,
+        "reduction_imports": [],
+        "unresolved_reduction_imports": []
+      }
+    ],
+    "all_required_sources_present_and_unchanged": true,
+    "first_odd_ancestor": {
+      "path": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+      "exists_at_fetched_main": true,
+      "url": "https://github.com/lefttosolve2/open-math-agents/blob/32743308fc735b76dbe42626e7a5b86f2741cdb1/reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+      "git_blob_sha": "830add42fb33b82555d3cb6c42c5cc175a45c45e",
+      "bytes": 3171,
+      "sha256": "26c95b57c3f7aee1d2782df3bd881cf6f5adbf306f2072334240ab3dfe6295ea",
+      "local_exists": true,
+      "matches_local_bytes": true,
+      "reduction_imports": [],
+      "unresolved_reduction_imports": []
+    },
+    "existing_h4_proof_absent": true
+  },
+  "current_conclusions": {
+    "slots": "Both exact new reduction paths are absent at the fetched current main, and each remains within the documented three-route limit.",
+    "prerequisites": "All required upstream reduction parents and their reduction-import ancestors are present and byte-for-byte identical to local sources.",
+    "first_odd_ancestor": "The first odd R1 is unchanged at 3171 bytes; no upstream modification at this fetch resolves its observed local compilation slowness.",
+    "pending_prs": "Earlier API evidence is retained with its own timestamp: 149992 and 147246 were open/unmerged. The Git fetch does not refresh PR metadata.",
+    "publication_caveat": "These are two independent sibling reductions ready for publication when their official checks pass. Child proofs depending on either new reduction must still await that exact file on upstream main."
+  },
+  "latest_verified_main": {
+    "sha": "32743308fc735b76dbe42626e7a5b86f2741cdb1",
+    "fetch_time_utc": "2026-12-01T00:02:11Z",
+    "checked_at_utc": "2026-12-01T00:08:37Z",
+    "source": "git_revalidation",
+    "note": "The earlier top-level main field is the preserved API snapshot, not this later fetched snapshot."
+  }
+}

@@ -1,0 +1,10 @@
+progress M=100 candidates=968966 free=2413 seconds=0.00471337
+progress M=200 candidates=9535775 free=14176 seconds=0.0382708
+progress M=300 candidates=35748456 free=38312 seconds=0.132744
+progress M=400 candidates=90766162 free=76439 seconds=0.322738
+progress M=500 candidates=186441109 free=129711 seconds=0.65229
+progress M=600 candidates=335135894 free=199071 seconds=1.16266
+progress M=700 candidates=549618153 free=285074 seconds=1.90584
+progress M=800 candidates=842991886 free=388297 seconds=2.91088
+progress M=900 candidates=1228648530 free=509401 seconds=4.24945
+progress M=1000 candidates=1720230731 free=648891 seconds=5.98313

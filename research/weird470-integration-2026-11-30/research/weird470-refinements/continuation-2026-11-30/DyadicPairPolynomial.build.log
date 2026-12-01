@@ -1,0 +1,3 @@
+'WeirdAbundance.DyadicPairPolynomial.paired_cores_bounded_polynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

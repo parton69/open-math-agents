@@ -1,0 +1,8 @@
+import OddCofactor15.Minimum
+#print axioms OddCofactor15.cofactor_lower_bound
+#print axioms OddCofactor15.cofactor_eq_minimum_iff
+#print axioms OddCofactor15.weird_cofactor_strict_lower_bound
+#print axioms OddCofactor15.sharp_cofactor_minimum
+#print axioms OddCofactor15.valuation14_counterexample
+#print axioms OddCofactor15.Boundary.boundary_example
+#print axioms OddCofactor15.Counterexample14.boundary_example

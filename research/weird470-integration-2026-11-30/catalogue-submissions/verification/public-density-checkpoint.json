@@ -1,0 +1,10 @@
+{
+  "comment_url": "https://github.com/lefttosolve2/open-math-agents/issues/149404#issuecomment-7296086567",
+  "archive_url": "https://github.com/user-attachments/files/35648721/weird470-integration-2026-11-30.zip",
+  "sha256": "32a7db8b7e97c09f7494559d3ffa29c2909c30f5852a84c925996b028233465e",
+  "bytes": 1261280,
+  "files": 654,
+  "status": "published and visible; no new PR claimed",
+  "formal_frontier": "General PolynomialPowerValueFiniteness remains an explicit Lean parameter. All family-specific algebra, distinct-root verification and counting steps are kernel-checked.",
+  "historical_scope": "This checkpoint predates completion of the compact odd certificate and any new scientific PR."
+}

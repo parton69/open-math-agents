@@ -1,0 +1,80 @@
+{
+  "title": "Distance-six separation and lower exponent density seven ninths",
+  "date": "2026-11-30",
+  "sources": [
+    {
+      "file": "NearCubeSpacing.lean",
+      "sha256": "147a080a8ac900656497558989fa91050ea158c084fec16d95f6bf80a895b24f",
+      "bytes": 7217
+    }
+  ],
+  "direct_research_dependencies": [
+    {
+      "file": "NearCubeSuccessor.lean",
+      "sha256": "3837b2e4934b9ac5e898b078b0de0c32380946d07c38fb9c96c135249b1e120e",
+      "bytes": 7904
+    }
+  ],
+  "research_note": {
+    "file": "near-cube-spacing-note.md",
+    "sha256": "97e901f86dab37820b41f6fa04213310f175dd46a0024ae4c4d397f7a676bf9f",
+    "bytes": 5340
+  },
+  "proof_log": {
+    "file": "NearCubeSpacing.build.log",
+    "sha256": "4bf8c30b67a62d91542bb1934b9cc45cff23e23b95b4c72900870c1df68977d3",
+    "bytes": 604
+  },
+  "validation": {
+    "exit_code": 0,
+    "seconds": 17.533,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": [
+      "WeirdAbundance.NearCubeSpacing.odd_near_cube_not_two_later",
+      "WeirdAbundance.NearCubeSpacing.unit_or_six_later",
+      "WeirdAbundance.NearCubeSpacing.seven_of_each_nine_exponents",
+      "WeirdAbundance.NearCubeSpacing.unit_exponent_count_seven_ninths",
+      "WeirdAbundance.NearCubeSpacing.odd_core_recurrence_at_eighteen"
+    ]
+  },
+  "pins": {
+    "lean": "leanprover/lean4:v4.33.1",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e"
+  },
+  "scope": {
+    "counts": "Exponents at which all eligible E>=q weird prime tuples have E^3<M^5",
+    "required": "k>=1; p<q distinct odd primes; Nat.Weird (2^k*p*q); E>=q",
+    "finite_estimate": "7L <= 9 count(U,L)+56",
+    "lower_natural_density": "at least 7/9",
+    "density_optimality_claimed": false,
+    "existence_of_bad_dyadic_exponents_claimed": false,
+    "explicit_recurrence": "Unrestricted odd cores only; initial core plus one divisible by three, hence not dyadic; not an actual weird tuple",
+    "erdos_470_solved": false
+  },
+  "admissions_scan": {
+    "terms": [
+      "sorry",
+      "admit",
+      "native_decide",
+      "axiom declaration"
+    ],
+    "matches": []
+  },
+  "dependency_build_audit": {
+    "file": "near-cube-successor-audit.json",
+    "sha256": "b3e198c1b635e70ebaf72fe81adfa87aafe198f0c3b846b68dcea1a105ca9ff5",
+    "bytes": 3065
+  }
+}

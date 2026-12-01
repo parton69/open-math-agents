@@ -1,0 +1,1 @@
+'WeirdResearchEndpoint.unbounded_odd_dyadic_scales' depends on axioms: [propext, Classical.choice, Quot.sound]

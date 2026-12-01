@@ -1,0 +1,112 @@
+{
+  "status": "development_kernel_verified_official_gate_pending",
+  "candidate": "candidate/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean",
+  "candidate_sha256": "62a02a48b75d35caaf33102ca8d6c078ebcb78a858d39e908b1de24ccba00438",
+  "candidate_bytes": 507400,
+  "platform_source_cap_bytes": 524288,
+  "development_harness": "validation/FullNarrowCost15k.lean",
+  "development_log": "validation/FullNarrowCost15k.log",
+  "development_metrics": "validation/FullNarrowCost15k.time.json",
+  "full_validation_record": "validation/COMPACT_VALIDATION.json",
+  "portable_assembler_depends_on_failed_candidate": false,
+  "official_gate_accepted": false,
+  "baseline_commit": "1b336a16f104e26ce73e92331e618413c7c11a27",
+  "files": {
+    "README.md": {
+      "bytes": 7420,
+      "sha256": "e4183f44bab344d39efe9a407402d5b84b67637475fef4218891adfbcd984d01"
+    },
+    "assemble.py": {
+      "bytes": 2309,
+      "sha256": "976bb9db8bdcea3ca27c4849b7698d0a25508751972717b6298d77e97f08fd00"
+    },
+    "baseline_inputs.json": {
+      "bytes": 22606,
+      "sha256": "b203711c7264f2a1d432de74a3b9eee5b9e9e5477743a6e34c97e94e479c4ba3"
+    },
+    "candidate/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3.R2.H2.lean": {
+      "bytes": 507400,
+      "sha256": "62a02a48b75d35caaf33102ca8d6c078ebcb78a858d39e908b1de24ccba00438"
+    },
+    "components/bridge_body.lean": {
+      "bytes": 8609,
+      "sha256": "0bc0f1bf8a3b94f636d1c078a612428dccbed30e3073e6236e0f98de9ad0721f"
+    },
+    "components/certified_state.lean": {
+      "bytes": 262,
+      "sha256": "eb6722a2abdf9e0a1d28649351ff6bacf72f384676f01d810572a9e75b93d882"
+    },
+    "components/classifier_body.lean": {
+      "bytes": 1877,
+      "sha256": "461c196b7d46937f87c3bcd742642da9d78ec2b4678eb54f766ddcd041f139e2"
+    },
+    "components/coordinate_helpers.lean": {
+      "bytes": 4377,
+      "sha256": "aa6519519d0e363ee2c11310fc7cc163d469d417291855e9f65957ebfaefc380"
+    },
+    "components/decoder.lean": {
+      "bytes": 1407,
+      "sha256": "b983635f5a605d8116412a2ff619dd8749b1c03e8f83fc24b73e91c2ce118754"
+    },
+    "components/generic_core.lean": {
+      "bytes": 16265,
+      "sha256": "d1055257718db524e8d64d4ac008d01ebbe3bc188938f1222d60c855ee54c590"
+    },
+    "components/header.txt": {
+      "bytes": 1020,
+      "sha256": "8d05d1bad4790a181ef703d655d134f8740fcc9b106e268895bc361eac1f0958"
+    },
+    "components/packed_certificate.lean": {
+      "bytes": 458640,
+      "sha256": "ca43ba5ce716f5b631e0bd7fdf4d7309bcdaf2403145b6cb0931c2b9b670f138"
+    },
+    "components/solution_body.lean": {
+      "bytes": 380,
+      "sha256": "d117929cb4b63f612b7a874355ff22f709e6db8e89a061efaf9ed82cd369d11b"
+    },
+    "components/target_stub.lean": {
+      "bytes": 597,
+      "sha256": "cfc8fc2f286f2304c305f359c6efa55b57fc1e351c516469970eda270fdfa28f"
+    },
+    "components/valuation17_core.lean": {
+      "bytes": 14435,
+      "sha256": "17ace685fc0f3268f2a01af6c81dec376dd4488f3246d126b9cc8c60710a496e"
+    },
+    "pack_certificate.py": {
+      "bytes": 6825,
+      "sha256": "fa13234c52635bd8ba82a6e911619a54251a2d53a139bbf296d79a96f36c912f"
+    },
+    "packed_data_audit.json": {
+      "bytes": 255,
+      "sha256": "f2e47b3db63642fa493f4cb34c78a7539c1e59e403405e34aa6b78b2bde0aa36"
+    },
+    "validation/COMPACT_VALIDATION.json": {
+      "bytes": 4227,
+      "sha256": "974781d95714ed55d78686d8df5dd3f17314d3714e6c12db2cbb58b5a8f90fd3"
+    },
+    "validation/FullNarrowCost15k.lean": {
+      "bytes": 476307,
+      "sha256": "98579528d38d8215a5cdd3ebb94806c09ebc7036da237a053b4b99a35cf9f379"
+    },
+    "validation/FullNarrowCost15k.log": {
+      "bytes": 11514,
+      "sha256": "e523757ff5c0657a51cf389e9ce0afba646eee088a108143dfe605ed80d76a1f"
+    },
+    "validation/FullNarrowCost15k.time.json": {
+      "bytes": 125,
+      "sha256": "26dce4d9603e810e6cebe213734ccda960b77448911bf920d847d91df3127e88"
+    },
+    "validation/GenericCoreCheck.lean": {
+      "bytes": 30726,
+      "sha256": "1910d3293c0552f6aec3f81199fd5f19032140083611422965598b7e7a0f13a1"
+    },
+    "validation/generic_core_check.log": {
+      "bytes": 99,
+      "sha256": "9bc45148284803f11b31a66a398e93fda9e0789e3aca437774979a7be8db5e30"
+    },
+    "validation/static_lint.json": {
+      "bytes": 745,
+      "sha256": "53bd988d977194b1555e22c8a6c6c0c81e4d671d8b7c83cc3d70eb79891baefd"
+    }
+  }
+}

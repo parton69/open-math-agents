@@ -1,0 +1,325 @@
+{
+  "title": "Uniform density one from bounded cubic values: exact formal reduction",
+  "date": "2026-11-30",
+  "frozen_sources": [
+    {
+      "source": {
+        "file": "DyadicPairPolynomial.lean",
+        "sha256": "fdc34ca2af83105ca88a6f4ad2d5c291d338407481c81977ff7bfb8f202bec9e",
+        "bytes": 7640
+      },
+      "proof_log": {
+        "file": "DyadicPairPolynomial.build.log",
+        "sha256": "818fce71a50a122017e2df0fbba1a9b4fcd28d74e58b34c317fd4f2c37d90ddb",
+        "bytes": 131
+      },
+      "validation": {
+        "module": "DyadicPairPolynomial",
+        "sha256": "fdc34ca2af83105ca88a6f4ad2d5c291d338407481c81977ff7bfb8f202bec9e",
+        "exit_code": 0,
+        "seconds": 3.204,
+        "lean_options": [
+          "-j1",
+          "-M2200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/DyadicPairPolynomial.build.log",
+        "process_peak_rss_kb": 1822728
+      },
+      "audited_declarations": [
+        "WeirdAbundance.DyadicPairPolynomial.paired_cores_bounded_polynomial"
+      ]
+    },
+    {
+      "source": {
+        "file": "DyadicPairPolynomialBridge.lean",
+        "sha256": "73b9c6d2391c4bf70e571cd852104c3f5591c5869a94ca607bacd47f2b8dacb3",
+        "bytes": 2003
+      },
+      "proof_log": {
+        "file": "DyadicPairPolynomialBridge.build.log",
+        "sha256": "6a34f12864bb12484806ea2848475d2c30e2b30ba22f1f62c3a0f9708e067584",
+        "bytes": 222
+      },
+      "validation": {
+        "module": "DyadicPairPolynomialBridge",
+        "sha256": "73b9c6d2391c4bf70e571cd852104c3f5591c5869a94ca607bacd47f2b8dacb3",
+        "exit_code": 0,
+        "seconds": 1.195,
+        "lean_options": [
+          "-j1",
+          "-M2200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/DyadicPairPolynomialBridge.build.log",
+        "process_peak_rss_kb": 1917676
+      },
+      "audited_declarations": [
+        "WeirdAbundance.DyadicPairPolynomialBridge.obstruction_iff",
+        "WeirdAbundance.DyadicPairPolynomialBridge.bad_pair_bounded_polynomial"
+      ]
+    },
+    {
+      "source": {
+        "file": "ThinShiftDensity.lean",
+        "sha256": "aaa0b8f4b3a1efba84ee93b824da981a4ba6e7ef48ba878025123c743c3f2096",
+        "bytes": 4747
+      },
+      "proof_log": {
+        "file": "ThinShiftDensity.build.log",
+        "sha256": "11a9447e834421bb970232d9718e7f9fc78b06559fa3237a91941e479f14c7f4",
+        "bytes": 263
+      },
+      "validation": {
+        "module": "ThinShiftDensity",
+        "sha256": "aaa0b8f4b3a1efba84ee93b824da981a4ba6e7ef48ba878025123c743c3f2096",
+        "exit_code": 0,
+        "seconds": 5.505,
+        "lean_options": [
+          "-j1",
+          "-M2200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/ThinShiftDensity.build.log",
+        "process_peak_rss_kb": 1560520
+      },
+      "audited_declarations": [
+        "WeirdAbundance.ThinShiftDensity.finite_shift_pairs_imply_density_zero",
+        "WeirdAbundance.ThinShiftDensity.finite_bad_pairs_imply_density_one"
+      ]
+    },
+    {
+      "source": {
+        "file": "DensityOneReduction.lean",
+        "sha256": "83c082d27da430e8dd6ec3f8b03a38cbbbd780c72230f37fb4cd3f8af09e8718",
+        "bytes": 2866
+      },
+      "proof_log": {
+        "file": "DensityOneReduction.build.log",
+        "sha256": "a46fb2ee75c8e0c9e61d25b2059d6e777f451b4e7200c9319a77d2da6220bbd7",
+        "bytes": 270
+      },
+      "validation": {
+        "module": "DensityOneReduction",
+        "sha256": "83c082d27da430e8dd6ec3f8b03a38cbbbd780c72230f37fb4cd3f8af09e8718",
+        "exit_code": 0,
+        "seconds": 9.43,
+        "lean_options": [
+          "-j1",
+          "-M2200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/DensityOneReduction.build.log",
+        "process_peak_rss_kb": 1620000
+      },
+      "audited_declarations": [
+        "WeirdAbundance.DensityOneReduction.finite_bad_pairs_of_cubic_finiteness",
+        "WeirdAbundance.DensityOneReduction.unit_density_one_of_cubic_finiteness"
+      ]
+    },
+    {
+      "source": {
+        "file": "UniformDensityOne.lean",
+        "sha256": "7808cb239d220b97a516ff5a046f81fb70054d1be6aa27ab9ac2ae4a25898786",
+        "bytes": 2756
+      },
+      "proof_log": {
+        "file": "UniformDensityOne.build.log",
+        "sha256": "1fcd8ed467a1456c06b62cb68ca1347329d6bbdcbc4ba8f74327d8e94bab226e",
+        "bytes": 283
+      },
+      "validation": {
+        "module": "UniformDensityOne",
+        "sha256": "7808cb239d220b97a516ff5a046f81fb70054d1be6aa27ab9ac2ae4a25898786",
+        "exit_code": 0,
+        "seconds": 51.49,
+        "lean_options": [
+          "-j1",
+          "-M2200",
+          "-DautoImplicit=false",
+          "-DrelaxedAutoImplicit=false"
+        ],
+        "log": "/workspace/scratch/4163180ef221/integration470/new_research/UniformDensityOne.build.log",
+        "process_peak_rss_kb": 1042276
+      },
+      "audited_declarations": [
+        "WeirdAbundance.UniformDensityOne.finite_shift_pairs_imply_uniform_density_zero",
+        "WeirdAbundance.UniformDensityOne.unit_uniform_density_one_of_cubic_finiteness"
+      ]
+    }
+  ],
+  "research_dependencies": [
+    {
+      "file": "dependencies/IannucciBound.lean",
+      "sha256": "3486c7faf057dae81474cef322f755189546469cc1b192d43dd6fb94664931f4",
+      "bytes": 37443
+    },
+    {
+      "file": "dependencies/GeneralAbundance.lean",
+      "sha256": "bdf42be6ec4ce6076a7ab3df0328e39f3ae8dcf23d271b17afdd0ec2cd8d0695",
+      "bytes": 30003
+    },
+    {
+      "file": "dependencies/SmallOffset.lean",
+      "sha256": "f479ef8358b6a106121ca254d997dd046739c9e496c818628fb3f517e3097e6b",
+      "bytes": 8379
+    },
+    {
+      "file": "dependencies/SharperAbundance.lean",
+      "sha256": "d2f0ca6918bba4e912c1631704e5382d08d54631f2366ea55d80ada785e6ffd2",
+      "bytes": 17681
+    },
+    {
+      "file": "dependencies/SharpModelMaximum.lean",
+      "sha256": "14342093d684841da53d44c1da22b463b1c3027f71ad0fdf016cf3e508e5955a",
+      "bytes": 3717
+    },
+    {
+      "file": "dependencies/OptimalMonotonicity.lean",
+      "sha256": "c1f05410739e8fe40c0c1a4f871bb8dde833fb660669f5206a7925c8c9eb79be",
+      "bytes": 6093
+    },
+    {
+      "file": "dependencies/OptimalPositive.lean",
+      "sha256": "89fb6ef4dadb8465f6f01ad82914b5a36b52be0e70427c8e6a4372e181480ec5",
+      "bytes": 10163
+    },
+    {
+      "file": "dependencies/OptimalNegative.lean",
+      "sha256": "dfd54b4a092365592377153014cdaca8f08d43973bfbe9df636c763cab42d3ac",
+      "bytes": 11727
+    },
+    {
+      "file": "dependencies/OptimalAbundance.lean",
+      "sha256": "601cb25ae04d3a620e98fcbaa104c3958fb5ffd9dd336c8c3dc1a57bcf6bb92a",
+      "bytes": 6543
+    },
+    {
+      "file": "dependencies/PrimeCoreAbundance.lean",
+      "sha256": "bdb608f1197e89f46e587f541c35a82dadd78d98ff96e4e9392f82f267b334d1",
+      "bytes": 20978
+    },
+    {
+      "file": "NearCubeSuccessor.lean",
+      "sha256": "3837b2e4934b9ac5e898b078b0de0c32380946d07c38fb9c96c135249b1e120e",
+      "bytes": 7904
+    },
+    {
+      "file": "NearCubeSpacing.lean",
+      "sha256": "147a080a8ac900656497558989fa91050ea158c084fec16d95f6bf80a895b24f",
+      "bytes": 7217
+    }
+  ],
+  "pins": {
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e",
+    "integration_commit": "39df8e6de49be2d539afe00b4cadeede66062c80"
+  },
+  "builder": {
+    "file": "build_light.py",
+    "sha256": "b47d41e222acaa5ff4fc5948746afc8aba30768f65f7b7fcd3ba0b98d70e3844",
+    "bytes": 1970
+  },
+  "frontier_note": {
+    "file": "density-one-formalization.md",
+    "sha256": "f0e82899db58c05bef252f88f54708d41a53e7a3a6fe0f4e43adad34a44972d5",
+    "bytes": 7472
+  },
+  "aggregate_build_report": {
+    "file": "light-build-report.json",
+    "sha256": "20bd62fef2705c1c34853686cf061242c4bd91a97a72bd71508a5928435d8704",
+    "bytes": 2173
+  },
+  "validation_summary": {
+    "all_exit_codes": 0,
+    "audited_declaration_count": 9,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "parameter_caveat": "Axioms audit checks the conditional statements and does not prove their explicit CubicValueFiniteness or finitePairs parameter."
+  },
+  "external_input": {
+    "authors": [
+      "Yann Bugeaud",
+      "Jan-Hendrik Evertse",
+      "Kalmán Győry"
+    ],
+    "title": "S-parts of values of univariate polynomials, binary forms and decomposable forms at integral points",
+    "primary_source": "https://arxiv.org/pdf/1708.08290",
+    "theorem": "2.2",
+    "pdf_page": 3,
+    "proved_in_lean_here": false,
+    "mathematical_status": "Published theorem, independently checked application; not a conjectural hypothesis",
+    "exact_lean_parameter": "WeirdAbundance.DensityOneReduction.CubicValueFiniteness",
+    "new_axiom_declared": false
+  },
+  "scope": {
+    "counts": "Exponents at which all eligible high-excess weird prime tuples satisfy the unit cubic bound",
+    "required": "k>=1; p<q distinct odd primes; Nat.Weird (2^k*p*q); E=sigma(n)-2n >=q",
+    "conclusion": "E^3 < (2^(k+1)-1)^5",
+    "k_zero": "U(0) vacuous by 1<=k guard",
+    "uniform_count": "forall a>=1, exists L0, forall L>=L0, forall x, a*count(j<L, not U(x+j))<=L",
+    "uniform_threshold": "For separation beyond T at spacings 3,...,6a, L0=2a(T+3), independent of x",
+    "paper_result": "Exceptional exponents have upper Banach density zero; good exponents natural density one",
+    "paper_generalization": "For fixed integers g>=2,C>=1, near-cube obstructions among C*g^n-1 have upper Banach density zero",
+    "generalization_formalized_here": false,
+    "real_Tendsto_equivalence_formalized": false,
+    "finite_exceptions_claimed": false,
+    "existence_of_bad_exponents_claimed": false,
+    "existence_of_weird_tuples_claimed": false,
+    "erdos_470_solved": false,
+    "effective_modulus": "Effective in principle from BEG constants; no numerical threshold extracted"
+  },
+  "admissions_scan": {
+    "matches": []
+  },
+  "check_command": [
+    "python3",
+    "integration470/new_research/build_light.py",
+    "DyadicPairPolynomial",
+    "DyadicPairPolynomialBridge",
+    "ThinShiftDensity",
+    "DensityOneReduction",
+    "UniformDensityOne"
+  ],
+  "subprocess_command_template": [
+    "/workspace/scratch/4163180ef221/integration470/toolchain/lean-4.33.1-linux/bin/lean",
+    "-j1",
+    "-M2200",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "-R",
+    "/workspace/scratch/4163180ef221/integration470/new_research",
+    "-o",
+    "/workspace/scratch/4163180ef221/integration470/new_research/dependencies/MODULE.olean",
+    "/workspace/scratch/4163180ef221/integration470/new_research/MODULE.lean"
+  ],
+  "independent_review": {
+    "note": {
+      "file": "density-one-independent-review.md",
+      "sha256": "e4cd4aff1c2f07c11477ec0853e01c942fb4e3602b6e4f984ffabe465226a231",
+      "bytes": 17281
+    },
+    "metadata": {
+      "file": "density-one-independent-review.json",
+      "sha256": "57d2d1e454f2c4f0cfda572887cd813e504c17de45a2575c7bdc2aa2363f154f",
+      "bytes": 1921
+    },
+    "reviewer": "catalogue_protocol, separate agent",
+    "verdict": "No mathematical gap found; external input not formalized"
+  }
+}

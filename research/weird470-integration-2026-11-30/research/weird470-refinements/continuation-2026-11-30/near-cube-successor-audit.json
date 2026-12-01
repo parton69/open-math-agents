@@ -1,0 +1,95 @@
+{
+  "title": "Separation of near-cube cores and density of unit-cubic exponents",
+  "date": "2026-11-30",
+  "sources": [
+    {
+      "file": "NearCubeSuccessor.lean",
+      "sha256": "3837b2e4934b9ac5e898b078b0de0c32380946d07c38fb9c96c135249b1e120e",
+      "bytes": 7904
+    }
+  ],
+  "direct_research_dependencies": [
+    {
+      "file": "dependencies/PrimeCoreAbundance.lean",
+      "sha256": "bdb608f1197e89f46e587f541c35a82dadd78d98ff96e4e9392f82f267b334d1",
+      "bytes": 20978
+    }
+  ],
+  "research_note": {
+    "file": "near-cube-successor-note.md",
+    "sha256": "f484646fd06c88edfb5eef4e184ed8c065fbaceab4bacb7b7cecc23ba87de0de",
+    "bytes": 5581
+  },
+  "proof_log": {
+    "file": "NearCubeSuccessor.build.log",
+    "sha256": "ea97d149cceaed1ff4c1cab0758f450d88bf24ce8dd2947b4d086a0964d5aed3",
+    "bytes": 481
+  },
+  "validation": {
+    "exit_code": 0,
+    "seconds": 9.43,
+    "lean_options": [
+      "-j1",
+      "-M4000",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "warnings": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declarations": [
+      "WeirdAbundance.NearCubeSuccessor.near_cube_not_successor",
+      "WeirdAbundance.NearCubeSuccessor.unit_or_three_later",
+      "WeirdAbundance.NearCubeSuccessor.four_of_each_six_exponents",
+      "WeirdAbundance.NearCubeSuccessor.unit_exponent_count_lower_bound"
+    ]
+  },
+  "pins": {
+    "lean": "leanprover/lean4:v4.33.1",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "upstream_base": "4c5184f2dda579c4da6e794375396a52e3b7029e"
+  },
+  "scope": {
+    "counts": "Exponents at which all eligible high-excess weird prime tuples satisfy E^3<M^5",
+    "required": "k>=1, p<q distinct odd primes, Nat.Weird (2^k*p*q), E>=q",
+    "finite_estimate": "2L <= 3 count(U,L)+10",
+    "lower_natural_density": "at least 2/3",
+    "existence_of_bad_exponents_claimed": false,
+    "existence_of_weird_tuples_at_every_good_exponent_claimed": false,
+    "optimality_of_density_claimed": false,
+    "erdos_470_solved": false
+  },
+  "independent_review": {
+    "reviewer_task": "map_results",
+    "finding": "No mathematical or scope gap found; parity obstruction and disjoint six-block count independently checked."
+  },
+  "novelty_search": {
+    "result": "No matching earlier statement located; not absolute-priority certification",
+    "primary_sources": [
+      "https://arxiv.org/abs/1504.02761",
+      "https://github.com/user-attachments/files/35641872/weird470-research-2026-11-30.zip"
+    ],
+    "queries": [
+      "\"weird numbers\" \"abundance\" \"exponents\" cubic",
+      "\"weird numbers\" \"near-cube\""
+    ]
+  },
+  "admissions_scan": {
+    "terms": [
+      "sorry",
+      "admit",
+      "native_decide",
+      "axiom declaration"
+    ],
+    "matches": []
+  },
+  "dependency_build_audit": {
+    "file": "new-results-audit.json",
+    "sha256": "d128fc9c8d330cbca8543286de5633898b667aec843932d1d0cc09fecfda6627",
+    "bytes": 8005
+  }
+}

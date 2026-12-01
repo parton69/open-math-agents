@@ -1,0 +1,8 @@
+'WeirdAbundance.Asymptotic.block_free_asymptotic_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.Asymptotic.block_free_asymptotic_cubic_shifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.Asymptotic.block_free_cubic_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.Asymptotic.weird_asymptotic_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.Asymptotic.weird_asymptotic_cubic_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.Asymptotic.weird_cubic_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]

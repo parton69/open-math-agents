@@ -1,0 +1,13 @@
+{
+  "cost_limit": 15000,
+  "max_chunk_cost": 30204,
+  "expanded_nodes": 341651,
+  "threshold": 15000,
+  "chunks": 414,
+  "roots": 6,
+  "max_chunk_nodes": 1988,
+  "bits": 1317054,
+  "decimal_digits": 396136,
+  "references": 414,
+  "source_bytes": 458640
+}

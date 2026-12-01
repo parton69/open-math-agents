@@ -1,0 +1,6 @@
+'OddHighExponent.SizeBound.admissible_of_cofactor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHighExponent.SizeBound.cofactor_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHighExponent.SizeBound.no_below_scaled_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddHighExponent.SizeBound.no_below_nine_times_10_pow21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddCofactorBound.size_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AuditOddCofactorBound.extended_range_statement_guard' depends on axioms: [propext, Classical.choice, Quot.sound]

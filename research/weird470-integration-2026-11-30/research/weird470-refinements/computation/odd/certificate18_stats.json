@@ -1,0 +1,19 @@
+{
+  "exponent_threshold": 18,
+  "cofactor_bound": 2581174791714,
+  "window_denominator": 387420488,
+  "window_numerator": 516560652,
+  "chunk_size": 300,
+  "chunks_per_module": 8,
+  "certificate_modules": 65,
+  "chunks": 517,
+  "certificate_bytes": 848028,
+  "maximum_prime_parameter": 10100843,
+  "max_recursion_depth": 232,
+  "seconds": 0.39062236300014774,
+  "states": 155088,
+  "done": 49322,
+  "prime": 56894,
+  "exponent": 26264,
+  "jump": 22608
+}

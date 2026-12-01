@@ -1,0 +1,9 @@
+'WeirdAbundance.NearCubeSpacing.odd_near_cube_not_two_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.NearCubeSpacing.unit_or_six_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.NearCubeSpacing.seven_of_each_nine_exponents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.NearCubeSpacing.unit_exponent_count_seven_ninths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.NearCubeSpacing.odd_core_recurrence_at_eighteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

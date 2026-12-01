@@ -1,0 +1,51 @@
+{
+  "title": "Exact finite scan of NearCubeCore(2^m-1) through m=10000",
+  "date": "2026-12-01",
+  "files": [
+    {
+      "file": "scan.py",
+      "sha256": "f4f2a43f45e2d4665e5291cbdcd9a32c46ce54f75e1027a0cf15dbcfea3f73c5",
+      "bytes": 7991
+    },
+    {
+      "file": "scan_10000.csv",
+      "sha256": "d9a46145b58f28ae69018202e4766db48476d27c871e5503ea1f3a8ab08783d5",
+      "bytes": 215639
+    },
+    {
+      "file": "scan_10000.json",
+      "sha256": "fccbba71003193130672528472e5f48f55f1dca0905659e11f6155ef3b8ca74a",
+      "bytes": 2550
+    },
+    {
+      "file": "README.md",
+      "sha256": "2c3e0bc3647b266e629556d2baac34eb209b5e072fcc5202ca96a77495c3f723",
+      "bytes": 6475
+    }
+  ],
+  "complete": true,
+  "range": [
+    1,
+    10000
+  ],
+  "obstructions": 0,
+  "root_certificates_verified": 10000,
+  "root_digest_sha256": "cf7a64f5e3d89f4681bcc0968dc2b752e8b316ea8804538f92670b889bb228ed",
+  "resources": {
+    "cpu_seconds": 0.689601,
+    "wall_seconds": 0.691314,
+    "peak_rss_kb": 11136,
+    "cpu_budget_seconds": 40.0,
+    "memory_limit_mib": 200
+  },
+  "scope": {
+    "finite_computational_result": true,
+    "lean_certificate": false,
+    "factorization_used": false,
+    "infinite_nonexistence_claimed": false,
+    "numerical_record_or_priority_claimed": false,
+    "frozen_proofs_modified": false
+  },
+  "primary_prior_art": "https://oeis.org/A017981",
+  "moderate_lean_certificate_assessment": "Useful regression evidence and finite strengthening over the counting bound, but not a new asymptotic result or independently substantial reduction-tree branch."
+}

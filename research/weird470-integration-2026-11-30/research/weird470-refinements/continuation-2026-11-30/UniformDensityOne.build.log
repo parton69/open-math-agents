@@ -1,0 +1,6 @@
+'WeirdAbundance.UniformDensityOne.finite_shift_pairs_imply_uniform_density_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.UniformDensityOne.unit_uniform_density_one_of_cubic_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

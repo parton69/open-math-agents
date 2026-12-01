@@ -1,0 +1,8 @@
+{
+  "min_exponent": 2,
+  "max_exponent": 5000,
+  "lower_interval_count": 3878,
+  "full_interval_count": 563,
+  "divisor_candidates": [],
+  "supercritical_candidates": []
+}

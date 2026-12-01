@@ -1,0 +1,9 @@
+'WeirdAbundance.AsymptoticSharpness.family_exceeds_smaller_remainder_coefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.AsymptoticSharpness.family_arbitrarily_large_remainder_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.AsymptoticSharpness.model_remainder_coefficient_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,16 @@
+Sieved through 2147516415; 105099106 odd primes.
+k=1: 1 abundant prime pairs, 1 weird.
+k=2: 3 abundant prime pairs, 1 weird.
+k=3: 44 abundant prime pairs, 5 weird.
+k=4: 81 abundant prime pairs, 3 weird.
+k=5: 471 abundant prime pairs, 10 weird.
+k=6: 1735 abundant prime pairs, 23 weird.
+k=7: 8839 abundant prime pairs, 29 weird.
+k=8: 18408 abundant prime pairs, 53 weird.
+k=9: 86767 abundant prime pairs, 115 weird.
+k=10: 322328 abundant prime pairs, 210 weird.
+k=11: 1267038 abundant prime pairs, 394 weird.
+k=12: 3978309 abundant prime pairs, 683 weird.
+k=13: 13998332 abundant prime pairs, 1389 weird.
+k=14: 79922294 abundant prime pairs, 3118 weird.
+k=15: 421969027 abundant prime pairs, 6507 weird.

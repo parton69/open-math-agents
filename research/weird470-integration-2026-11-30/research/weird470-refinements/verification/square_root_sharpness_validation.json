@@ -1,0 +1,18 @@
+[
+  {
+    "module": "SquareRootSharpness",
+    "exit": 0,
+    "seconds": 53.92504286766052,
+    "peak_rss": 1974710272,
+    "killed_for_memory": false,
+    "log": "verification/SquareRootSharpness_compile.log"
+  },
+  {
+    "module": "AuditSquareRootSharpness",
+    "exit": 0,
+    "seconds": 1.610246181488037,
+    "peak_rss": 1930899456,
+    "killed_for_memory": false,
+    "log": "verification/AuditSquareRootSharpness_compile.log"
+  }
+]

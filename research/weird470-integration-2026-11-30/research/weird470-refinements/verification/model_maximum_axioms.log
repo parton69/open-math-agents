@@ -1,0 +1,4 @@
+'WeirdAbundance.SharpModelMaximum.maximum_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SharpModelMaximum.strict_unless_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SharpModelMaximum.equality_iff_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WeirdAbundance.SharpModelMaximum.values_at_nine' depends on axioms: [propext]

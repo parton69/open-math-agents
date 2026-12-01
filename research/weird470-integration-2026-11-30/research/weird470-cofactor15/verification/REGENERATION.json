@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "compared_files": 28,
+  "comparison": "byte-for-byte against the strictly kernel-checked modular sources",
+  "files": [
+    {
+      "file": "Certificate.lean",
+      "matches": true,
+      "sha256": "e5da000f7067c5dee85f1b1fca6cb7fcb62bbacb74e36719e36d88645238f8fa"
+    },
+    {
+      "file": "Certificate000.lean",
+      "matches": true,
+      "sha256": "68813561cf237e420ee141ddcd63f00f64613c28275d02b0526fe41c5a6d72d3"
+    },
+    {
+      "file": "Certificate001.lean",
+      "matches": true,
+      "sha256": "99ac5f810e7960216eb96ef258187094f57c2d5a1d605e122d3a1e760481d809"
+    },
+    {
+      "file": "Certificate002.lean",
+      "matches": true,
+      "sha256": "98ec428ae97dc2543882b49a210f1f1a624ca4a8afea2c39e3a4db6d6d3f13f2"
+    },
+    {
+      "file": "Certificate003.lean",
+      "matches": true,
+      "sha256": "be0e135045a5ff61ff3997e6777e04b73063f342613b3918b6d6a29fa7bf1d26"
+    },
+    {
+      "file": "Certificate004.lean",
+      "matches": true,
+      "sha256": "a2f23f245ade29230a9d531cfba8285eac882b135a56e97e669d8eb6c8113ac4"
+    },
+    {
+      "file": "Certificate005.lean",
+      "matches": true,
+      "sha256": "fb1b9f3e81f82b427ac31f10eb72855e3122f30715b0b8e9f3532523c550376b"
+    },
+    {
+      "file": "Certificate006.lean",
+      "matches": true,
+      "sha256": "2df6634f02838bdf25c0fa466fd46eeb03c291a5b7769b6dae78cfc3cdda7bca"
+    },
+    {
+      "file": "Certificate007.lean",
+      "matches": true,
+      "sha256": "d77b85919b43928dc62bc705f5d3b41437917cd24c49a8f16d87deea608bda31"
+    },
+    {
+      "file": "Certificate008.lean",
+      "matches": true,
+      "sha256": "f2e91d8e969a6f39e6cad00f9258c2f382bd1705ab6108ecefad7d3123d30360"
+    },
+    {
+      "file": "Certificate009.lean",
+      "matches": true,
+      "sha256": "9f1066485bac9865baaa9165afdd258e153c0dfb663cacd1732c6659311fbe92"
+    },
+    {
+      "file": "Certificate010.lean",
+      "matches": true,
+      "sha256": "33236acf46760101d41ff86e1c8784eeb052893adcbebf91cc67c19405999128"
+    },
+    {
+      "file": "Certificate011.lean",
+      "matches": true,
+      "sha256": "4d96bd697e7ff5f02e69b10623b1eee3e7a6df11ba242243ecf3fbeb08d42129"
+    },
+    {
+      "file": "Certificate012.lean",
+      "matches": true,
+      "sha256": "f92d4efb098e3cbb1cd1a9ed3ade1ffeded3baaa66abd162afdda0df44debed2"
+    },
+    {
+      "file": "Certificate013.lean",
+      "matches": true,
+      "sha256": "8c6c87e363910c66cfa7a0930d77767d861a1edc9af58f100032f275649cf47a"
+    },
+    {
+      "file": "Certificate014.lean",
+      "matches": true,
+      "sha256": "1877b9783ca582b96492d8e2826955e4930af32757c075d9618bc33ec4777822"
+    },
+    {
+      "file": "Certificate015.lean",
+      "matches": true,
+      "sha256": "84a3020d2704d6ded2ad0b690ef382818c680b86a8ef336b58a6b4851e53ee6e"
+    },
+    {
+      "file": "Certificate016.lean",
+      "matches": true,
+      "sha256": "44e280b180f131a10798c21dddacf16875efb1fac4ebc565ec579071ca188945"
+    },
+    {
+      "file": "Certificate017.lean",
+      "matches": true,
+      "sha256": "9a47db425b4cb2ff9b6b4106f92d6fde73dd31dfa9555074974f3ee8c23e00a0"
+    },
+    {
+      "file": "Certificate018.lean",
+      "matches": true,
+      "sha256": "b229167e1f9cb2049313ba5d98447b08dd30267ac599ad5df87ba5f64c7bae7c"
+    },
+    {
+      "file": "Certificate019.lean",
+      "matches": true,
+      "sha256": "69cc060681bdb4448ce0cdf65b4525fd2c908e14b45b0377d11e3b1298ea3813"
+    },
+    {
+      "file": "Certificate020.lean",
+      "matches": true,
+      "sha256": "73f643cfe5a3eae8c1f73c3c9d080ed9823d5625ccab4ea0cc74054eb9c17f45"
+    },
+    {
+      "file": "Certificate021.lean",
+      "matches": true,
+      "sha256": "a143377d88e6bd599a533803d8a2df9f6af1857e29242c31cf7715131d00e84e"
+    },
+    {
+      "file": "Certificate022.lean",
+      "matches": true,
+      "sha256": "7b09fe82d4a89c239f6a0276e48dbddd4a6df8b1c85d45bb8fee2a3cf1703021"
+    },
+    {
+      "file": "Certificate023.lean",
+      "matches": true,
+      "sha256": "3f607e82ea4cbb1aece691c4d7de2e0dd0ae5cb5669287b88badfd5dc9f6a9e4"
+    },
+    {
+      "file": "Certificate024.lean",
+      "matches": true,
+      "sha256": "8f390ff55ec097ba9f5a001e8f1f2fcc7e7ff9dc05d47c1459c96f342862ac8c"
+    },
+    {
+      "file": "Certificate025.lean",
+      "matches": true,
+      "sha256": "8dc22dc4479488266e3fc566df935fd670fe18c30a951cfc893a31c80e3011ca"
+    },
+    {
+      "file": "Certificate026.lean",
+      "matches": true,
+      "sha256": "25c1d0b22dae1d952423f4c77bd20766e8c4a87a4334ebf0939a1e961e5a0240"
+    }
+  ]
+}

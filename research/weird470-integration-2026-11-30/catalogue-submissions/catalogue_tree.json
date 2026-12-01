@@ -1,0 +1,1001 @@
+[
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.i.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.i.R1.H2.R1.H1",
+        "proof": false,
+        "definition": "∀ t : ℕ, 1<t → Odd t → t≤507 →\n  let s := 2*t^2-1\n  ∃ u v : ℕ, 0 < u ∧ u < v ∧ (s+u).Prime ∧ (s+v).Prime ∧ u*v < s^2 ∧ s^2 < u*(v+1)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.i.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ t : ℕ, 507<t → Odd t →\n  let s := 2*t^2-1\n  ∃ j : ℕ, 0<j ∧ j^2<s-j ∧ (2*s-j).Prime ∧ (2*s+j).Prime",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.i.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.i.R1.H1",
+        "proof": false,
+        "definition": "∃ t : ℕ, 1 < t ∧ Odd t ∧\n    (∑ d ∈ (t ^ 2).divisors, d) + 1 = 2 * t ^ 2",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.i.R1.H2",
+        "proof": false,
+        "definition": "∀ t : ℕ, 1 < t → Odd t →\n    let s := 2 * t ^ 2 - 1\n    ∃ u v : ℕ, 0 < u ∧ u < v ∧ (s + u).Prime ∧ (s + v).Prime ∧\n      u * v < s ^ 2 ∧ s ^ 2 < u * (v + 1)",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.parts.i.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.i.R2.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.i.R2.H2.R1.H1",
+        "proof": false,
+        "definition": "∀ s D x y p q E : ℤ, 0 < D → D*p = s+x → D*q = s+y →\n    (x*y+D*E = s*(s+D) ↔ s*((p+1)*(q+1)) = (s+D)*(p*q)+E)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.i.R2.H2.R1.H2",
+        "proof": false,
+        "definition": "∃ m D E x y : ℕ,\n    let s := ∑ a ∈ m.divisors, a\n    let p := (s+x)/D\n    let q := (s+y)/D\n    Odd m ∧ s+D=2*m ∧ 0<D ∧ 0<x ∧ x<y ∧\n    x*y + D*E = s*(s+D) ∧ D ∣ s+x ∧ D ∣ s+y ∧\n    p.Prime ∧ q.Prime ∧ 2 ≤ E ∧ E<p ∧ p<q ∧\n    m.Coprime (p*q) ∧ (∀ S ⊆ m.divisors, ∑ d ∈ S, d ≠ E)",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.i.R2.H2.R2.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.i.R2.H2.R2.H1",
+        "proof": false,
+        "definition": "∀ n M E : ℕ, n.Coprime M → ∀ S ⊆ n.divisors, (∑ d ∈ S, d) = E →\n    S ⊆ (Finset.range (E+1)).filter (fun d => d.Coprime M)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.i.R2.H2.R2.H2",
+        "proof": false,
+        "definition": "∃ n M E : ℕ,\n    ((M=6 ∧ E=10) ∨ (M=78 ∧ E=14) ∨ (M=30 ∧ E=22) ∨ (M=210 ∧ E=26)) ∧\n    n.Coprime M ∧ (∑ d ∈ n.divisors, d) = 2*n+E",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.i.R2.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.i.R2.H1",
+        "proof": true,
+        "definition": "∀ m t E : ℕ, Odd m → Odd t → Nat.Coprime m t → 0 < E →\n    (∑ d ∈ m.divisors, d) * (∑ d ∈ t.divisors, d) = 2 * m * t + E →\n    (∀ p ∈ t.primeFactors, E < p) →\n    (∀ s ⊆ m.divisors, ∑ d ∈ s, d ≠ E) →\n    (m * t).Weird ∧ Odd (m * t)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.i.R2.H2",
+        "proof": false,
+        "definition": "∃ m t E : ℕ, Odd m ∧ Odd t ∧ Nat.Coprime m t ∧ 0 < E ∧\n    (∑ d ∈ m.divisors, d) * (∑ d ∈ t.divisors, d) = 2 * m * t + E ∧\n    (∀ p ∈ t.primeFactors, E < p) ∧\n    (∀ s ⊆ m.divisors, ∑ d ∈ s, d ≠ E)",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.parts.i.R2.H2.R1.lean",
+          "reductions/Erdos470.erdos_470.parts.i.R2.H2.R2.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.i.R3.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.i.R3.H1",
+        "proof": true,
+        "definition": "∀ d n : ℕ, 0 < n → d ∣ n → d.Pseudoperfect → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.i.R3.H2",
+        "proof": false,
+        "definition": "∃ n : ℕ, n.Weird ∧ (4 : ℚ) ≤ Erdos470.AbundancyIndex n",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R1.H2.R1.H1",
+        "proof": false,
+        "definition": "by\n  classical\n  exact ∀ B : ℕ, ∃ m ≥ B, m < 2 * ((Ico m (2*m)).filter fun s =>\n    let t := 2 ^ s\n    let x := (128*t)^2\n    ∃ q : ℕ, q.Prime ∧ x < q ∧ 5*(q-x) ≤ 256*t).card",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "by\n  classical\n  exact ∃ M : ℕ, ∀ m ≥ M, m ≤ 2 * ((Ico m (2*m)).filter fun s =>\n    let t := 2 ^ s\n    let x := (128*t)^2 - 104*t\n    ∃ p : ℕ, p.Prime ∧ x < p ∧ 5*(p-x) ≤ 256*t).card",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R1.H2.R2.H1",
+        "proof": false,
+        "definition": "∀ B : ℕ, ∃ j ≥ B,\n    let C := 2 ^ (2 * j + 4) - 2\n    2 * j + 5 < ((Icc 3 (2 ^ j)).filter fun t =>\n      IsPrimePow (C - t) ∧ IsPrimePow (C + t)).card",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R1.H2.R2.H2",
+        "proof": true,
+        "definition": "∀ x h E : ℕ, h * h < x → x + h < 2 ^ E →\n    ((Icc x (x + h)).filter fun n => IsPrimePow n ∧ ¬ n.Prime).card ≤ E",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.ii.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R1.H1",
+        "proof": true,
+        "definition": "∀ k a b : ℕ, b + 3 < a → a * (a + b) < 2 ^ (k + 2) → (2 ^ (k + 2) - a).Prime →\n    (2 ^ (k + 2) + b).Prime →\n    Erdos470.PrimitiveWeird (2 ^ k * (2 ^ (k + 2) - a) * (2 ^ (k + 2) + b))",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R1.H2",
+        "proof": false,
+        "definition": "∀ N : ℕ, ∃ k a b : ℕ, N ≤ k ∧ b + 3 < a ∧ a * (a + b) < 2 ^ (k + 2) ∧\n    (2 ^ (k + 2) - a).Prime ∧ (2 ^ (k + 2) + b).Prime",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R1.lean",
+          "reductions/Erdos470.erdos_470.parts.ii.R1.H2.R2.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.ii.R2.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R2.H1",
+        "proof": true,
+        "definition": "∀ k p q : ℕ, p.Prime → q.Prime → 2 ^ (k + 1) < p → 2 ^ (k + 1) < q → p ≠ q →\n    2 ^ (k + 1) * p * q < (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) →\n    (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) < 2 ^ (k + 1) * p * q + q →\n    2 ^ (k + 1) ≤ ((2 ^ (k + 1) - 1) * (p + 1) * (q + 1) - 2 ^ (k + 1) * p * q) % p →\n    Erdos470.PrimitiveWeird (2 ^ k * p * q)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R2.H2",
+        "proof": false,
+        "definition": "∀ K : ℕ, ∃ k p q : ℕ, K ≤ k ∧ p.Prime ∧ q.Prime ∧\n    2 ^ (k + 1) < p ∧ 2 ^ (k + 1) < q ∧ p ≠ q ∧\n    2 ^ (k + 1) * p * q < (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) ∧\n    (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) < 2 ^ (k + 1) * p * q + q ∧\n    2 ^ (k + 1) ≤ ((2 ^ (k + 1) - 1) * (p + 1) * (q + 1) - 2 ^ (k + 1) * p * q) % p",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.ii.R3.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R3.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ M a b u t r : ℕ, (0 < M ∧ a < M ∧ a = b + 4 + 2*u ∧\n    (a-1)*(b+1) = 2*M*t+r ∧ (u+t)*b ≤ r ∧ r+(u+t+1)*a < M) →\n    let p := 2*M-a\n    let q := 2*M+b\n    let S := (M-1)*(p+1)*(q+1)\n    M < p ∧ M < q ∧ p ≠ q ∧ M*p*q < S ∧\n      ∀ i j : ℕ, ¬ (i*p+j*q ≤ S-M*p*q ∧ S-M*p*q < i*p+j*q+M)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R3.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ K : ℕ, ∃ k a b u t r : ℕ, let M := 2^(k+1)\n    K ≤ k ∧ (0 < M ∧ a < M ∧ a = b+4+2*u ∧\n      (a-1)*(b+1) = 2*M*t+r ∧ (u+t)*b ≤ r ∧ r+(u+t+1)*a < M) ∧\n    (2*M-a).Prime ∧ (2*M+b).Prime",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.parts.ii.R3.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R3.H1",
+        "proof": true,
+        "definition": "∀ k p q : ℕ, p.Prime → q.Prime → 2 ^ (k + 1) < p → 2 ^ (k + 1) < q → p ≠ q →\n    2 ^ (k + 1) * p * q < (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) →\n    (∀ b c : ℕ, b < 2 ^ (k + 1) → c < 2 ^ (k + 1) →\n      ¬ (b * p + c * q ≤ (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) - 2 ^ (k + 1) * p * q ∧\n        (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) - 2 ^ (k + 1) * p * q < b * p + c * q + 2 ^ (k + 1))) →\n    Erdos470.PrimitiveWeird (2 ^ k * p * q)",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.parts.ii.R3.H2",
+        "proof": false,
+        "definition": "∀ K : ℕ, ∃ k p q : ℕ, K ≤ k ∧ p.Prime ∧ q.Prime ∧ 2 ^ (k + 1) < p ∧ 2 ^ (k + 1) < q ∧ p ≠ q ∧\n    2 ^ (k + 1) * p * q < (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) ∧\n    (∀ b c : ℕ, b < 2 ^ (k + 1) → c < 2 ^ (k + 1) →\n      ¬ (b * p + c * q ≤ (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) - 2 ^ (k + 1) * p * q ∧\n        (2 ^ (k + 1) - 1) * (p + 1) * (q + 1) - 2 ^ (k + 1) * p * q < b * p + c * q + 2 ^ (k + 1)))",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.parts.ii.R3.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H1.R1.H1",
+        "proof": true,
+        "definition": "∀ b q : ℕ, q.Prime →\n    let n := b*q\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    (n.primeFactors.card ≤ 4 ∨\n      (1000000 ≤ q ∧ ∃ u v w x : ℕ, 0 < u ∧ 0 < v ∧ 0 < w ∧ 0 < x ∧\n        b = 3^u * 5^v * 17^w * 233^x)) →\n    n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H1.R1.H2",
+        "proof": false,
+        "definition": "∀ b q : ℕ, 1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    (¬ (n.primeFactors.card ≤ 4 ∨\n      (1000000 ≤ q ∧ ∃ u v w x : ℕ, 0 < u ∧ 0 < v ∧ 0 < w ∧ 0 < x ∧\n        b = 3^u * 5^v * 17^w * 233^x))) →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n    2 ≤ (b : ℤ)-P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H1",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, b.factorization 3 ≤ 1 → 5 ∣ b →\n    1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    5 < n.primeFactors.card →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, (b.factorization 3 = 2 ∨ (b.factorization 3 ≤ 1 ∧ ¬ 5 ∣ b)) →\n    1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    5 < n.primeFactors.card →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H3",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, 3 ≤ b.factorization 3 → b.factorization 3 < 20 →\n    1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    5 < n.primeFactors.card →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.H4",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, 20 ≤ b.factorization 3 →\n    1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    5 < n.primeFactors.card →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ b q j : ℕ, 1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    n.primeFactors.card = 5 →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, 1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    5 < n.primeFactors.card →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ b q j : ℕ, q.Prime →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    n.primeFactors.card ≤ 4 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, 1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    4 < n.primeFactors.card →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let D := (b : ℤ)-P\n    let r := (2*P)%D\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    0 < D → 0 < r → (q : ℤ) = (2*P)/D+2 →\n    r*(q:ℤ)^(j+1) < 2*P+D → 2*P+D < r*(q:ℤ)^(j+2) →\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H1",
+        "proof": false,
+        "definition": "∀ b q : ℕ, 1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n    2 ≤ (b : ℤ)-P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2",
+        "proof": false,
+        "definition": "∀ b q j : ℕ, 1 < b → q.Prime → 3 ≤ q → b.Coprime q →\n    (∀ p ∈ b.primeFactors, p < q) →\n    let n := b*q^(j+2)\n    n < 10^21 → Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    let E : ℤ := (sigma 1 n : ℤ) - 2*(n : ℤ)\n    let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n    let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n    let G : ℤ := Nat.gcd (sigma 1 b) (2*b)\n    (¬ ∃ s ⊆ b.divisors, (∑ d ∈ s, (d : ℤ)) = E) →\n    G ∣ E → 0 < E →\n    (∀ L g : ℤ, 1 ≤ L → 1 ≤ g → (2*g+1)*(2*L+8*g+8) ≤ P →\n      (∀ y : ℤ, L ≤ y → y ≤ P-L → R y) →\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-g < i ∧ i ≤ k) →\n      E < L ∧ G < L) →\n    ∃ s ⊆ n.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1.R1.H1",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 6 → n.factorization 3 = 1 → 5 ∣ n →\n    (∃ p ∈ ({7, 11, 13, 17, 19} : Finset ℕ), p ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 6 → 2 ≤ n.factorization 3 → 5 ∣ n →\n    (7 ∣ n → n.factorization 3 = 2 ∧ ¬ 11 ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1.R1.H3",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 6 → 3 ∣ n → ¬ 5 ∣ n → 7 ∣ n →\n    (n.factorization 3 = 1 → 11 ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1.R1.H4",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 6 → 2 ≤ n.factorization 3 → ¬ 5 ∣ n → ¬ 7 ∣ n →\n    11 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2.R1.H1",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 7 → 3 ∣ n → 5 ∣ n →\n    (n.factorization 3 = 1 → ∃ p ∈ ({7, 11, 13, 17, 19} : Finset ℕ), p ∣ n) →\n    (2 ≤ n.factorization 3 → 7 ∣ n → n.factorization 3 = 2 ∧ ¬ 11 ∣ n) →\n    n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 7 → 3 ∣ n → ¬ 5 ∣ n → 7 ∣ n →\n    (∃ p ∈ ({11, 13, 17, 19, 23, 29} : Finset ℕ), p ∣ n) →\n    (n.factorization 3 = 1 → 11 ∣ n ∨ 13 ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2.R1.H3",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 7 → 2 ≤ n.factorization 3 → ¬ 5 ∣ n → ¬ 7 ∣ n → 11 ∣ n →\n    (∃ p ∈ ({13, 17, 19} : Finset ℕ), p ∣ n) →\n    (n.factorization 3 = 2 → 13 ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2.R1.H4",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    n.primeFactors.card = 7 → 3 ≤ n.factorization 3 → ¬ 5 ∣ n → ¬ 7 ∣ n → ¬ 11 ∣ n →\n    13 ∣ n → 17 ∣ n → 19 ∣ n → (23 ∣ n ∨ 29 ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 6 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 7 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H2.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H3",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 8 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.H4",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 9 → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H1",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 10 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 11 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H3",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 12 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.H4",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card = 13 → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → 14 ≤ n.primeFactors.card → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H2",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → n.primeFactors.card ≤ 5 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → 6 ≤ n.primeFactors.card → n.primeFactors.card ≤ 9 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H3.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    3 ∣ n → 10 ≤ n.primeFactors.card → n.primeFactors.card ≤ 13 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.H4.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1.R1.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 8 → n.factorization 5 ≤ 8 →\n    n.factorization 5 ≠ 2 → n.factorization 5 ≠ 6 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1.R1.H2",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 8 → n.factorization 5 = 2 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1.R1.H3",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 8 → n.factorization 5 = 6 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1.R1.H4",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 8 → 9 ≤ n.factorization 5 → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 9 → n.factorization 5 ≤ 1 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H2.R1.H2",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 9 → 2 ≤ n.factorization 5 → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H3.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H3.R1.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 10 → ¬ 11 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H3.R1.H2",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 10 → 11 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H3.R1.H3",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 11 → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → n.factorization 5 = 3 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.H2",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → n.factorization 5 = 4 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.H3",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → n.factorization 5 = 5 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.H4",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → n.factorization 5 = 6 → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 12 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H2",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → n.factorization 5 ≤ 1 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H3",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → n.factorization 5 = 2 → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 13 → 3 ≤ n.factorization 5 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.H4.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → 14 ≤ n.primeFactors.card → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 9 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H2.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H3",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → 10 ≤ n.primeFactors.card → n.primeFactors.card ≤ 11 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H3.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → 12 ≤ n.primeFactors.card → n.primeFactors.card ≤ 13 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.H4.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → n.primeFactors.card = 8 → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) →\n    ¬ 3 ∣ n → 9 ≤ n.primeFactors.card → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → 3 ∣ n →\n    n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R1.lean",
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H1.R2.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2",
+        "proof": false,
+        "definition": "∀ n < 10 ^ 21, Odd n → n.Abundant → (∀ d ∈ n.properDivisors, d.Deficient) → ¬ 3 ∣ n →\n    n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_10_pow_21.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → m ≤ 10 ^ 540879392320 →\n    (∀ p ∈ m.primeFactors, p ≤ 36550417) →\n    let E : ℤ := (sigma 1 m : ℕ) - 2 * (m : ℤ)\n    E < 64 → ∃ s ⊆ m.properDivisors.filter (fun d : ℕ => (d : ℤ) ≤ E), (∑ d ∈ s, (d : ℤ)) = E",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R1.H2.R1.H2",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → m ≤ 10 ^ 540879392320 →\n    (∀ p ∈ m.primeFactors, p ≤ 36550417) →\n    64 ≤ (sigma 1 m : ℤ) - 2 * (m : ℤ) →\n    (¬ ∃ b q j : ℕ, m = b * q^(j+1) ∧ 1 < b ∧ q.Prime ∧ b.Coprime q ∧ 3 ≤ q ∧\n      let P := ∑ d ∈ b.properDivisors, (d : ℤ)\n      let R := fun x : ℤ => ∃ s ⊆ b.properDivisors, (∑ d ∈ s, (d : ℤ)) = x\n      2392 ≤ P ∧ (j = 0 → 2 ≤ (b : ℤ) - P) ∧\n      (∀ y : ℤ, 64 ≤ y → y ≤ P-64 → R y) ∧\n      (∀ k : ℤ, 0 ≤ k → k < P → ∃ i : ℤ, R i ∧ k-6 < i ∧ i ≤ k)) →\n    m.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R1.H1",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) →\n    m ≤ 10 ^ 540879392320 ∧ ∀ p ∈ m.primeFactors, p ≤ 36550417",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R1.H2",
+        "proof": false,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → m ≤ 10 ^ 540879392320 →\n    (∀ p ∈ m.primeFactors, p ≤ 36550417) → m.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R1.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H1.R1.H1",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → 15 ∣ m → ¬ 9 ∣ m → 7 ∣ m → m.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H1.R1.H2",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → 15 ∣ m → ¬ 9 ∣ m → ¬ 7 ∣ m → m.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card = 5 →\n    n.factorization 3 = 2 → n.factorization 5 = 1 → n.factorization 7 = 1 →\n    (∃ p : ℕ, p.Prime ∧ 107 ≤ p ∧ p < 210 ∧ p ∣ n) →\n    (∀ r ∈ n.primeFactors, r < 5565) →\n    (∃ r : ℕ, r.Prime ∧ r < 210 ∧ r ≠ 3 ∧ r ≠ 5 ∧ r ≠ 7 ∧ r ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card = 5 →\n    n.factorization 3 = 2 → n.factorization 5 = 1 → n.factorization 7 = 1 →\n    (∃ p : ℕ, p.Prime ∧ 107 ≤ p ∧ p < 210 ∧ p ∣ n) →\n    (∀ r ∈ n.primeFactors, r < 5565) →\n    ¬ (∃ r : ℕ, r.Prime ∧ r < 210 ∧ r ≠ 3 ∧ r ≠ 5 ∧ r ≠ 7 ∧ r ∣ n) → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 63 ∣ n → ¬5 ∣ n → 11 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 63 ∣ n → ¬5 ∣ n → 13 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2.R1.H3",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 63 ∣ n → ¬5 ∣ n → 17 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2.R1.H4",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 63 ∣ n → ¬5 ∣ n → 19 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n → 11 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n → 13 ∣ n → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H1.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 17 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 17 ≤ r) → ∀ q : ℕ, q.Prime → q ∣ n → 18 ≤ q → q < 240 → (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 17 → q ≤ r) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H1.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 17 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 17 ≤ r) → ∀ q : ℕ, q.Prime → q ∣ n → 240 ≤ q → q < 283 → (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 17 → q ≤ r) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H1.R1.H3",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 17 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 17 ≤ r) → ∀ q : ℕ, q.Prime → q ∣ n → 283 ≤ q → q < 512 → (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 17 → q ≤ r) → n.Pseudoperfect\n\nopen OMA.R_Erdos470_erdos_470_variants_odd_weird_prime_div_R2_H2_R1",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 19 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 19 ≤ r) → ∀ q ∈ ([23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83] : List ℕ), q.Prime → q ∣ n → 19 < q →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 19 → q ≤ r) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2.R1.H2",
+        "proof": false,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 19 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 19 ≤ r) → ∀ q ∈ ([89, 97, 101] : List ℕ), q.Prime → q ∣ n → 19 < q →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 19 → q ≤ r) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2.R1.H3",
+        "proof": false,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 19 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 19 ≤ r) → ∀ q ∈ ([103, 107, 109, 113, 127, 131] : List ℕ), q.Prime → q ∣ n → 19 < q →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 19 → q ≤ r) → n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2.R1.H4",
+        "proof": false,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n → 19 ∣ n →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 19 ≤ r) → ∀ q ∈ ([137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191] : List ℕ), q.Prime → q ∣ n → 19 < q →\n    (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → r ≠ 19 → q ≤ r) → n.Pseudoperfect\n\nopen OMA.R_Erdos470_erdos_470_variants_odd_weird_prime_div_R2_H2_R1",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H3.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H3.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n →\n    23 ∣ n → (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → 23 ≤ r) →\n    n.Pseudoperfect",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H3.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 → 45 ∣ n →\n    ∀ p ∈ ([29,31,37,41,43] : List ℕ), p ∣ n → (∀ r ∈ n.primeFactors, r ≠ 3 → r ≠ 5 → p ≤ r) → n.Pseudoperfect",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n → ¬11 ∣ n → ¬13 ∣ n →\n    17 ∣ n → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n → ¬11 ∣ n → ¬13 ∣ n →\n    ¬17 ∣ n → 19 ∣ n → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H2.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H3",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n → ¬11 ∣ n → ¬13 ∣ n →\n    ¬17 ∣ n → ¬19 ∣ n → (∃ r ∈ ([17,19,23,29,31,37,41,43] : List ℕ), r ∣ n) → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.H3.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card = 5 →\n    n.factorization 3 = 2 → n.factorization 5 = 1 → n.factorization 7 = 1 →\n    (∃ p : ℕ, p.Prime ∧ 107 ≤ p ∧ p < 210 ∧ p ∣ n) →\n    (∀ r ∈ n.primeFactors, r < 5565) → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 63 ∣ n → ¬5 ∣ n →\n    (∃ r ∈ ([11,13,17,19] : List ℕ), r ∣ n) → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H2.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n →\n    (11 ∣ n ∨ 13 ∣ n) → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H3.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4",
+        "proof": true,
+        "definition": "∀ n : ℕ, Odd n → n.Abundant → 4 ≤ n.primeFactors.card → n.primeFactors.card ≤ 5 →\n    (∀ d ∈ n.properDivisors, d.Deficient) → 45 ∣ n → ¬7 ∣ n → ¬11 ∣ n → ¬13 ∣ n →\n    (∃ r ∈ ([17,19,23,29,31,37,41,43] : List ℕ), r ∣ n) → n.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.H4.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H1",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → 15 ∣ m → ¬ 9 ∣ m → m.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2",
+        "proof": true,
+        "definition": "∀ m : ℕ, Odd m → m.Abundant → m.primeFactors.card ≤ 5 →\n    (∀ d ∈ m.properDivisors, d.Deficient) → 9 ∣ m → m.Pseudoperfect",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.odd_weird_prime_div.R2.H2.R1.lean"
+        ]
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.weird_pos_density.R1.H1.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.weird_pos_density.R1.H1.R1.H1",
+        "proof": true,
+        "definition": "∀ δ : ℝ, 0 < δ → ∀ ε : ℝ, 0 < ε → ∀ᶠ K : ℕ in atTop, ∀ᶠ b : ℕ in atTop,\n    {n : ℕ | δ ≤ |(n.abundancyIndex : ℝ) - ((n.gcd K.factorial).abundancyIndex : ℝ)|}.partialDensity univ b < ε",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.weird_pos_density.R1.H1.R1.H2",
+        "proof": true,
+        "definition": "∀ ε : ℝ, 0 < ε → ∃ δ : ℝ, 0 < δ ∧ ∀ᶠ K : ℕ in atTop, ∀ᶠ b : ℕ in atTop,\n    {n : ℕ | |((n.gcd K.factorial).abundancyIndex : ℝ) - 2| ≤ δ}.partialDensity univ b < ε",
+        "reductions": []
+      }
+    ]
+  },
+  {
+    "file": "reductions/Erdos470.erdos_470.variants.weird_pos_density.R1.lean",
+    "nodes": [
+      {
+        "id": "Erdos470.erdos_470.variants.weird_pos_density.R1.H1",
+        "proof": true,
+        "definition": "∃ α : ℝ, {n : ℕ | n.Abundant}.HasDensity α",
+        "reductions": [
+          "reductions/Erdos470.erdos_470.variants.weird_pos_density.R1.H1.R1.lean"
+        ]
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.weird_pos_density.R1.H2",
+        "proof": true,
+        "definition": "∃ α : ℝ, {n : ℕ | n.Pseudoperfect}.HasDensity α",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.weird_pos_density.R1.H3",
+        "proof": true,
+        "definition": "({n : ℕ | 0 < n ∧ ∑ d ∈ n.properDivisors, d = n}).HasDensity 0",
+        "reductions": []
+      },
+      {
+        "id": "Erdos470.erdos_470.variants.weird_pos_density.R1.H4",
+        "proof": true,
+        "definition": "∃ c : ℝ, 0 < c ∧ ∀ᶠ b : ℕ in Filter.atTop, c ≤ {n : ℕ | n.Weird}.partialDensity Set.univ b",
+        "reductions": []
+      }
+    ]
+  }
+]

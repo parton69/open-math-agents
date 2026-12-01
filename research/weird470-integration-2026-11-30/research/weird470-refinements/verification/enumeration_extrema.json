@@ -1,0 +1,8 @@
+{
+  "exponents": 15,
+  "abundant_pairs": 521573677,
+  "weird_count": 12541,
+  "large_regime_count": 3759,
+  "sharper_cubic_bound_verified_on_all_recorded_maxima": true,
+  "optimal_cubic_bound_verified_on_all_recorded_maxima": true
+}

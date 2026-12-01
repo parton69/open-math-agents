@@ -1,0 +1,72 @@
+[
+  {
+    "module": "DyadicPairPolynomial",
+    "sha256": "fdc34ca2af83105ca88a6f4ad2d5c291d338407481c81977ff7bfb8f202bec9e",
+    "exit_code": 0,
+    "seconds": 3.204,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/DyadicPairPolynomial.build.log",
+    "process_peak_rss_kb": 1822728
+  },
+  {
+    "module": "DyadicPairPolynomialBridge",
+    "sha256": "73b9c6d2391c4bf70e571cd852104c3f5591c5869a94ca607bacd47f2b8dacb3",
+    "exit_code": 0,
+    "seconds": 1.195,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/DyadicPairPolynomialBridge.build.log",
+    "process_peak_rss_kb": 1917676
+  },
+  {
+    "module": "ThinShiftDensity",
+    "sha256": "aaa0b8f4b3a1efba84ee93b824da981a4ba6e7ef48ba878025123c743c3f2096",
+    "exit_code": 0,
+    "seconds": 5.505,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/ThinShiftDensity.build.log",
+    "process_peak_rss_kb": 1560520
+  },
+  {
+    "module": "DensityOneReduction",
+    "sha256": "83c082d27da430e8dd6ec3f8b03a38cbbbd780c72230f37fb4cd3f8af09e8718",
+    "exit_code": 0,
+    "seconds": 9.43,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/DensityOneReduction.build.log",
+    "process_peak_rss_kb": 1620000
+  },
+  {
+    "module": "UniformDensityOne",
+    "sha256": "7808cb239d220b97a516ff5a046f81fb70054d1be6aa27ab9ac2ae4a25898786",
+    "exit_code": 0,
+    "seconds": 51.49,
+    "lean_options": [
+      "-j1",
+      "-M2200",
+      "-DautoImplicit=false",
+      "-DrelaxedAutoImplicit=false"
+    ],
+    "log": "/workspace/scratch/4163180ef221/integration470/new_research/UniformDensityOne.build.log",
+    "process_peak_rss_kb": 1042276
+  }
+]

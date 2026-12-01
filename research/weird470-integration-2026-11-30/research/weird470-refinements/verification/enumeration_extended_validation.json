@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 13.044641077000051,
+  "peak_rss_kib": 656764,
+  "added_checks": [
+    "E^2 < M*p*q for every weird pair",
+    "2*E^3 < 3*M^5 when E>=q",
+    "experimental E^3 < M^5 for every enumerated dyadic core when E>=q"
+  ]
+}

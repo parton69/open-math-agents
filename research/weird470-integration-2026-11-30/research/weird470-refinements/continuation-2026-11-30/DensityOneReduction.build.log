@@ -1,0 +1,6 @@
+'WeirdAbundance.DensityOneReduction.finite_bad_pairs_of_cubic_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WeirdAbundance.DensityOneReduction.unit_density_one_of_cubic_finiteness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,8 @@
+{
+  "module": "SquareRootAbundance",
+  "exit": 0,
+  "seconds": 16.924182176589966,
+  "peak_rss": 2086555648,
+  "killed_for_memory": false,
+  "log": "verification/SquareRootAbundance_compile.log"
+}

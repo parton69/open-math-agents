@@ -1,0 +1,347 @@
+{
+  "status": "passed",
+  "exit_code": 0,
+  "lean": {
+    "version": "4.33.1",
+    "commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "executable": "/workspace/scratch/4163180ef221/lean_runtime/lean-4.33.1-linux/bin/lean"
+  },
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "working_directory": "/workspace/scratch/4163180ef221/prior_iannucci",
+  "source": {
+    "original_path": "/workspace/scratch/4163180ef221/prior_iannucci/AuditFinalIntegration.lean",
+    "package_relative_path": "lean/AuditFinalIntegration.lean",
+    "sha256": "faf9171e77ce55713c2e80df7cc7cdee48d21af7fcc518076db226a3c8460d4b",
+    "copied_identically": true
+  },
+  "compiled_artifact": {
+    "original_path": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/AuditFinalIntegration.olean",
+    "package_relative_path": "lean/.lake/build/lib/lean/AuditFinalIntegration.olean",
+    "sha256": "434cf232a11300300e87dab960e78df951fa55e93f8b393de87d3ea0862d8268",
+    "copied_identically": true
+  },
+  "resource_configuration": {
+    "memory_limit_mb": 7500,
+    "threads": 1,
+    "direct_lean_invocation": true,
+    "resident_lake_wrapper": false,
+    "peak_resident_memory_measured": false
+  },
+  "timing_seconds": {
+    "real": 74.69,
+    "user": 15.38,
+    "sys": 16.52
+  },
+  "lean_path": [
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/build/lib/lean",
+    "/workspace/scratch/4163180ef221/lean_runtime/lean-4.33.1-linux/lib/lean"
+  ],
+  "lean_path_string": "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/Cli/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/batteries/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/Qq/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/aesop/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/plausible/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean:/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/.lake/build/lib/lean:/workspace/scratch/4163180ef221/lean_runtime/lean-4.33.1-linux/lib/lean",
+  "direct_dependencies": [
+    {
+      "module": "SquareRootAbundance",
+      "selected_source": "/workspace/scratch/4163180ef221/prior_iannucci/SquareRootAbundance.lean",
+      "package_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/SquareRootAbundance.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/SquareRootAbundance.olean",
+      "package_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/SquareRootAbundance.olean",
+      "source_sha256": "bd6f2237c88c6778694611c2cbf8949a5019dcc5fcefde2d65600c57c6bc0380",
+      "package_source_sha256": "bd6f2237c88c6778694611c2cbf8949a5019dcc5fcefde2d65600c57c6bc0380",
+      "artifact_sha256": "843444c9fdec318117f0c149da3529fc8e941072b034ea84aa3e13357e85110b",
+      "package_artifact_sha256": "843444c9fdec318117f0c149da3529fc8e941072b034ea84aa3e13357e85110b",
+      "source_identical": true,
+      "artifact_identical": true
+    },
+    {
+      "module": "SquareRootSharpness",
+      "selected_source": "/workspace/scratch/4163180ef221/prior_iannucci/SquareRootSharpness.lean",
+      "package_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/SquareRootSharpness.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/SquareRootSharpness.olean",
+      "package_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/SquareRootSharpness.olean",
+      "source_sha256": "fb137765cb8cc9e89b19dee89dcae6869162b0198fb237705538c64012aa0b1f",
+      "package_source_sha256": "fb137765cb8cc9e89b19dee89dcae6869162b0198fb237705538c64012aa0b1f",
+      "artifact_sha256": "0f494a19ff6a8c7f99b755dfffd22136b0ec268cdc64c857727f5bd2b3de70f8",
+      "package_artifact_sha256": "0f494a19ff6a8c7f99b755dfffd22136b0ec268cdc64c857727f5bd2b3de70f8",
+      "source_identical": true,
+      "artifact_identical": true
+    },
+    {
+      "module": "UnitConstantSharpness",
+      "selected_source": "/workspace/scratch/4163180ef221/prior_iannucci/UnitConstantSharpness.lean",
+      "package_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/UnitConstantSharpness.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/UnitConstantSharpness.olean",
+      "package_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/UnitConstantSharpness.olean",
+      "source_sha256": "5040c57dbaf6ac59bbf2e4ad95e90a66b3a4d09e5c61c3560ebd8a5e446d5fc2",
+      "package_source_sha256": "5040c57dbaf6ac59bbf2e4ad95e90a66b3a4d09e5c61c3560ebd8a5e446d5fc2",
+      "artifact_sha256": "d912bd559477b4506b6ff8416cf84071fd9e8384cea095b13e7aafd3c900a454",
+      "package_artifact_sha256": "d912bd559477b4506b6ff8416cf84071fd9e8384cea095b13e7aafd3c900a454",
+      "source_identical": true,
+      "artifact_identical": true
+    },
+    {
+      "module": "PrimeCoreAbundance",
+      "selected_source": "/workspace/scratch/4163180ef221/prior_iannucci/PrimeCoreAbundance.lean",
+      "package_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/PrimeCoreAbundance.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/PrimeCoreAbundance.olean",
+      "package_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/PrimeCoreAbundance.olean",
+      "source_sha256": "bdb608f1197e89f46e587f541c35a82dadd78d98ff96e4e9392f82f267b334d1",
+      "package_source_sha256": "bdb608f1197e89f46e587f541c35a82dadd78d98ff96e4e9392f82f267b334d1",
+      "artifact_sha256": "2cae5e32a8724f19462f001b1226f05098fa0f98e594b46cfc6bddc8fd205091",
+      "package_artifact_sha256": "2cae5e32a8724f19462f001b1226f05098fa0f98e594b46cfc6bddc8fd205091",
+      "source_identical": true,
+      "artifact_identical": true
+    },
+    {
+      "module": "OptimalEqualityStability",
+      "selected_source": "/workspace/scratch/4163180ef221/prior_iannucci/OptimalEqualityStability.lean",
+      "package_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/OptimalEqualityStability.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/OptimalEqualityStability.olean",
+      "package_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/OptimalEqualityStability.olean",
+      "source_sha256": "71669b6975a2c85d82c9b9f1bb87f5280faba56d5308bbc17902578cc845dbf1",
+      "package_source_sha256": "71669b6975a2c85d82c9b9f1bb87f5280faba56d5308bbc17902578cc845dbf1",
+      "artifact_sha256": "3b66f2b0f1c914360987324c19114814d547cca5d1d1c14a05b18a652ac795b7",
+      "package_artifact_sha256": "3b66f2b0f1c914360987324c19114814d547cca5d1d1c14a05b18a652ac795b7",
+      "source_identical": true,
+      "artifact_identical": true
+    },
+    {
+      "module": "OddValuation17PrimitiveWeird",
+      "selected_source": "/workspace/scratch/4163180ef221/prior_iannucci/OddValuation17PrimitiveWeird.lean",
+      "package_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/OddValuation17PrimitiveWeird.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/prior_iannucci/.lake/build/lib/lean/OddValuation17PrimitiveWeird.olean",
+      "package_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/OddValuation17PrimitiveWeird.olean",
+      "source_sha256": "3b885ca8e6d4cd9ae1298f595588169371932aad8fdb36fbd3f9a57ee305b32f",
+      "package_source_sha256": "3b885ca8e6d4cd9ae1298f595588169371932aad8fdb36fbd3f9a57ee305b32f",
+      "artifact_sha256": "78f4e32d0baa303367d9bc24d2c43b1bac9877d877401301831710028f08a4da",
+      "package_artifact_sha256": "78f4e32d0baa303367d9bc24d2c43b1bac9877d877401301831710028f08a4da",
+      "source_identical": true,
+      "artifact_identical": true
+    },
+    {
+      "module": "PrimeGapImproved",
+      "selected_source": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/PrimeGapImproved.lean",
+      "selected_artifact": "/workspace/scratch/4163180ef221/research_repo/research/weird470-refinements/lean/.lake/build/lib/lean/PrimeGapImproved.olean",
+      "source_sha256": "f10100a1caf1a71ac7aa5dcb3231b201a3a8d9b6766547acd5abca5aeb533c62",
+      "artifact_sha256": "54c5e47bbba96e082667210f3c0f61d193c350221efb523b90f860f806db689b",
+      "selected_from_final_package": true
+    }
+  ],
+  "canonical_definition": {
+    "module": "FormalConjectures.ErdosProblems.470",
+    "source_path": "/workspace/scratch/4163180ef221/research_repo/.oma/formal-conjectures/FormalConjectures/ErdosProblems/470.lean",
+    "source_sha256": "579dd0c0a255040cbfc688640b953f63ded5d685bea073d229989714a2b691e0",
+    "definition": "Erdos470.PrimitiveWeird",
+    "expanded_definition": "n.Weird ∧ ∀ d ∈ n.properDivisors, ¬d.Weird",
+    "uses_catalog_conjecture_theorem": false
+  },
+  "statement_guards": [
+    "AuditFinalIntegration.square_root_actual_guard",
+    "AuditFinalIntegration.unit_cubic_actual_guard",
+    "AuditFinalIntegration.optimal_cubic_actual_guard",
+    "AuditFinalIntegration.inclusive_tail_actual_guard",
+    "AuditFinalIntegration.canonical_primitive_weird_guard",
+    "AuditFinalIntegration.canonical_odd_size_guard",
+    "AuditFinalIntegration.prime_gap_expanded_guard"
+  ],
+  "axiom_report_count": 19,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "unexpected_axioms": [],
+  "axiom_reports": [
+    {
+      "declaration": "AuditFinalIntegration.square_root_actual_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "AuditFinalIntegration.unit_cubic_actual_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "AuditFinalIntegration.optimal_cubic_actual_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "AuditFinalIntegration.inclusive_tail_actual_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "AuditFinalIntegration.canonical_primitive_weird_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "AuditFinalIntegration.canonical_odd_size_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "AuditFinalIntegration.prime_gap_expanded_guard",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.UnitSharpness.dyadic_model_coefficient_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.SquareRootSharpness.dyadic_model_core_coefficient_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.SquareRootSharpness.dyadic_model_size_coefficient_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.PrimeCore.supercritical_has_near_cube_divisor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.PrimeCore.weird_mersenne_prime_core",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.OptimalEquality.equality_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdAbundance.OptimalEqualityStability.weird_large_abundance_localizes",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OddValuation17.PrimitiveWeird.cofactor_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OddValuation17.PrimitiveWeird.eighteen_size_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "OddValuation17.PrimitiveWeird.twenty_size_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdResearch.melfi_endpoint",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "WeirdResearch.gap_six_square_imp_infinite",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ],
+  "logs": {
+    "axioms": "verification/final_integration_axioms.log",
+    "timing": "verification/final_integration_time.log"
+  },
+  "warnings": [
+    {
+      "kind": "style.moduleDocstring",
+      "message": "The audit header is an ordinary block comment before the imports rather than a module docstring after them. This is an editorial warning; the source was not changed after the successful verification."
+    }
+  ],
+  "earlier_attempts": [
+    {
+      "memory_limit_mb": 2400,
+      "status": "memory_limit_exceeded_during_aggregate_import",
+      "elapsed_seconds": 76.21,
+      "proof_error_reported": false
+    },
+    {
+      "memory_limit_mb": 4500,
+      "status": "memory_limit_exceeded_during_aggregate_import",
+      "elapsed_seconds": 60.85,
+      "proof_error_reported": false
+    }
+  ],
+  "environment_equivalence": {
+    "substantive_difference_from_final_package": false,
+    "direct_source_and_artifact_identity_checks": 6,
+    "selected_prime_gap_module_already_from_final_package": true,
+    "explanation": "The six modules selected from prior_iannucci were checked byte-for-byte against the final-package sources and compiled artifacts. PrimeGapImproved is selected directly from the final package. All shared Mathlib/FormalConjectures dependency paths are identical. The coordinator separately verified byte identity of every packaged source and copied dependency artifact; this audit therefore was not redundantly rerun with only a changed import-search-path location."
+  }
+}

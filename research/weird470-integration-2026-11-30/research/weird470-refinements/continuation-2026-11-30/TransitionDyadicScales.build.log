@@ -1,0 +1,1 @@
+'WeirdResearchTransition.unbounded_transition_dyadic_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
